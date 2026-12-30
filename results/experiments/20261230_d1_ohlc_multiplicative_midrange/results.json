@@ -1,0 +1,6133 @@
+{
+  "fixtures": 11875,
+  "distinctions": 926,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.44058781103498007
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281279
+        },
+        {
+          "name": "ARITH",
+          "ba": 0.44058781103498007,
+          "absoluteLower": 0.39983180152580067,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314826,
+            "lower": -0.1738215488215488,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 88
+              },
+              {
+                "R": 63,
+                "D": 51
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.016107705253035214,
+            "lower": -0.039378612716763,
+            "repairs": 12,
+            "harms": 17,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 17
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.047331410025243464,
+            "lower": -0.07382197379492728,
+            "repairs": 30,
+            "harms": 45,
+            "flips": 75,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 45
+              },
+              {
+                "R": 30,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.5768421685298715,
+          "dual": 0.5768421685298715,
+          "differentCodeFromArith": 0,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "GEOM",
+          "ba": 0.44058781103498007,
+          "absoluteLower": 0.39983180152580067,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314826,
+            "lower": -0.1738215488215488,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 88
+              },
+              {
+                "R": 63,
+                "D": 51
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.016107705253035214,
+            "lower": -0.039378612716763,
+            "repairs": 12,
+            "harms": 17,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 17
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.047331410025243464,
+            "lower": -0.07382197379492728,
+            "repairs": 30,
+            "harms": 45,
+            "flips": 75,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 45
+              },
+              {
+                "R": 30,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.5741825940617863,
+          "dual": 0.5741825940617863,
+          "differentCodeFromArith": 1,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 3
+        },
+        {
+          "name": "HARM",
+          "ba": 0.44058781103498007,
+          "absoluteLower": 0.39983180152580067,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314826,
+            "lower": -0.1738215488215488,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 88
+              },
+              {
+                "R": 63,
+                "D": 51
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.016107705253035214,
+            "lower": -0.039378612716763,
+            "repairs": 12,
+            "harms": 17,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 17
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.047331410025243464,
+            "lower": -0.07382197379492728,
+            "repairs": 30,
+            "harms": 45,
+            "flips": 75,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 45
+              },
+              {
+                "R": 30,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.5688634451256162,
+          "dual": 0.5688634451256162,
+          "differentCodeFromArith": 3,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 3
+        },
+        {
+          "name": "BAND",
+          "ba": 0.44058781103498007,
+          "absoluteLower": 0.39983180152580067,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314826,
+            "lower": -0.1738215488215488,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 88
+              },
+              {
+                "R": 63,
+                "D": 51
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.016107705253035214,
+            "lower": -0.039378612716763,
+            "repairs": 12,
+            "harms": 17,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 17
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.047331410025243464,
+            "lower": -0.07382197379492728,
+            "repairs": 30,
+            "harms": 45,
+            "flips": 75,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 45
+              },
+              {
+                "R": 30,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.5738520254838322,
+          "dual": 0.5658733020795769,
+          "differentCodeFromArith": 236,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-ARITH",
+          "ba": 0.456695516288015,
+          "absoluteLower": 0.40957830239682846,
+          "vsLAST": {
+            "delta": 0.016107705253035214,
+            "lower": -0.008668134287286732,
+            "repairs": 17,
+            "harms": 12,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.096045197740113,
+            "lower": -0.16276276276276272,
+            "repairs": 94,
+            "harms": 128,
+            "flips": 222,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 74
+              },
+              {
+                "R": 54,
+                "D": 54
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.016107705253035214,
+            "lower": -0.008668134287286732,
+            "repairs": 17,
+            "harms": 12,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.031223704772208205,
+            "lower": -0.0621191604603927,
+            "repairs": 32,
+            "harms": 42,
+            "flips": 74,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 37
+              },
+              {
+                "R": 23,
+                "D": 5
+              }
+            ]
+          },
+          "cover": 363,
+          "coverDual": 363,
+          "oracle": 0.559577473253997,
+          "dual": 0.559577473253997,
+          "differentCodeFromArith": 88,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-GEOM",
+          "ba": 0.456695516288015,
+          "absoluteLower": 0.40957830239682846,
+          "vsLAST": {
+            "delta": 0.016107705253035214,
+            "lower": -0.008668134287286732,
+            "repairs": 17,
+            "harms": 12,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.096045197740113,
+            "lower": -0.16276276276276272,
+            "repairs": 94,
+            "harms": 128,
+            "flips": 222,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 74
+              },
+              {
+                "R": 54,
+                "D": 54
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.016107705253035214,
+            "lower": -0.008668134287286732,
+            "repairs": 17,
+            "harms": 12,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.031223704772208205,
+            "lower": -0.0621191604603927,
+            "repairs": 32,
+            "harms": 42,
+            "flips": 74,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 37
+              },
+              {
+                "R": 23,
+                "D": 5
+              }
+            ]
+          },
+          "cover": 363,
+          "coverDual": 363,
+          "oracle": 0.559577473253997,
+          "dual": 0.559577473253997,
+          "differentCodeFromArith": 88,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 2
+        },
+        {
+          "name": "PREV-HARM",
+          "ba": 0.456695516288015,
+          "absoluteLower": 0.40957830239682846,
+          "vsLAST": {
+            "delta": 0.016107705253035214,
+            "lower": -0.008668134287286732,
+            "repairs": 17,
+            "harms": 12,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.096045197740113,
+            "lower": -0.16276276276276272,
+            "repairs": 94,
+            "harms": 128,
+            "flips": 222,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 74
+              },
+              {
+                "R": 54,
+                "D": 54
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.016107705253035214,
+            "lower": -0.008668134287286732,
+            "repairs": 17,
+            "harms": 12,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.031223704772208205,
+            "lower": -0.0621191604603927,
+            "repairs": 32,
+            "harms": 42,
+            "flips": 74,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 37
+              },
+              {
+                "R": 23,
+                "D": 5
+              }
+            ]
+          },
+          "cover": 363,
+          "coverDual": 363,
+          "oracle": 0.5595774732539969,
+          "dual": 0.5595774732539969,
+          "differentCodeFromArith": 87,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 2
+        },
+        {
+          "name": "PREV-BAND",
+          "ba": 0.456695516288015,
+          "absoluteLower": 0.40957830239682846,
+          "vsLAST": {
+            "delta": 0.016107705253035214,
+            "lower": -0.008668134287286732,
+            "repairs": 17,
+            "harms": 12,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.096045197740113,
+            "lower": -0.16276276276276272,
+            "repairs": 94,
+            "harms": 128,
+            "flips": 222,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 74
+              },
+              {
+                "R": 54,
+                "D": 54
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.016107705253035214,
+            "lower": -0.008668134287286732,
+            "repairs": 17,
+            "harms": 12,
+            "flips": 29,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.031223704772208205,
+            "lower": -0.0621191604603927,
+            "repairs": 32,
+            "harms": 42,
+            "flips": 74,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 37
+              },
+              {
+                "R": 23,
+                "D": 5
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.5594121889650199,
+          "dual": 0.5569178987859118,
+          "differentCodeFromArith": 260,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-CROSS",
+          "ba": 0.5092408943382618,
+          "absoluteLower": 0.4575519894218055,
+          "vsLAST": {
+            "delta": 0.06865308330328163,
+            "lower": 0.020060331825037706,
+            "repairs": 58,
+            "harms": 32,
+            "flips": 90,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 20
+              },
+              {
+                "R": 41,
+                "D": 12
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.04349981968986662,
+            "lower": -0.11714105566564581,
+            "repairs": 105,
+            "harms": 118,
+            "flips": 223,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 87
+              },
+              {
+                "R": 72,
+                "D": 31
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.06865308330328163,
+            "lower": 0.020060331825037706,
+            "repairs": 58,
+            "harms": 32,
+            "flips": 90,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 20
+              },
+              {
+                "R": 41,
+                "D": 12
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.05254537805024638,
+            "lower": 0.021437578814627975,
+            "repairs": 41,
+            "harms": 20,
+            "flips": 61,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 20
+              },
+              {
+                "R": 41,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.021321673278038238,
+            "lower": -0.019022556390977455,
+            "repairs": 73,
+            "harms": 62,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 57
+              },
+              {
+                "R": 64,
+                "D": 5
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.562597667988941,
+          "dual": 0.5597728092318788,
+          "differentCodeFromArith": 318,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 2
+        },
+        {
+          "name": "BAND-LAG7",
+          "ba": 0.48791922106022273,
+          "absoluteLower": 0.44613125870315423,
+          "vsLAST": {
+            "delta": 0.047331410025243464,
+            "lower": 0.01754069802366793,
+            "repairs": 45,
+            "harms": 30,
+            "flips": 75,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 30
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06482149296790478,
+            "lower": -0.12558273294181752,
+            "repairs": 80,
+            "harms": 104,
+            "flips": 184,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 47
+              },
+              {
+                "R": 39,
+                "D": 57
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.047331410025243464,
+            "lower": 0.01754069802366793,
+            "repairs": 45,
+            "harms": 30,
+            "flips": 75,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 30
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.031223704772208205,
+            "lower": 0.0006522266715204457,
+            "repairs": 42,
+            "harms": 32,
+            "flips": 74,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 9
+              },
+              {
+                "R": 5,
+                "D": 23
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.562402332011059,
+          "dual": 0.562402332011059,
+          "differentCodeFromArith": 303,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 3,
+          "priorGvsA": 0,
+          "priorHvsA": 3,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "cal": 365,
+      "cls": [
+        156,
+        210
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.46932234432234327
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421231
+        },
+        {
+          "name": "ARITH",
+          "ba": 0.49093406593406475,
+          "absoluteLower": 0.4646877269426286,
+          "vsLAST": {
+            "delta": 0.021611721611721618,
+            "lower": -0.004004351899422767,
+            "repairs": 36,
+            "harms": 20,
+            "flips": 56,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 20
+              },
+              {
+                "R": 36,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0586080586080586,
+            "lower": -0.09935897435897435,
+            "repairs": 102,
+            "harms": 110,
+            "flips": 212,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 71
+              },
+              {
+                "R": 79,
+                "D": 39
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.04917582417582412,
+            "lower": 0.020858488287853173,
+            "repairs": 57,
+            "harms": 27,
+            "flips": 84,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 27
+              },
+              {
+                "R": 57,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.004853479853479872,
+            "lower": -0.023182806085486604,
+            "repairs": 68,
+            "harms": 49,
+            "flips": 117,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 49
+              },
+              {
+                "R": 68,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5488095238095237,
+          "dual": 0.5488095238095237,
+          "differentCodeFromArith": 0,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "GEOM",
+          "ba": 0.4901098901098889,
+          "absoluteLower": 0.463684463684464,
+          "vsLAST": {
+            "delta": 0.020787545787545797,
+            "lower": -0.005197132616487472,
+            "repairs": 37,
+            "harms": 21,
+            "flips": 58,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 21
+              },
+              {
+                "R": 37,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05943223443223442,
+            "lower": -0.10049019607843139,
+            "repairs": 102,
+            "harms": 110,
+            "flips": 212,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 72
+              },
+              {
+                "R": 79,
+                "D": 38
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.0008241758241758238,
+            "lower": -0.006711409395973154,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 1
+              },
+              {
+                "R": 1,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.04835164835164829,
+            "lower": 0.018184304074377912,
+            "repairs": 58,
+            "harms": 28,
+            "flips": 86,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 28
+              },
+              {
+                "R": 58,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.004029304029304048,
+            "lower": -0.025411488580627684,
+            "repairs": 69,
+            "harms": 50,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 50
+              },
+              {
+                "R": 69,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5488095238095239,
+          "dual": 0.5488095238095239,
+          "differentCodeFromArith": 2,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "HARM",
+          "ba": 0.48690476190476073,
+          "absoluteLower": 0.46048830491100545,
+          "vsLAST": {
+            "delta": 0.01758241758241759,
+            "lower": -0.010361445783132535,
+            "repairs": 37,
+            "harms": 22,
+            "flips": 59,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 22
+              },
+              {
+                "R": 37,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06263736263736261,
+            "lower": -0.10378238497878613,
+            "repairs": 102,
+            "harms": 111,
+            "flips": 213,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 73
+              },
+              {
+                "R": 79,
+                "D": 38
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.004029304029304029,
+            "lower": -0.011118671326508522,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 2
+              },
+              {
+                "R": 1,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.04514652014652012,
+            "lower": 0.012407407407407395,
+            "repairs": 58,
+            "harms": 29,
+            "flips": 87,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 29
+              },
+              {
+                "R": 58,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.000824175824175836,
+            "lower": -0.029918070514590826,
+            "repairs": 69,
+            "harms": 51,
+            "flips": 120,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 51
+              },
+              {
+                "R": 69,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5440476190476191,
+          "dual": 0.5440476190476191,
+          "differentCodeFromArith": 5,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "BAND",
+          "ba": 0.49093406593406475,
+          "absoluteLower": 0.4646877269426286,
+          "vsLAST": {
+            "delta": 0.021611721611721618,
+            "lower": -0.004004351899422767,
+            "repairs": 36,
+            "harms": 20,
+            "flips": 56,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 20
+              },
+              {
+                "R": 36,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0586080586080586,
+            "lower": -0.09935897435897435,
+            "repairs": 102,
+            "harms": 110,
+            "flips": 212,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 71
+              },
+              {
+                "R": 79,
+                "D": 39
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.04917582417582412,
+            "lower": 0.020858488287853173,
+            "repairs": 57,
+            "harms": 27,
+            "flips": 84,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 27
+              },
+              {
+                "R": 57,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.004853479853479872,
+            "lower": -0.023182806085486604,
+            "repairs": 68,
+            "harms": 49,
+            "flips": 117,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 49
+              },
+              {
+                "R": 68,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 361,
+          "coverDual": 361,
+          "oracle": 0.5528388278388278,
+          "dual": 0.5528388278388278,
+          "differentCodeFromArith": 269,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-ARITH",
+          "ba": 0.44175824175824074,
+          "absoluteLower": 0.3991379569278829,
+          "vsLAST": {
+            "delta": -0.02756410256410256,
+            "lower": -0.04718364799500702,
+            "repairs": 7,
+            "harms": 21,
+            "flips": 28,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 21
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.10778388278388283,
+            "lower": -0.16411178496327677,
+            "repairs": 78,
+            "harms": 116,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 55
+              },
+              {
+                "R": 44,
+                "D": 61
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.04917582417582412,
+            "lower": -0.07723110399226328,
+            "repairs": 27,
+            "harms": 57,
+            "flips": 84,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 57
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.04432234432234433,
+            "lower": -0.07689759036144578,
+            "repairs": 31,
+            "harms": 42,
+            "flips": 73,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 28
+              },
+              {
+                "R": 25,
+                "D": 14
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5812271062271063,
+          "dual": 0.5812271062271063,
+          "differentCodeFromArith": 88,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-GEOM",
+          "ba": 0.44175824175824074,
+          "absoluteLower": 0.3991379569278829,
+          "vsLAST": {
+            "delta": -0.02756410256410256,
+            "lower": -0.04718364799500702,
+            "repairs": 7,
+            "harms": 21,
+            "flips": 28,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 21
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.10778388278388283,
+            "lower": -0.16411178496327677,
+            "repairs": 78,
+            "harms": 116,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 55
+              },
+              {
+                "R": 44,
+                "D": 61
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.04917582417582412,
+            "lower": -0.07723110399226328,
+            "repairs": 27,
+            "harms": 57,
+            "flips": 84,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 57
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.04432234432234433,
+            "lower": -0.07689759036144578,
+            "repairs": 31,
+            "harms": 42,
+            "flips": 73,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 28
+              },
+              {
+                "R": 25,
+                "D": 14
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5788461538461539,
+          "dual": 0.5788461538461539,
+          "differentCodeFromArith": 87,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-HARM",
+          "ba": 0.4465201465201455,
+          "absoluteLower": 0.4051812505824248,
+          "vsLAST": {
+            "delta": -0.0228021978021978,
+            "lower": -0.043129310611449576,
+            "repairs": 7,
+            "harms": 19,
+            "flips": 26,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 19
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.10302197802197807,
+            "lower": -0.15581715334046783,
+            "repairs": 79,
+            "harms": 115,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 55
+              },
+              {
+                "R": 45,
+                "D": 60
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.04441391941391939,
+            "lower": -0.07224662929859114,
+            "repairs": 27,
+            "harms": 55,
+            "flips": 82,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 55
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.004761904761904762,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 2,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.03956043956043958,
+            "lower": -0.07244744744744745,
+            "repairs": 31,
+            "harms": 40,
+            "flips": 71,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 28
+              },
+              {
+                "R": 25,
+                "D": 12
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.574084249084249,
+          "dual": 0.574084249084249,
+          "differentCodeFromArith": 85,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-BAND",
+          "ba": 0.4465201465201455,
+          "absoluteLower": 0.4051812505824248,
+          "vsLAST": {
+            "delta": -0.0228021978021978,
+            "lower": -0.043129310611449576,
+            "repairs": 7,
+            "harms": 19,
+            "flips": 26,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 19
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.10302197802197807,
+            "lower": -0.15581715334046783,
+            "repairs": 79,
+            "harms": 115,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 55
+              },
+              {
+                "R": 45,
+                "D": 60
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.04441391941391939,
+            "lower": -0.07224662929859114,
+            "repairs": 27,
+            "harms": 55,
+            "flips": 82,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 55
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.004761904761904762,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 2,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.03956043956043958,
+            "lower": -0.07244744744744745,
+            "repairs": 31,
+            "harms": 40,
+            "flips": 71,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 28
+              },
+              {
+                "R": 25,
+                "D": 12
+              }
+            ]
+          },
+          "cover": 363,
+          "coverDual": 363,
+          "oracle": 0.5812271062271062,
+          "dual": 0.5788461538461538,
+          "differentCodeFromArith": 290,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-CROSS",
+          "ba": 0.49203296703296584,
+          "absoluteLower": 0.44225370292684474,
+          "vsLAST": {
+            "delta": 0.022710622710622713,
+            "lower": -0.025733525733525747,
+            "repairs": 61,
+            "harms": 57,
+            "flips": 118,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 18
+              },
+              {
+                "R": 27,
+                "D": 39
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05750915750915746,
+            "lower": -0.11738795626058833,
+            "repairs": 79,
+            "harms": 99,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 44
+              },
+              {
+                "R": 47,
+                "D": 55
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.0010989010989010837,
+            "lower": -0.043020084304487984,
+            "repairs": 63,
+            "harms": 75,
+            "flips": 138,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 13
+              },
+              {
+                "R": 14,
+                "D": 62
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.05027472527472529,
+            "lower": 0.004629629629629632,
+            "repairs": 54,
+            "harms": 36,
+            "flips": 90,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 18
+              },
+              {
+                "R": 27,
+                "D": 18
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.005952380952380957,
+            "lower": -0.02886710239651416,
+            "repairs": 71,
+            "harms": 64,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 37
+              },
+              {
+                "R": 47,
+                "D": 27
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5812271062271063,
+          "dual": 0.5812271062271063,
+          "differentCodeFromArith": 339,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "BAND-LAG7",
+          "ba": 0.4860805860805849,
+          "absoluteLower": 0.44862159248421346,
+          "vsLAST": {
+            "delta": 0.016758241758241747,
+            "lower": -0.015249194148276718,
+            "repairs": 29,
+            "harms": 32,
+            "flips": 61,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 32
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06346153846153847,
+            "lower": -0.11399711399711404,
+            "repairs": 75,
+            "harms": 102,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 35
+              },
+              {
+                "R": 39,
+                "D": 67
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.004853479853479872,
+            "lower": -0.03493349640727719,
+            "repairs": 49,
+            "harms": 68,
+            "flips": 117,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 68
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.04432234432234433,
+            "lower": 0.008188044831880443,
+            "repairs": 42,
+            "harms": 31,
+            "flips": 73,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 6
+              },
+              {
+                "R": 14,
+                "D": 25
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 363,
+          "coverDual": 361,
+          "oracle": 0.5338827838827839,
+          "dual": 0.5291208791208791,
+          "differentCodeFromArith": 333,
+          "concurrentGvsA": 2,
+          "concurrentHvsA": 5,
+          "priorGvsA": 1,
+          "priorHvsA": 3,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "cal": 366,
+      "cls": [
+        148,
+        217
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953665
+        },
+        {
+          "name": "ARITH",
+          "ba": 0.43908020924149976,
+          "absoluteLower": 0.41209692393389824,
+          "vsLAST": {
+            "delta": -0.0949526715655747,
+            "lower": -0.1446078431372548,
+            "repairs": 124,
+            "harms": 175,
+            "flips": 299,
+            "byClass": [
+              {
+                "R": 71,
+                "D": 50
+              },
+              {
+                "R": 53,
+                "D": 125
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05271515755386716,
+            "lower": -0.10136783971230415,
+            "repairs": 66,
+            "harms": 101,
+            "flips": 167,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 17
+              },
+              {
+                "R": 23,
+                "D": 84
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.0730321335160043,
+            "lower": -0.10910417806969509,
+            "repairs": 88,
+            "harms": 150,
+            "flips": 238,
+            "byClass": [
+              {
+                "R": 78,
+                "D": 13
+              },
+              {
+                "R": 10,
+                "D": 137
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.06639992527089293,
+            "lower": -0.12314735423811864,
+            "repairs": 81,
+            "harms": 128,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 20
+              },
+              {
+                "R": 22,
+                "D": 108
+              }
+            ]
+          },
+          "cover": 364,
+          "coverDual": 344,
+          "oracle": 0.5609197907585004,
+          "dual": 0.5467991032507161,
+          "differentCodeFromArith": 0,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "GEOM",
+          "ba": 0.45259372275501336,
+          "absoluteLower": 0.431511274794857,
+          "vsLAST": {
+            "delta": -0.08143915805206121,
+            "lower": -0.12637478849407782,
+            "repairs": 126,
+            "harms": 173,
+            "flips": 299,
+            "byClass": [
+              {
+                "R": 73,
+                "D": 48
+              },
+              {
+                "R": 53,
+                "D": 125
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03920164404035368,
+            "lower": -0.09033842794759825,
+            "repairs": 70,
+            "harms": 101,
+            "flips": 171,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 17
+              },
+              {
+                "R": 23,
+                "D": 84
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.013513513513513514,
+            "lower": 0,
+            "repairs": 4,
+            "harms": 0,
+            "flips": 4,
+            "byClass": [
+              {
+                "R": 4,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.05951862000249079,
+            "lower": -0.09653310865630663,
+            "repairs": 92,
+            "harms": 150,
+            "flips": 242,
+            "byClass": [
+              {
+                "R": 82,
+                "D": 13
+              },
+              {
+                "R": 10,
+                "D": 137
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.052886411757379445,
+            "lower": -0.10430503562371696,
+            "repairs": 84,
+            "harms": 127,
+            "flips": 211,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 19
+              },
+              {
+                "R": 22,
+                "D": 108
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 346,
+          "oracle": 0.5474062772449869,
+          "dual": 0.5400423464939594,
+          "differentCodeFromArith": 4,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "HARM",
+          "ba": 0.5486361937974844,
+          "absoluteLower": 0.5226666666666664,
+          "vsLAST": {
+            "delta": 0.014603312990409768,
+            "lower": -0.01017433031646723,
+            "repairs": 39,
+            "harms": 28,
+            "flips": 67,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 19
+              },
+              {
+                "R": 30,
+                "D": 9
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.056840827002117324,
+            "lower": 0.010105340519353254,
+            "repairs": 112,
+            "harms": 85,
+            "flips": 197,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 45
+              },
+              {
+                "R": 72,
+                "D": 40
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.10955598455598452,
+            "lower": 0.053926920113023344,
+            "repairs": 210,
+            "harms": 148,
+            "flips": 358,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 87
+              },
+              {
+                "R": 154,
+                "D": 61
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.03652385103998008,
+            "lower": -0.005420137187653128,
+            "repairs": 62,
+            "harms": 62,
+            "flips": 124,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 10
+              },
+              {
+                "R": 18,
+                "D": 52
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.04315605928509153,
+            "lower": -0.007992405683488486,
+            "repairs": 83,
+            "harms": 68,
+            "flips": 151,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 29
+              },
+              {
+                "R": 46,
+                "D": 39
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 347,
+          "oracle": 0.5486361937974841,
+          "dual": 0.5389681155810188,
+          "differentCodeFromArith": 7,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "BAND",
+          "ba": 0.4955473907086822,
+          "absoluteLower": 0.48657718120805327,
+          "vsLAST": {
+            "delta": -0.03848549009839323,
+            "lower": -0.07100313479623824,
+            "repairs": 80,
+            "harms": 134,
+            "flips": 214,
+            "byClass": [
+              {
+                "R": 80,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 134
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.003752023913314234,
+            "lower": -0.03721821175278622,
+            "repairs": 86,
+            "harms": 124,
+            "flips": 210,
+            "byClass": [
+              {
+                "R": 85,
+                "D": 0
+              },
+              {
+                "R": 1,
+                "D": 124
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.056467181467181514,
+            "lower": 0.028505677618759682,
+            "repairs": 59,
+            "harms": 62,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 62
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.01656495204882282,
+            "lower": -0.04696106950547728,
+            "repairs": 124,
+            "harms": 189,
+            "flips": 313,
+            "byClass": [
+              {
+                "R": 124,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 189
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.009932743803711546,
+            "lower": -0.0582206255283179,
+            "repairs": 98,
+            "harms": 148,
+            "flips": 246,
+            "byClass": [
+              {
+                "R": 98,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 148
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 340,
+          "oracle": 0.5632239382239383,
+          "dual": 0.5467991032507162,
+          "differentCodeFromArith": 266,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-ARITH",
+          "ba": 0.5121123427575032,
+          "absoluteLower": 0.47941666666666605,
+          "vsLAST": {
+            "delta": -0.021920538049570303,
+            "lower": -0.05911624203821655,
+            "repairs": 67,
+            "harms": 56,
+            "flips": 123,
+            "byClass": [
+              {
+                "R": 3,
+                "D": 47
+              },
+              {
+                "R": 64,
+                "D": 9
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.020316975962137225,
+            "lower": -0.027443949085740126,
+            "repairs": 102,
+            "harms": 75,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 56
+              },
+              {
+                "R": 85,
+                "D": 19
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.0730321335160043,
+            "lower": 0.02884366087632881,
+            "repairs": 150,
+            "harms": 88,
+            "flips": 238,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 78
+              },
+              {
+                "R": 137,
+                "D": 10
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.006632208245111463,
+            "lower": -0.04671003016591255,
+            "repairs": 75,
+            "harms": 60,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 42
+              },
+              {
+                "R": 59,
+                "D": 18
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5340328808070743,
+          "dual": 0.5340328808070743,
+          "differentCodeFromArith": 79,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-GEOM",
+          "ba": 0.5131865736704437,
+          "absoluteLower": 0.47956496293406065,
+          "vsLAST": {
+            "delta": -0.020846307136629712,
+            "lower": -0.05869905956112852,
+            "repairs": 66,
+            "harms": 55,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 3,
+                "D": 46
+              },
+              {
+                "R": 63,
+                "D": 9
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.02139120687507782,
+            "lower": -0.028693588242944455,
+            "repairs": 102,
+            "harms": 75,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 56
+              },
+              {
+                "R": 84,
+                "D": 19
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.07410636442894494,
+            "lower": 0.02821999588279693,
+            "repairs": 150,
+            "harms": 88,
+            "flips": 238,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 78
+              },
+              {
+                "R": 136,
+                "D": 10
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.0010742309129405905,
+            "lower": -0.004672897196261682,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 1
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0077064391580520565,
+            "lower": -0.04262672811059909,
+            "repairs": 74,
+            "harms": 59,
+            "flips": 133,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 41
+              },
+              {
+                "R": 58,
+                "D": 18
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5340328808070745,
+          "dual": 0.5340328808070745,
+          "differentCodeFromArith": 79,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-HARM",
+          "ba": 0.5131865736704437,
+          "absoluteLower": 0.48060606060606087,
+          "vsLAST": {
+            "delta": -0.020846307136629712,
+            "lower": -0.058463949843260185,
+            "repairs": 65,
+            "harms": 54,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 3,
+                "D": 46
+              },
+              {
+                "R": 62,
+                "D": 8
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.02139120687507782,
+            "lower": -0.028283567835996705,
+            "repairs": 103,
+            "harms": 76,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 56
+              },
+              {
+                "R": 85,
+                "D": 20
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.07410636442894494,
+            "lower": 0.029067590338887866,
+            "repairs": 151,
+            "harms": 89,
+            "flips": 240,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 78
+              },
+              {
+                "R": 137,
+                "D": 11
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.0010742309129405905,
+            "lower": -0.004878048780487805,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 0
+              },
+              {
+                "R": 1,
+                "D": 2
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0077064391580520565,
+            "lower": -0.04317829457364342,
+            "repairs": 73,
+            "harms": 58,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 41
+              },
+              {
+                "R": 57,
+                "D": 17
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5340328808070743,
+          "dual": 0.5340328808070743,
+          "differentCodeFromArith": 79,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-BAND",
+          "ba": 0.5131865736704437,
+          "absoluteLower": 0.48060606060606087,
+          "vsLAST": {
+            "delta": -0.020846307136629712,
+            "lower": -0.058463949843260185,
+            "repairs": 65,
+            "harms": 54,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 3,
+                "D": 46
+              },
+              {
+                "R": 62,
+                "D": 8
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.02139120687507782,
+            "lower": -0.028283567835996705,
+            "repairs": 103,
+            "harms": 76,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 56
+              },
+              {
+                "R": 85,
+                "D": 20
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.07410636442894494,
+            "lower": 0.029067590338887866,
+            "repairs": 151,
+            "harms": 89,
+            "flips": 240,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 78
+              },
+              {
+                "R": 137,
+                "D": 11
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.0010742309129405905,
+            "lower": -0.004878048780487805,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 0
+              },
+              {
+                "R": 1,
+                "D": 2
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0077064391580520565,
+            "lower": -0.04317829457364342,
+            "repairs": 73,
+            "harms": 58,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 41
+              },
+              {
+                "R": 57,
+                "D": 17
+              }
+            ]
+          },
+          "cover": 361,
+          "coverDual": 361,
+          "oracle": 0.5363370282725123,
+          "dual": 0.5340328808070745,
+          "differentCodeFromArith": 283,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-CROSS",
+          "ba": 0.4725993274380368,
+          "absoluteLower": 0.43082380764682665,
+          "vsLAST": {
+            "delta": -0.06143355336903724,
+            "lower": -0.09593276162068108,
+            "repairs": 50,
+            "harms": 72,
+            "flips": 122,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 29
+              },
+              {
+                "R": 31,
+                "D": 43
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.019196039357329678,
+            "lower": -0.0678509864010726,
+            "repairs": 83,
+            "harms": 89,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 36
+              },
+              {
+                "R": 52,
+                "D": 53
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.033519118196537565,
+            "lower": -0.030015673981191218,
+            "repairs": 122,
+            "harms": 93,
+            "flips": 215,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 58
+              },
+              {
+                "R": 95,
+                "D": 35
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.03951301531946681,
+            "lower": -0.07965044905343417,
+            "repairs": 34,
+            "harms": 67,
+            "flips": 101,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 67
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.03288080707435546,
+            "lower": -0.08953944145026949,
+            "repairs": 70,
+            "harms": 88,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 29
+              },
+              {
+                "R": 33,
+                "D": 59
+              }
+            ]
+          },
+          "cover": 364,
+          "coverDual": 364,
+          "oracle": 0.5534935857516503,
+          "dual": 0.5534935857516503,
+          "differentCodeFromArith": 321,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        },
+        {
+          "name": "BAND-LAG7",
+          "ba": 0.5054801345123922,
+          "absoluteLower": 0.45665812639600545,
+          "vsLAST": {
+            "delta": -0.028552746294681776,
+            "lower": -0.08479997503588593,
+            "repairs": 75,
+            "harms": 79,
+            "flips": 154,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 41
+              },
+              {
+                "R": 52,
+                "D": 38
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.013684767717025783,
+            "lower": -0.05909090909090907,
+            "repairs": 85,
+            "harms": 73,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 38
+              },
+              {
+                "R": 60,
+                "D": 35
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.06639992527089293,
+            "lower": 0.0016536090418699714,
+            "repairs": 128,
+            "harms": 81,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 20,
+                "D": 59
+              },
+              {
+                "R": 108,
+                "D": 22
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.006632208245111463,
+            "lower": -0.06220908868201872,
+            "repairs": 60,
+            "harms": 75,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 16
+              },
+              {
+                "R": 18,
+                "D": 59
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 361,
+          "coverDual": 360,
+          "oracle": 0.5374112591854527,
+          "dual": 0.5340328808070743,
+          "differentCodeFromArith": 326,
+          "concurrentGvsA": 4,
+          "concurrentHvsA": 7,
+          "priorGvsA": 2,
+          "priorHvsA": 4,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "cal": 365,
+      "cls": [
+        186,
+        179
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150308
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568756
+        },
+        {
+          "name": "ARITH",
+          "ba": 0.5658527061933095,
+          "absoluteLower": 0.5314791441278995,
+          "vsLAST": {
+            "delta": 0.009536252778278367,
+            "lower": -0.006803027572535595,
+            "repairs": 14,
+            "harms": 11,
+            "flips": 25,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 11
+              },
+              {
+                "R": 14,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05238181053643296,
+            "lower": 0.013609022556390975,
+            "repairs": 61,
+            "harms": 43,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 38
+              },
+              {
+                "R": 43,
+                "D": 5
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.00036042530185618734,
+            "lower": -0.0253003003003003,
+            "repairs": 29,
+            "harms": 30,
+            "flips": 59,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 30
+              },
+              {
+                "R": 29,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.04448248933741815,
+            "lower": -0.01968930635838151,
+            "repairs": 94,
+            "harms": 78,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 43
+              },
+              {
+                "R": 49,
+                "D": 35
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5658527061933081,
+          "dual": 0.5658527061933081,
+          "differentCodeFromArith": 0,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "GEOM",
+          "ba": 0.5658527061933095,
+          "absoluteLower": 0.5314791441278995,
+          "vsLAST": {
+            "delta": 0.009536252778278367,
+            "lower": -0.006803027572535595,
+            "repairs": 14,
+            "harms": 11,
+            "flips": 25,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 11
+              },
+              {
+                "R": 14,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05238181053643296,
+            "lower": 0.013609022556390975,
+            "repairs": 61,
+            "harms": 43,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 38
+              },
+              {
+                "R": 43,
+                "D": 5
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.00036042530185618734,
+            "lower": -0.0253003003003003,
+            "repairs": 29,
+            "harms": 30,
+            "flips": 59,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 30
+              },
+              {
+                "R": 29,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.04448248933741815,
+            "lower": -0.01968930635838151,
+            "repairs": 94,
+            "harms": 78,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 43
+              },
+              {
+                "R": 49,
+                "D": 35
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5658527061933081,
+          "dual": 0.5658527061933081,
+          "differentCodeFromArith": 1,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "HARM",
+          "ba": 0.5629542860575492,
+          "absoluteLower": 0.525808682058682,
+          "vsLAST": {
+            "delta": 0.0066378326425181695,
+            "lower": -0.010016819847419957,
+            "repairs": 12,
+            "harms": 10,
+            "flips": 22,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 10
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.04948339040067276,
+            "lower": 0.007669172932330834,
+            "repairs": 59,
+            "harms": 42,
+            "flips": 101,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 37
+              },
+              {
+                "R": 41,
+                "D": 5
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.002898420135760197,
+            "lower": -0.011111111111111112,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 2
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.00253799483390401,
+            "lower": -0.030521676126071724,
+            "repairs": 27,
+            "harms": 29,
+            "flips": 56,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 29
+              },
+              {
+                "R": 27,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.041584069201657956,
+            "lower": -0.023458646616541352,
+            "repairs": 94,
+            "harms": 79,
+            "flips": 173,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 43
+              },
+              {
+                "R": 48,
+                "D": 36
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5629542860575478,
+          "dual": 0.5629542860575478,
+          "differentCodeFromArith": 4,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "BAND",
+          "ba": 0.56564245810056,
+          "absoluteLower": 0.530478279156403,
+          "vsLAST": {
+            "delta": 0.00932600468552892,
+            "lower": -0.005705020417967811,
+            "repairs": 13,
+            "harms": 10,
+            "flips": 23,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 10
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05217156244368352,
+            "lower": 0.010112393316504383,
+            "repairs": 60,
+            "harms": 42,
+            "flips": 102,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 37
+              },
+              {
+                "R": 41,
+                "D": 5
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.0002102480927494441,
+            "lower": -0.008913540163540163,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4,
+            "byClass": [
+              {
+                "R": 2,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 2
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.0001501772091067389,
+            "lower": -0.026437541308658302,
+            "repairs": 27,
+            "harms": 28,
+            "flips": 55,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 28
+              },
+              {
+                "R": 27,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.044272241244668706,
+            "lower": -0.019246937304828245,
+            "repairs": 95,
+            "harms": 79,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 43
+              },
+              {
+                "R": 48,
+                "D": 36
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 361,
+          "oracle": 0.5685408782363188,
+          "dual": 0.5629542860575478,
+          "differentCodeFromArith": 222,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-ARITH",
+          "ba": 0.5654922808914528,
+          "absoluteLower": 0.5391094162863322,
+          "vsLAST": {
+            "delta": 0.00917582747642218,
+            "lower": -0.011611488313405038,
+            "repairs": 19,
+            "harms": 15,
+            "flips": 34,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 15
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.052021385234576785,
+            "lower": 0.023684210526315787,
+            "repairs": 64,
+            "harms": 45,
+            "flips": 109,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 27
+              },
+              {
+                "R": 27,
+                "D": 18
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.00036042530185618734,
+            "lower": -0.027113501171663768,
+            "repairs": 30,
+            "harms": 29,
+            "flips": 59,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 29
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.044122064035561966,
+            "lower": -0.013696161470535229,
+            "repairs": 94,
+            "harms": 77,
+            "flips": 171,
+            "byClass": [
+              {
+                "R": 60,
+                "D": 28
+              },
+              {
+                "R": 34,
+                "D": 49
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 333,
+          "oracle": 0.5654922808914519,
+          "dual": 0.5654922808914519,
+          "differentCodeFromArith": 106,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-GEOM",
+          "ba": 0.5599056887126818,
+          "absoluteLower": 0.5357357357357342,
+          "vsLAST": {
+            "delta": 0.00358923529765123,
+            "lower": -0.01734546765182915,
+            "repairs": 19,
+            "harms": 17,
+            "flips": 36,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 17
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.04643479305580584,
+            "lower": 0.01877107418111753,
+            "repairs": 62,
+            "harms": 45,
+            "flips": 107,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 27
+              },
+              {
+                "R": 25,
+                "D": 18
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.005947017480627133,
+            "lower": -0.03198198198198197,
+            "repairs": 30,
+            "harms": 31,
+            "flips": 61,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 31
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.00558659217877095,
+            "lower": -0.011299435028248588,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 2
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.03853547185679102,
+            "lower": -0.017536729287090543,
+            "repairs": 94,
+            "harms": 79,
+            "flips": 173,
+            "byClass": [
+              {
+                "R": 60,
+                "D": 28
+              },
+              {
+                "R": 34,
+                "D": 51
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 333,
+          "oracle": 0.5599056887126809,
+          "dual": 0.5599056887126809,
+          "differentCodeFromArith": 106,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-HARM",
+          "ba": 0.5571123926232964,
+          "absoluteLower": 0.5342035690680769,
+          "vsLAST": {
+            "delta": 0.0007959392082657574,
+            "lower": -0.02072072072072072,
+            "repairs": 19,
+            "harms": 18,
+            "flips": 37,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 18
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.04364149696642037,
+            "lower": 0.01644144144144145,
+            "repairs": 61,
+            "harms": 45,
+            "flips": 106,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 27
+              },
+              {
+                "R": 24,
+                "D": 18
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.008740313570012606,
+            "lower": -0.035383597883597864,
+            "repairs": 30,
+            "harms": 32,
+            "flips": 62,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 32
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.008379888268156424,
+            "lower": -0.017142857142857144,
+            "repairs": 0,
+            "harms": 3,
+            "flips": 3,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 3
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.03574217576740555,
+            "lower": -0.018468468468468478,
+            "repairs": 93,
+            "harms": 79,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 60,
+                "D": 28
+              },
+              {
+                "R": 33,
+                "D": 51
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 333,
+          "oracle": 0.5571123926232955,
+          "dual": 0.5571123926232955,
+          "differentCodeFromArith": 105,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-BAND",
+          "ba": 0.5654922808914528,
+          "absoluteLower": 0.5391094162863322,
+          "vsLAST": {
+            "delta": 0.00917582747642218,
+            "lower": -0.011611488313405038,
+            "repairs": 19,
+            "harms": 15,
+            "flips": 34,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 15
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.052021385234576785,
+            "lower": 0.023684210526315787,
+            "repairs": 64,
+            "harms": 45,
+            "flips": 109,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 27
+              },
+              {
+                "R": 27,
+                "D": 18
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.00036042530185618734,
+            "lower": -0.027113501171663768,
+            "repairs": 30,
+            "harms": 29,
+            "flips": 59,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 29
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.044122064035561966,
+            "lower": -0.013696161470535229,
+            "repairs": 94,
+            "harms": 77,
+            "flips": 171,
+            "byClass": [
+              {
+                "R": 60,
+                "D": 28
+              },
+              {
+                "R": 34,
+                "D": 49
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 330,
+          "oracle": 0.565492280891452,
+          "dual": 0.565492280891452,
+          "differentCodeFromArith": 247,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-CROSS",
+          "ba": 0.5426052742235852,
+          "absoluteLower": 0.5048872180451128,
+          "vsLAST": {
+            "delta": -0.013711179191445919,
+            "lower": -0.048368683530613465,
+            "repairs": 57,
+            "harms": 63,
+            "flips": 120,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 48
+              },
+              {
+                "R": 38,
+                "D": 15
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.02913437856670871,
+            "lower": -0.012104283054003698,
+            "repairs": 89,
+            "harms": 80,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 64
+              },
+              {
+                "R": 63,
+                "D": 16
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.023247431969724282,
+            "lower": -0.05885885885885886,
+            "repairs": 55,
+            "harms": 64,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 42
+              },
+              {
+                "R": 31,
+                "D": 22
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.022887006667868106,
+            "lower": -0.05305625676162998,
+            "repairs": 38,
+            "harms": 48,
+            "flips": 86,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 48
+              },
+              {
+                "R": 38,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.02123505736769387,
+            "lower": -0.049092111592111576,
+            "repairs": 87,
+            "harms": 80,
+            "flips": 167,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 50
+              },
+              {
+                "R": 53,
+                "D": 30
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 333,
+          "oracle": 0.5654922808914519,
+          "dual": 0.5654922808914519,
+          "differentCodeFromArith": 311,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "BAND-LAG7",
+          "ba": 0.521370216855891,
+          "absoluteLower": 0.4673220298220303,
+          "vsLAST": {
+            "delta": -0.034946236559139796,
+            "lower": -0.11025641025641024,
+            "repairs": 82,
+            "harms": 95,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 51
+              },
+              {
+                "R": 44,
+                "D": 44
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.007899321199014835,
+            "lower": -0.06055098239500086,
+            "repairs": 93,
+            "harms": 91,
+            "flips": 184,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 58
+              },
+              {
+                "R": 57,
+                "D": 33
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.04448248933741815,
+            "lower": -0.12006667868084342,
+            "repairs": 78,
+            "harms": 94,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 45
+              },
+              {
+                "R": 35,
+                "D": 49
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.044122064035561966,
+            "lower": -0.11381515733845782,
+            "repairs": 77,
+            "harms": 94,
+            "flips": 171,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 60
+              },
+              {
+                "R": 49,
+                "D": 34
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 359,
+          "oracle": 0.5563164534150297,
+          "dual": 0.5563164534150297,
+          "differentCodeFromArith": 302,
+          "concurrentGvsA": 1,
+          "concurrentHvsA": 4,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130433
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679392
+        },
+        {
+          "name": "ARITH",
+          "ba": 0.45998617622310217,
+          "absoluteLower": 0.42137606940595285,
+          "vsLAST": {
+            "delta": -0.029961533838201597,
+            "lower": -0.09847119601129331,
+            "repairs": 100,
+            "harms": 114,
+            "flips": 214,
+            "byClass": [
+              {
+                "R": 80,
+                "D": 36
+              },
+              {
+                "R": 20,
+                "D": 78
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.042402933044837096,
+            "lower": -0.08761072685353721,
+            "repairs": 67,
+            "harms": 84,
+            "flips": 151,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 26
+              },
+              {
+                "R": 24,
+                "D": 58
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.04597908402452223,
+            "lower": -0.095250348126173,
+            "repairs": 126,
+            "harms": 150,
+            "flips": 276,
+            "byClass": [
+              {
+                "R": 121,
+                "D": 13
+              },
+              {
+                "R": 5,
+                "D": 137
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.05241014545017417,
+            "lower": -0.10867269984917044,
+            "repairs": 81,
+            "harms": 104,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 68,
+                "D": 15
+              },
+              {
+                "R": 13,
+                "D": 89
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5670453179468686,
+          "dual": 0.5670453179468686,
+          "differentCodeFromArith": 0,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "GEOM",
+          "ba": 0.45998617622310217,
+          "absoluteLower": 0.42137606940595285,
+          "vsLAST": {
+            "delta": -0.029961533838201597,
+            "lower": -0.09847119601129331,
+            "repairs": 100,
+            "harms": 114,
+            "flips": 214,
+            "byClass": [
+              {
+                "R": 80,
+                "D": 36
+              },
+              {
+                "R": 20,
+                "D": 78
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.042402933044837096,
+            "lower": -0.08761072685353721,
+            "repairs": 67,
+            "harms": 84,
+            "flips": 151,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 26
+              },
+              {
+                "R": 24,
+                "D": 58
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.04597908402452223,
+            "lower": -0.095250348126173,
+            "repairs": 126,
+            "harms": 150,
+            "flips": 276,
+            "byClass": [
+              {
+                "R": 121,
+                "D": 13
+              },
+              {
+                "R": 5,
+                "D": 137
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.05241014545017417,
+            "lower": -0.10867269984917044,
+            "repairs": 81,
+            "harms": 104,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 68,
+                "D": 15
+              },
+              {
+                "R": 13,
+                "D": 89
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5670453179468686,
+          "dual": 0.5670453179468686,
+          "differentCodeFromArith": 0,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "HARM",
+          "ba": 0.4441038586368548,
+          "absoluteLower": 0.4092963007591278,
+          "vsLAST": {
+            "delta": -0.045843851424450084,
+            "lower": -0.07793358155176552,
+            "repairs": 21,
+            "harms": 36,
+            "flips": 57,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 36
+              },
+              {
+                "R": 21,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.058285250631085514,
+            "lower": -0.11188202078452572,
+            "repairs": 103,
+            "harms": 121,
+            "flips": 224,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 87
+              },
+              {
+                "R": 79,
+                "D": 34
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.01588231758624835,
+            "lower": -0.06624163501537347,
+            "repairs": 79,
+            "harms": 80,
+            "flips": 159,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 80
+              },
+              {
+                "R": 79,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.06186140161077047,
+            "lower": -0.09746272246272242,
+            "repairs": 47,
+            "harms": 72,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 13
+              },
+              {
+                "R": 6,
+                "D": 59
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.06829246303642263,
+            "lower": -0.1105105105105105,
+            "repairs": 58,
+            "harms": 82,
+            "flips": 140,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 41
+              },
+              {
+                "R": 44,
+                "D": 41
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5645510277677606,
+          "dual": 0.5645510277677606,
+          "differentCodeFromArith": 3,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "BAND",
+          "ba": 0.45998617622310217,
+          "absoluteLower": 0.42137606940595285,
+          "vsLAST": {
+            "delta": -0.029961533838201597,
+            "lower": -0.09847119601129331,
+            "repairs": 100,
+            "harms": 114,
+            "flips": 214,
+            "byClass": [
+              {
+                "R": 80,
+                "D": 36
+              },
+              {
+                "R": 20,
+                "D": 78
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.042402933044837096,
+            "lower": -0.08761072685353721,
+            "repairs": 67,
+            "harms": 84,
+            "flips": 151,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 26
+              },
+              {
+                "R": 24,
+                "D": 58
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.04597908402452223,
+            "lower": -0.095250348126173,
+            "repairs": 126,
+            "harms": 150,
+            "flips": 276,
+            "byClass": [
+              {
+                "R": 121,
+                "D": 13
+              },
+              {
+                "R": 5,
+                "D": 137
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.05241014545017417,
+            "lower": -0.10867269984917044,
+            "repairs": 81,
+            "harms": 104,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 68,
+                "D": 15
+              },
+              {
+                "R": 13,
+                "D": 89
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.5672106022358456,
+          "dual": 0.5643857434787835,
+          "differentCodeFromArith": 245,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-ARITH",
+          "ba": 0.5059652602476266,
+          "absoluteLower": 0.4787083784108666,
+          "vsLAST": {
+            "delta": 0.016017550186320305,
+            "lower": -0.020258464875286184,
+            "repairs": 74,
+            "harms": 64,
+            "flips": 138,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 64
+              },
+              {
+                "R": 74,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.0035761509796849193,
+            "lower": -0.03384418901660282,
+            "repairs": 114,
+            "harms": 107,
+            "flips": 221,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 100
+              },
+              {
+                "R": 105,
+                "D": 7
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.04597908402452223,
+            "lower": -0.004851889683350477,
+            "repairs": 150,
+            "harms": 126,
+            "flips": 276,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 121
+              },
+              {
+                "R": 137,
+                "D": 5
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.006431061425652142,
+            "lower": -0.0466817496229261,
+            "repairs": 73,
+            "harms": 72,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 12,
+                "D": 67
+              },
+              {
+                "R": 61,
+                "D": 5
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5165885322755139,
+          "dual": 0.5165885322755139,
+          "differentCodeFromArith": 100,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-GEOM",
+          "ba": 0.5033056857795415,
+          "absoluteLower": 0.4771417303725278,
+          "vsLAST": {
+            "delta": 0.013357975718235207,
+            "lower": -0.023362235067437384,
+            "repairs": 73,
+            "harms": 64,
+            "flips": 137,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 64
+              },
+              {
+                "R": 73,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.0009165765115998173,
+            "lower": -0.037095418242959255,
+            "repairs": 113,
+            "harms": 107,
+            "flips": 220,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 100
+              },
+              {
+                "R": 104,
+                "D": 7
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.043319509556437104,
+            "lower": -0.006690076890476506,
+            "repairs": 149,
+            "harms": 126,
+            "flips": 275,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 121
+              },
+              {
+                "R": 136,
+                "D": 5
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.0078125,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 1
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.00909063589373725,
+            "lower": -0.04993090188067055,
+            "repairs": 73,
+            "harms": 73,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 12,
+                "D": 67
+              },
+              {
+                "R": 61,
+                "D": 6
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5165885322755139,
+          "dual": 0.5165885322755139,
+          "differentCodeFromArith": 100,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-HARM",
+          "ba": 0.5006461113114564,
+          "absoluteLower": 0.4717000960845541,
+          "vsLAST": {
+            "delta": 0.010698401250150102,
+            "lower": -0.025771799963892398,
+            "repairs": 72,
+            "harms": 64,
+            "flips": 136,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 64
+              },
+              {
+                "R": 72,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.001742997956485289,
+            "lower": -0.04001702852277564,
+            "repairs": 112,
+            "harms": 107,
+            "flips": 219,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 100
+              },
+              {
+                "R": 103,
+                "D": 7
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.040659935088352,
+            "lower": -0.009242424242424205,
+            "repairs": 148,
+            "harms": 126,
+            "flips": 274,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 121
+              },
+              {
+                "R": 135,
+                "D": 5
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.005319148936170213,
+            "lower": -0.011363636363636364,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 2
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.011750210361822357,
+            "lower": -0.05188593570260937,
+            "repairs": 72,
+            "harms": 73,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 12,
+                "D": 67
+              },
+              {
+                "R": 60,
+                "D": 6
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5139289578074289,
+          "dual": 0.5139289578074289,
+          "differentCodeFromArith": 101,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-BAND",
+          "ba": 0.5006461113114564,
+          "absoluteLower": 0.4717000960845541,
+          "vsLAST": {
+            "delta": 0.010698401250150102,
+            "lower": -0.025771799963892398,
+            "repairs": 72,
+            "harms": 64,
+            "flips": 136,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 64
+              },
+              {
+                "R": 72,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.001742997956485289,
+            "lower": -0.04001702852277564,
+            "repairs": 112,
+            "harms": 107,
+            "flips": 219,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 100
+              },
+              {
+                "R": 103,
+                "D": 7
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.040659935088352,
+            "lower": -0.009242424242424205,
+            "repairs": 148,
+            "harms": 126,
+            "flips": 274,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 121
+              },
+              {
+                "R": 135,
+                "D": 5
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.005319148936170213,
+            "lower": -0.011363636363636364,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 2
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.011750210361822357,
+            "lower": -0.05188593570260937,
+            "repairs": 72,
+            "harms": 73,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 12,
+                "D": 67
+              },
+              {
+                "R": 60,
+                "D": 6
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.5192481067435989,
+          "dual": 0.5139289578074288,
+          "differentCodeFromArith": 267,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-CROSS",
+          "ba": 0.5247175141242937,
+          "absoluteLower": 0.49090799614643643,
+          "vsLAST": {
+            "delta": 0.0347698040629882,
+            "lower": -0.022609896709104016,
+            "repairs": 107,
+            "harms": 92,
+            "flips": 199,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 64
+              },
+              {
+                "R": 74,
+                "D": 28
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.022328404856352832,
+            "lower": -0.009217558397886287,
+            "repairs": 99,
+            "harms": 87,
+            "flips": 186,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 71
+              },
+              {
+                "R": 86,
+                "D": 16
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.06473133790119011,
+            "lower": 0.011127819548872184,
+            "repairs": 127,
+            "harms": 98,
+            "flips": 225,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 91
+              },
+              {
+                "R": 111,
+                "D": 7
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.018752253876667867,
+            "lower": -0.015133317319240919,
+            "repairs": 33,
+            "harms": 28,
+            "flips": 61,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 28
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.012321192451015737,
+            "lower": -0.03855990852741169,
+            "repairs": 83,
+            "harms": 77,
+            "flips": 160,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 54
+              },
+              {
+                "R": 51,
+                "D": 23
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5353407861521817,
+          "dual": 0.5353407861521817,
+          "differentCodeFromArith": 327,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        },
+        {
+          "name": "BAND-LAG7",
+          "ba": 0.5123963216732773,
+          "absoluteLower": 0.46866278364276187,
+          "vsLAST": {
+            "delta": 0.022448611611972553,
+            "lower": -0.03225079613050532,
+            "repairs": 83,
+            "harms": 74,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 37
+              },
+              {
+                "R": 55,
+                "D": 37
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.0100072124053372,
+            "lower": -0.04813945086705204,
+            "repairs": 100,
+            "harms": 94,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 67
+              },
+              {
+                "R": 69,
+                "D": 27
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.05241014545017417,
+            "lower": -0.006013745704467385,
+            "repairs": 104,
+            "harms": 81,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 68
+              },
+              {
+                "R": 89,
+                "D": 13
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.006431061425652142,
+            "lower": -0.03794025724245701,
+            "repairs": 72,
+            "harms": 73,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 67,
+                "D": 12
+              },
+              {
+                "R": 5,
+                "D": 61
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 362,
+          "oracle": 0.5610650318547903,
+          "dual": 0.5582401730977281,
+          "differentCodeFromArith": 298,
+          "concurrentGvsA": 0,
+          "concurrentHvsA": 3,
+          "priorGvsA": 2,
+          "priorHvsA": 3,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "cal": 365,
+      "cls": [
+        333,
+        398
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5736188449756288
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585683
+        },
+        {
+          "name": "ARITH",
+          "ba": 0.5654662199888324,
+          "absoluteLower": 0.5335687311178223,
+          "vsLAST": {
+            "delta": -0.00815262498679584,
+            "lower": -0.023666242771066093,
+            "repairs": 21,
+            "harms": 23,
+            "flips": 44,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 23
+              },
+              {
+                "R": 21,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03554182323026539,
+            "lower": -0.0008152912401485708,
+            "repairs": 143,
+            "harms": 111,
+            "flips": 254,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 65
+              },
+              {
+                "R": 97,
+                "D": 46
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.011913923974225454,
+            "lower": -0.01148168192546491,
+            "repairs": 80,
+            "harms": 59,
+            "flips": 139,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 59
+              },
+              {
+                "R": 80,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.06827304691626296,
+            "lower": 0.022162313828980505,
+            "repairs": 214,
+            "harms": 170,
+            "flips": 384,
+            "byClass": [
+              {
+                "R": 117,
+                "D": 64
+              },
+              {
+                "R": 97,
+                "D": 106
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5784025231261412,
+          "dual": 0.5784025231261412,
+          "differentCodeFromArith": 0,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "GEOM",
+          "ba": 0.5657114400832988,
+          "absoluteLower": 0.5336216012084573,
+          "vsLAST": {
+            "delta": -0.007907404892329512,
+            "lower": -0.02245705244122965,
+            "repairs": 20,
+            "harms": 22,
+            "flips": 42,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 22
+              },
+              {
+                "R": 20,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03578704332473172,
+            "lower": -0.0013498346831680207,
+            "repairs": 142,
+            "harms": 110,
+            "flips": 252,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 64
+              },
+              {
+                "R": 96,
+                "D": 46
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.0002452200944663256,
+            "lower": -0.002564102564102564,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 1
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.012159144068691778,
+            "lower": -0.010882094215427547,
+            "repairs": 79,
+            "harms": 58,
+            "flips": 137,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 58
+              },
+              {
+                "R": 79,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.06851826701072929,
+            "lower": 0.022025373470460127,
+            "repairs": 214,
+            "harms": 170,
+            "flips": 384,
+            "byClass": [
+              {
+                "R": 118,
+                "D": 64
+              },
+              {
+                "R": 96,
+                "D": 106
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5761351804065372,
+          "dual": 0.5761351804065372,
+          "differentCodeFromArith": 6,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "HARM",
+          "ba": 0.5672129415848003,
+          "absoluteLower": 0.5357670283303199,
+          "vsLAST": {
+            "delta": -0.006405903390828009,
+            "lower": -0.02038504246571231,
+            "repairs": 20,
+            "harms": 21,
+            "flips": 41,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 21
+              },
+              {
+                "R": 20,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03728854482623322,
+            "lower": -0.000030372518944860906,
+            "repairs": 142,
+            "harms": 109,
+            "flips": 251,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 63
+              },
+              {
+                "R": 96,
+                "D": 46
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": 0.001746721595967827,
+            "lower": -0.0024096385542168677,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3,
+            "byClass": [
+              {
+                "R": 2,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 1
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.013660645570193277,
+            "lower": -0.009538878842676308,
+            "repairs": 79,
+            "harms": 57,
+            "flips": 136,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 57
+              },
+              {
+                "R": 79,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.07001976851223082,
+            "lower": 0.02326204015143516,
+            "repairs": 215,
+            "harms": 170,
+            "flips": 385,
+            "byClass": [
+              {
+                "R": 119,
+                "D": 64
+              },
+              {
+                "R": 96,
+                "D": 106
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5791381834095403,
+          "dual": 0.5791381834095403,
+          "differentCodeFromArith": 9,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "BAND",
+          "ba": 0.56470037877073,
+          "absoluteLower": 0.5327270112332343,
+          "vsLAST": {
+            "delta": -0.008918466204898366,
+            "lower": -0.025221650489806326,
+            "repairs": 22,
+            "harms": 25,
+            "flips": 47,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 22
+              },
+              {
+                "R": 21,
+                "D": 3
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03477598201216287,
+            "lower": -0.0025171813571021303,
+            "repairs": 143,
+            "harms": 112,
+            "flips": 255,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 63
+              },
+              {
+                "R": 97,
+                "D": 49
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.0007658412181025247,
+            "lower": -0.006329208848893889,
+            "repairs": 2,
+            "harms": 3,
+            "flips": 5,
+            "byClass": [
+              {
+                "R": 2,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 3
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.011148082756122932,
+            "lower": -0.011880431162382299,
+            "repairs": 80,
+            "harms": 60,
+            "flips": 140,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 57
+              },
+              {
+                "R": 80,
+                "D": 3
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.06750720569816049,
+            "lower": 0.02087025675982732,
+            "repairs": 214,
+            "harms": 171,
+            "flips": 385,
+            "byClass": [
+              {
+                "R": 119,
+                "D": 64
+              },
+              {
+                "R": 95,
+                "D": 107
+              }
+            ]
+          },
+          "cover": 728,
+          "coverDual": 722,
+          "oracle": 0.5814055261291443,
+          "dual": 0.5784025231261413,
+          "differentCodeFromArith": 488,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-ARITH",
+          "ba": 0.5535522960146084,
+          "absoluteLower": 0.5305138044984556,
+          "vsLAST": {
+            "delta": -0.02006654896102127,
+            "lower": -0.04180254854002476,
+            "repairs": 36,
+            "harms": 59,
+            "flips": 95,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 59
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.02362789925603996,
+            "lower": -0.006214496705294257,
+            "repairs": 125,
+            "harms": 114,
+            "flips": 239,
+            "byClass": [
+              {
+                "R": 72,
+                "D": 32
+              },
+              {
+                "R": 53,
+                "D": 82
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.011913923974225454,
+            "lower": -0.03618894216361997,
+            "repairs": 59,
+            "harms": 80,
+            "flips": 139,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 80
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0563591229420377,
+            "lower": 0.01293735358573276,
+            "repairs": 217,
+            "harms": 194,
+            "flips": 411,
+            "byClass": [
+              {
+                "R": 152,
+                "D": 40
+              },
+              {
+                "R": 65,
+                "D": 154
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5777838139647185,
+          "dual": 0.5777838139647185,
+          "differentCodeFromArith": 181,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-GEOM",
+          "ba": 0.5522960146075733,
+          "absoluteLower": 0.5288896426956122,
+          "vsLAST": {
+            "delta": -0.021322830368056444,
+            "lower": -0.04304435788265845,
+            "repairs": 36,
+            "harms": 60,
+            "flips": 96,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.02237161784900479,
+            "lower": -0.008508190268568137,
+            "repairs": 124,
+            "harms": 114,
+            "flips": 238,
+            "byClass": [
+              {
+                "R": 72,
+                "D": 32
+              },
+              {
+                "R": 52,
+                "D": 82
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.013170205381260618,
+            "lower": -0.036450151057401806,
+            "repairs": 59,
+            "harms": 81,
+            "flips": 140,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 81
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.001256281407035176,
+            "lower": -0.003694581280788177,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 1
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.05510284153500254,
+            "lower": 0.011420067123266847,
+            "repairs": 217,
+            "harms": 195,
+            "flips": 412,
+            "byClass": [
+              {
+                "R": 152,
+                "D": 40
+              },
+              {
+                "R": 65,
+                "D": 155
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5777838139647185,
+          "dual": 0.5777838139647185,
+          "differentCodeFromArith": 182,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-HARM",
+          "ba": 0.5540427362035413,
+          "absoluteLower": 0.530995345614483,
+          "vsLAST": {
+            "delta": -0.019576108772088614,
+            "lower": -0.04185106287223037,
+            "repairs": 38,
+            "harms": 61,
+            "flips": 99,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 61
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.024118339444972617,
+            "lower": -0.00720907832159412,
+            "repairs": 126,
+            "harms": 115,
+            "flips": 241,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 32
+              },
+              {
+                "R": 52,
+                "D": 83
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.011423483785292798,
+            "lower": -0.03601211309614384,
+            "repairs": 61,
+            "harms": 82,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 61,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 82
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0.0004904401889326512,
+            "lower": -0.0035294117647058825,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4,
+            "byClass": [
+              {
+                "R": 2,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 2
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.05684956313097036,
+            "lower": 0.014148952208653757,
+            "repairs": 218,
+            "harms": 195,
+            "flips": 413,
+            "byClass": [
+              {
+                "R": 154,
+                "D": 40
+              },
+              {
+                "R": 64,
+                "D": 155
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5770179727466159,
+          "dual": 0.5770179727466159,
+          "differentCodeFromArith": 182,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-BAND",
+          "ba": 0.5535522960146084,
+          "absoluteLower": 0.5305138044984556,
+          "vsLAST": {
+            "delta": -0.02006654896102127,
+            "lower": -0.04180254854002476,
+            "repairs": 36,
+            "harms": 59,
+            "flips": 95,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 59
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.02362789925603996,
+            "lower": -0.006214496705294257,
+            "repairs": 125,
+            "harms": 114,
+            "flips": 239,
+            "byClass": [
+              {
+                "R": 72,
+                "D": 32
+              },
+              {
+                "R": 53,
+                "D": 82
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.011913923974225454,
+            "lower": -0.03618894216361997,
+            "repairs": 59,
+            "harms": 80,
+            "flips": 139,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 80
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0563591229420377,
+            "lower": 0.01293735358573276,
+            "repairs": 217,
+            "harms": 194,
+            "flips": 411,
+            "byClass": [
+              {
+                "R": 152,
+                "D": 40
+              },
+              {
+                "R": 65,
+                "D": 154
+              }
+            ]
+          },
+          "cover": 722,
+          "coverDual": 722,
+          "oracle": 0.5795305355606863,
+          "dual": 0.5770179727466159,
+          "differentCodeFromArith": 543,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "PREV-CROSS",
+          "ba": 0.5067529841399178,
+          "absoluteLower": 0.47966154031541325,
+          "vsLAST": {
+            "delta": -0.06686586083571018,
+            "lower": -0.11309362279511537,
+            "repairs": 135,
+            "harms": 173,
+            "flips": 308,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 114
+              },
+              {
+                "R": 99,
+                "D": 59
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.02317141261864883,
+            "lower": -0.05728464419475661,
+            "repairs": 147,
+            "harms": 151,
+            "flips": 298,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 104
+              },
+              {
+                "R": 117,
+                "D": 47
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.05871323584891431,
+            "lower": -0.10492173070518061,
+            "repairs": 133,
+            "harms": 169,
+            "flips": 302,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 99
+              },
+              {
+                "R": 89,
+                "D": 70
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.046799311874688894,
+            "lower": -0.0775168539325843,
+            "repairs": 99,
+            "harms": 114,
+            "flips": 213,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 114
+              },
+              {
+                "R": 99,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.009559811067348746,
+            "lower": -0.035096542160045104,
+            "repairs": 176,
+            "harms": 168,
+            "flips": 344,
+            "byClass": [
+              {
+                "R": 75,
+                "D": 77
+              },
+              {
+                "R": 101,
+                "D": 91
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5777838139647185,
+          "dual": 0.5777838139647185,
+          "differentCodeFromArith": 651,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        },
+        {
+          "name": "BAND-LAG7",
+          "ba": 0.4971931730725699,
+          "absoluteLower": 0.4635710755313265,
+          "vsLAST": {
+            "delta": -0.07642567190305886,
+            "lower": -0.12916391820580472,
+            "repairs": 172,
+            "harms": 218,
+            "flips": 390,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 132
+              },
+              {
+                "R": 116,
+                "D": 86
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03273122368599769,
+            "lower": -0.0774608249279538,
+            "repairs": 179,
+            "harms": 191,
+            "flips": 370,
+            "byClass": [
+              {
+                "R": 48,
+                "D": 120
+              },
+              {
+                "R": 131,
+                "D": 71
+              }
+            ]
+          },
+          "vsARITH": {
+            "delta": -0.06827304691626296,
+            "lower": -0.11739208957919453,
+            "repairs": 170,
+            "harms": 214,
+            "flips": 384,
+            "byClass": [
+              {
+                "R": 64,
+                "D": 117
+              },
+              {
+                "R": 106,
+                "D": 97
+              }
+            ]
+          },
+          "vsPREVARITH": {
+            "delta": -0.0563591229420377,
+            "lower": -0.10021991594993152,
+            "repairs": 194,
+            "harms": 217,
+            "flips": 411,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 152
+              },
+              {
+                "R": 154,
+                "D": 65
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 722,
+          "coverDual": 722,
+          "oracle": 0.5756409676007667,
+          "dual": 0.573618844975629,
+          "differentCodeFromArith": 621,
+          "concurrentGvsA": 6,
+          "concurrentHvsA": 9,
+          "priorGvsA": 1,
+          "priorHvsA": 9,
+          "unseen": 0
+        }
+      ]
+    }
+  ]
+}

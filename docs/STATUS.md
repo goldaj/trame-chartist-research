@@ -5996,3 +5996,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 à deux lectures d'amplitude
 
 - [24 scores/rejeux](../results/experiments/20261230_h1_two_read_adaptive_budget/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. 18/20 = LAST54,954/57,019 ; soutien OPP intégral, SAME582/588 codes différents,0 décision. AGE23R28D/13R21D entièrement asymétrique par classe,b−1,057/−1,191 LAST. Max cap dual55,411 AGE/57,473 ALL8 hors budget.0/20 b positives LAST/COUNT/≥60. **738 lots,74 183 évaluations/rejeux (241 H1,497 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Centres multiplicatifs des extrêmes OHLC J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_ohlc_multiplicative_midrange/REPORT.md), 12/12 BA parent, 60 nouveaux ; 11 875 fixtures (926 distinctions), 116 préfixes, deux reprises identiques. GEOM/HARM 6/9 codes différents d'ARITH sur 731, veille 1/9. HARM récent56,721 contreLAST57,362, borne −2,039 LAST/−0,241 ARITH, 20R classe1/21D classe0. HARM2017 54,864 b+5,393 ARITH mais−1,017 LAST. 2/60 b posLAST,9 COUNT,0 deux/≥60 ; cap max58,123 (2016). **739 lots,74 255 évaluations/rejeux (241 H1,498 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
