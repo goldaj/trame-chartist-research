@@ -6258,3 +6258,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Concordance gap/corps inter-actifs
 
 - [376 scores/rejeux](../results/experiments/20261230_world_cross_gap_body_alignment/REPORT.md),328/328 BA parent,48 nouveaux,16 SHA/188 préfixes/deux reprises. Fixture gelée 6 561 cas sans sensibilité rotation; contrôle technique indépendant 6 561 cas (2 916/2 916/3 760 classes différentes), pas de retune. BTC PEER-GAP-OWN-BODY récent57,392 vsLAST57,362 et COUNT57,365,60R classe1/50D classe0, b−2,621/−2,883, +2,801 rotation51,981,cap égal au réel. ASYM2019 cap60,064 mais réel51,005 exact LAST, récent cap57,362. Maximum XRP58,100 exact LAST.0/48 b positives LAST,2 COUNT,0 deux ou BA≥60,6 copies LAST. **785 lots,92 887 évaluations/rejeux (251 H1,534 autres),6 181 historiques relus,2 193 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Récurrence de suffixes des désaccords J1
+
+- [324 scores/rejeux](../results/experiments/20261230_gram_d1_suffix_recurrence/REPORT.md),288/288 BA parent,36 nouveaux,6 561 ternaires/2 808–1 134–2 612 distinctions/116 préfixes/deux reprises. TRIPLE récent55,974 vsLAST57,362,26R classe1/31D classe0,b−2,816 LAST/−.228 COUNT/−1,151 permutation,714/731 double; PAIR52,689/Opp52,486 sous permutations. Tous six cap récents LAST. Max 55.974; cap58.010 (SUFFIX-PAIR-PERM 2017).1/36 b positive LAST (permutation2015),0 COUNT,0 deux ou BA/cap≥60,2 alias. **786 lots,93 211 évaluations/rejeux (251 H1,535 autres),6 181 historiques relus,2 193 restant.** Réserve fermée.
