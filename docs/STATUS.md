@@ -6254,3 +6254,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport J1 ouverture et corps
 
 - [288 scores/rejeux](../results/experiments/20261230_d1_open_gap_body_contrast/REPORT.md),252/252 BA parent,36 nouveaux,125 géométries/6 561 mots/116 préfixes/deux reprises. GAP récent54,077 vsLAST57,362,67R91D,b−6,036 LAST/−2,394 COUNT/+2,392 rotation48,639,cap LAST et731/731 support. BODY49,140,146R197D (cl0 44R118D/cl1 102R79D),b−12,086 LAST ; CONFLICT50,713 sous témoins. Max BA54,585 BODY2017 ; cap59,615 GAP-ROT2015 réel48,963.2/36 b positives LAST,0 COUNT,0 BA/cap≥60,0 alias. **784 lots,92 511 évaluations/rejeux (251 H1,533 autres),6 181 historiques relus,2 193 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Concordance gap/corps inter-actifs
+
+- [376 scores/rejeux](../results/experiments/20261230_world_cross_gap_body_alignment/REPORT.md),328/328 BA parent,48 nouveaux,16 SHA/188 préfixes/deux reprises. Fixture gelée 6 561 cas sans sensibilité rotation; contrôle technique indépendant 6 561 cas (2 916/2 916/3 760 classes différentes), pas de retune. BTC PEER-GAP-OWN-BODY récent57,392 vsLAST57,362 et COUNT57,365,60R classe1/50D classe0, b−2,621/−2,883, +2,801 rotation51,981,cap égal au réel. ASYM2019 cap60,064 mais réel51,005 exact LAST, récent cap57,362. Maximum XRP58,100 exact LAST.0/48 b positives LAST,2 COUNT,0 deux ou BA≥60,6 copies LAST. **785 lots,92 887 évaluations/rejeux (251 H1,534 autres),6 181 historiques relus,2 193 restant.** Réserve fermée.
