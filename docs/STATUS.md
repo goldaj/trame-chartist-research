@@ -6016,3 +6016,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Visibilité relative des rendements WORLD J1
 
 - [88 scores/rejeux](../results/experiments/20261230_world_relative_return_visibility/REPORT.md),24/24 BA parent,64 neufs,16 SHA/6 561 fixtures/188 préfixes/deux runs. BTC RES-VIS récent56,731,b−2,710 LAST,cap58,076 ; DIFF/JOINT/ROT exact LAST,236/731 codes propre/pairs distincts. **XRP RES-VIS 2019 61,161% (borne absolue58,129, borne gains LAST−1,115/COUNT−0,195),45R31D, cap égale BA ; puis53,088 % 2020–21, borne vsLAST−5,906.** 1/64 BA≥60 auxiliaire,0/64 deux bornes positives,16 alias. **742 lots,74 503 évaluations/rejeux (241 H1,501 autres),5 821 historiques relus,2 553 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 191
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_191.md),20/20 SHA et tailles (23 635 o). Contrastes de quadruples réduits à un axe + bords, 401/441 contextes croisements admettent signes opposés. Quorum disjoint 2 298 contradictions/35 100 ; aire de retour alias à 88 %. Support discret non contigu (860/6 561) ; 24 inversions de vote par duplication d'édition. Tertiles TRAIN 76,65 % vs bande73,47 pour reconstruction passée, pas prévision ; redimensionnement dynamique efface gain. **742 lots,74 503 évaluations/rejeux inchangés,5 841 historiques relus,2 533 restant.** Réserve fermée.
