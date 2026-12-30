@@ -15,8 +15,8 @@ Corpus BTC/USD D1 Bitstamp 2012–2021, FNV64 `8bc16902c74ab2e0`, 12/12 BA réf�
 
 BA en %, b = borne inférieure bootstrap apparié en points.
 
-- 2019 ASSOC 54,279 % contre LAST 48,995 et COUNT8 50,239 : 95 réparations, 76 dommages, b −0,792 LAST et −3,262 COUNT. Pas de preuve de gain sur les témoins ; la capacité libre de la table est limitée.
-- 2020–21 ASSOC 49,297 % (168R/224D, classe 0 70R/112D, classe 1 98R/112D), b −13,427 LAST 57,362 et −7,959 COUNT8. 722/731 double support, aucune cellule jamais vue en TRAIN, plafond libre et double support 57,362 %. Les témoins amplitudes tournées et retardées font 52,717 /54,010 % ; les rotations ne préservent toutefois pas nécessairement les marges de transitions.
+- 2019 ASSOC 54,279 % contre LAST 48,995 et COUNT8 50,239 : 95 réparations, 76 dommages, b −0,792 LAST et −3,262 COUNT. Pas de preuve de gain sur les témoins ; le plafond à double support est distinct de la BA apprise avec support TRAIN seulement.
+- 2020–21 ASSOC 49,297 % (168R/224D, classe 0 70R/112D, classe 1 98R/112D), b −13,427 LAST 57,362 et −7,959 COUNT8. 722/731 double support, aucune cellule inédite en TRAIN, plafond libre et double support 57,362 %. Les témoins amplitudes tournées et retardées font 52,717 /54,010 % ; les rotations ne préservent toutefois pas nécessairement les marges de transitions.
 - JOINT 54,059 % sur 2020–21 : mieux qu'ASSOC (b +1,981), mais 106R128D contre LAST, b −7,180 LAST, −2,682 COUNT8, −2,758 vs ASSOC-LAG7. Plafond libre et soutenu 57,435 %. L'enrichissement améliore un bras faible, pas une référence compétitive.
 - Le seul b positif vs LAST est UP-DIR 2015, +0,042 pp, BA46,682 contre COUNT8 55,274 (b −14,235). Le plus haut score nouveau est même un témoin tourné 55,073 % en 2018. Plafond libre maximal JOINT 2015 57,985 %, plafond soutenu maximal DOWN-DIR 2018 57,497 %. Une table parfaite sur ces cellules reste en dessous de l'objectif.
 
