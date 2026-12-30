@@ -6168,3 +6168,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 203
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_203.md),20/20 SHA et tailles (25274 octets). Âge FIFO≠LIFO 4 337 émissions mais coefficient nul ; premier retour 4 084 support,1839R2063D ; consensus quatre têtes 8 313 origines,1610R1796D. Agrégation minute perd67/145 et30/120, rangs simultanés non ordonnables. Taux réel10a extrême 0/248 TRAIN,1/230 MONITOR ; divergence34 éditions/816 répétitions, aucune décision changée. **767 lots,89 379 évaluations/rejeux inchangés,6 081 historiques relus,2 293 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Âge des franchissements prix-volume H1
+
+- [48 scores/rejeux](../results/experiments/20261230_h1_causal_volume_crossing_age/REPORT.md),36/36 BA parent,12 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. 12/12 nouveaux alias LAST54,954/57,019, zéro R/D, 986–1082 codes différents SIGNED sur1335, double appui complet. Maximum plafond dual55,694 ancien ENTER-ROT/57,510 récent AGE-ROT ;0 bornes positives ou BA/cap≥60. **768 lots,89 427 évaluations/rejeux (247 H1,521 autres),6 081 historiques relus,2 293 restant.** Réserve fermée.
