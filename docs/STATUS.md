@@ -5832,3 +5832,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Réapprentissage causal des triplets J1
 
 - [156 scores/rejeux](../results/experiments/20261230_d1_ordinal_online_label_updates/REPORT.md),60/60 BA parent,96 nouveaux,78125 fixtures/116 préfixes/120 préfixes route+120 perturbations labels/deux reprises. PARITY récent EXPAND56,405 vs gel53,592 (160 changements,91R69D,b−.460), vsLAST57,362 b−3,851,classe0 3R83D/cls1 95R7D. JOINT EXPAND54,926 vs gel53,498 (17R7D,b+.456),vsLAST b−6,059. LAST récent tous modes identiques.0/72 actualisés b positives LAST+COUNT,17/72 b positives propre gel ; unique double 2015 COUNT8 gel TC,0≥60. **707 lots,58 231 évaluations/rejeux (233 H1,474 autres),5 621 historiques relus,2 753 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 181
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_181.md), 20/20 SHA et tailles. Oracles d'exposition 61,140–84,267 % sans gain causal ; consensus BTC/ETH 58,197 vs55,838 en2021, 55,753 vs56,832 en2020, accords 67,8→40,1 %, profondeur TRAIN confondue. Dérive du classement prix −0,589, l'intercept et la normalisation ne la résolvent pas. Quorums à support commun, témoins macro appariés et contrôles de délai négatifs. **707 lots,58 231 évaluations/rejeux inchangés,5 641 historiques relus,2 733 restant.** Réserve fermée.
