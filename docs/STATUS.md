@@ -5924,3 +5924,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Retour causal du label sur flux de rang J1
 
 - [216 scores/rejeux](../results/experiments/20261230_d1_rank_boundary_online_feedback/REPORT.md),72/72 BA parent,144 modes,19 683 fixtures/116 préfixes/120 coupes+perturbations/deux reprises. JOINT ROLL180 récent56,038 vs gel50,645,b+1,050 propre,191R151D,473/731 support ; vs LAST57,362 b−4,150 et COUNT b−.607 ; retard55,661,b+.957 propre gel. ABS-PAIR EXPAND2019 54,345,b+.197/+.038 LAST/COUNT mais−1,180 propre gel. 13/108 actualisés positifs gel,1/108 positifs LAST+COUNT,0/108 trois,0/144≥60. **725 lots,59 787 évaluations/rejeux (237 H1,488 autres),5 721 historiques relus,2 653 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 du flux de rang frontal
+
+- [20 scores/rejeux](../results/experiments/20261230_h1_native_rank_boundary_flux/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/19 683 fixtures/364 préfixes/deux runs. 940/932 discordances codes ABS/SIGNED sur1335, zéro bascule ; 12/16 alias LAST54,954/57,019. ABS-PAIR50/54 modifications,24R26D/27R27D (opposées par classe), BA54,627/56,950. SIGNED-PAIR10/13,3R7D/7R6D, BA54,689/57,111, b−.715/−.364 LAST. JOINT cap55,738 premier ; max ABS-PAIR cap57,685 second. REV exact relabel2/2,0/16 positifs LAST/COUNT/≥60. **726 lots,59 807 évaluations/rejeux (238 H1,488 autres),5 721 historiques relus,2 653 restant.** Réserve fermée.
