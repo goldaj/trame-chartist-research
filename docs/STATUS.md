@@ -5632,3 +5632,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 169
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_169.md),20/20 SHA et tailles. SEC même ordre 25 min/inspection113h ; BNS total−57M pour2095M de masse, cycle distinct. COT S&P consolidé standard+mini, micro non inclus sur une seule date vérifiée. SPF20 éditions,19 raccords, signe glissant ≠ cible fixe. STB HTML avance365j, Tankan inflation72h et fuseau japonais, TIC +45j avance48/60 et composition signée. **669 lots,50 501 évaluations/rejeux inchangés,5 401 rapports historiques relus,2 973 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Support en dates distinctes monde
+
+- [392 scores/rejeux](../results/experiments/20261230_world_unique_date_support/REPORT.md),296/296 BA parent,96 nouveaux,16 SHA/64 fixtures/188 préfixes/deux reprises. 444 lignes BTC →180/188/197/197 couples date-cellule pour148 dates,29–30 contradictions. SPAN support645→602/731 et322→301/365 sans bascule vs pool ; ETH support réduit change décisions mais pas gain robuste. DATE/WEIGHT mêmes BA32 comparaisons. 3/96 b positives LAST = SHIFT BTC59,011 (16R6D,b+.609 LAST/−.231 COUNT),0 vrai bras positif,0 LAST+COUNT et≥60. **670 lots,50 893 évaluations/rejeux (224 H1,446 autres),5 401 rapports historiques relus,2 973 restant.** Réserve fermée.
