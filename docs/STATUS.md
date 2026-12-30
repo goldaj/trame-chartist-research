@@ -6262,3 +6262,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Récurrence de suffixes des désaccords J1
 
 - [324 scores/rejeux](../results/experiments/20261230_gram_d1_suffix_recurrence/REPORT.md),288/288 BA parent,36 nouveaux,6 561 ternaires/2 808–1 134–2 612 distinctions/116 préfixes/deux reprises. TRIPLE récent55,974 vsLAST57,362,26R classe1/31D classe0,b−2,816 LAST/−.228 COUNT/−1,151 permutation,714/731 double; PAIR52,689/Opp52,486 sous permutations. Tous six cap récents LAST. Max 55.974; cap58.010 (SUFFIX-PAIR-PERM 2017).1/36 b positive LAST (permutation2015),0 COUNT,0 deux ou BA/cap≥60,2 alias. **786 lots,93 211 évaluations/rejeux (251 H1,535 autres),6 181 historiques relus,2 193 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rang de volume conditionnel à la polarité H1
+
+- [112 scores/rejeux](../results/experiments/20261230_h1_polarity_volume_rank_residual/REPORT.md),100/100 BA parent,12 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. POL-VOLUME vrai/rotation exact LAST 2 670 heures, support double1 319/1 335 puis1 321/1 335. AMPLITUDE récent56,218 vsLAST57,019,39R51D (cl0 1R45D/cl1 38R6D),b−1,832 LAST/−1,835 COUNT/−1,832 rotation. DIFFERENCE56,712 1R5D,b−.697 LAST,cap57,683 max.0/12 b positives LAST ou COUNT,0 BA/cap≥60,6 alias. **787 lots,93 323 évaluations/rejeux (252 H1,535 autres),6 181 historiques relus,2 193 restant.** Réserve fermée.
