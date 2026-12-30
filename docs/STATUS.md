@@ -5971,3 +5971,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Feedback J+1 : dissociation fréquences et marges
 
 - [432 scores/rejeux](../results/experiments/20261230_d1_online_factor_feedback/REPORT.md),288/288 parent,144 nouveaux dont36 témoins gelés,19 683 fixtures/116 prefix/120+60 contrôles labels/deux runs. MID ROLL CELL-ONLY récent54,583 vs gel49,946,b+.972,193R160D ; b−4,588 LAST/−1,606 COUNT. MID EXPAND BASE-ONLY52,766,b+.375,76R classe0/69D classe1 ; END EXPAND FULL54,365,b+.270 propre ; CELL53,743 négatif. 13/108 pos gel,2 posLAST+COUNT 2019 (contre gel négatifs),0 les trois/0/144≥60. **733 lots,72 307 évaluations/rejeux (239 H1,494 autres),5 781 historiques relus,2 593 restant.** Réserve fermée.
+
+
+### 30 décembre 2026 · Null d'oracle H1 à double soutien
+
+- [1 636 diagnostics/rejeux](../results/experiments/20261230_h1_dual_support_oracle_null/REPORT.md),36/36 BA/soutiens/plafonds parent,8 plafonds,1 592 rotations,16 SHA/19 683 fixtures/364 préfixes/deux runs. Couverture1 335/1 335 partout, toutes décisions = LAST54,954/57,019. FLUX-AMPMAG meilleur plafond56,656/57,740 mais30/199 et38/199 nulls≥réel, Q95 57,030/58,162. Aucun plafond strictement au-dessus Q95 ;0/8 réels,0/1 592 nulls≥60, max nul58,854. Zéro nouvelle stratégie. **734 lots,73 943 évaluations/rejeux (240 H1,494 autres),5 781 historiques relus,2 593 restant.** Réserve fermée.
