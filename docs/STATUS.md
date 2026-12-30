@@ -5660,3 +5660,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Couture temporelle des intervalles J1
 
 - [552 scores/rejeux](../results/experiments/20261230_d1_interval_temporal_seam/REPORT.md),486/486 BA parent,66 nouveaux,1 298 fixtures/fenêtre/924 préfixes/deux reprises. JOINT récent53,356% (130R149D,b−7,739 LAST,−3,184 COUNT),527/731 support,24 cellules,560 codes différents range ; plafond libre59,415%/supporté59,081%. JOINT-REV exact décisions six fenêtres. 2019 plafond supporté60,996% mais BA49,010%, même plafond SHIFT. Maximum prédictif56,236% EDGE2016,9/66 b positives LAST,0 LAST+COUNT/BA≥60. **675 lots,53 389 évaluations/rejeux (225 H1,450 autres),5 421 rapports historiques relus,2 953 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Retour causal sous budget de bascules J1
+
+- [120 évaluations/rejeux](../results/experiments/20261230_d1_cell_switch_causal_feedback/REPORT.md),12/12 BA bases et 12/12 gels ancrés,108 scores,540 préfixes,2 reprises exactes. COUNT8 CUSUM6 récent52,364% (47R78D,b−7,734 LAST,−4,291 COUNT8), COMPACT CUSUM3 **54,836%** (127R135D,b−6,206 LAST/−2,264 COUNT8/−0,012 gel),8 bascules dans les deux. Ancien plafond COMPACT 62,470% à8, non atteint causalement. 2019 COMPACT48,431%. Maximum réel56,870% (2015 COUNT8 CUSUM6) sous gel57,668%.9/108 positives LAST,0 LAST+COUNT8,0≥60. **676 lots,53 509 évaluations/rejeux (225 H1,451 autres),5 421 historiques relus,2 953 restant.** Réserve fermée.
