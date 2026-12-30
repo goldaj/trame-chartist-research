@@ -6036,3 +6036,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 193
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_193.md),20/20 SHA et tailles (27 099 o). Troisième lecture vraie traversée45,96 vs21,64 %, pas de gain adaptatif sur fixe ; ABABAB=AABBAB. Ordre certifié185 544 commun contre54 648 délais indépendants ; aire signée frontière conditionnelle exacte mais signe après émission redondant. 2 556 ensembles différents,174 disjoints ; 93,65 % signes parmi rares émissions,0,0106 % de tous chemins. Exclure imputations et ambiguïtés. **744 lots,87 415 évaluations/rejeux inchangés,5 881 historiques relus,2 493 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport J1 du rang de localisation à jour apparié
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_weekday_close_location/REPORT.md),12/12 BA parent,60 nouveaux,81 fixtures/116 préfixes/deux runs. LOC7 récent54,441 vsLAST57,362,81R90D (classe0 9R82D/classe1 72R8D),b−5,736 LAST/−2,097 COUNT. WICK7 56,127 b−4,829 LAST/−0,324 COUNT. LOC6 placebo2019 57,169 b+2,359/+2,081 LAST/COUNT puis52,980. **LOC7-LAG7 2019 plafond61,444, réel47,584** ; cap récent max58,296.6/60 b posLAST,1 deux (placebo),0 BA≥60. **745 lots,87 487 évaluations/rejeux (242 H1,503 autres),5 881 historiques relus,2 493 restant.** Réserve fermée.
