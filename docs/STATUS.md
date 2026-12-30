@@ -5712,3 +5712,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 173
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_173.md),20/20 SHA et tailles. Lexique53,210 vs54,214 TWIN, rythme 73/27/70 votes mais0 décisions ; alterné59,357 en2021 puis55,436 en2020, TRAIN87 dates même taille 55,863 vs52,522 selon période, classes différentes ; surprise plafond54,682, CUT ordre56,978, CFTC55,521. Pente financière56,528 b−.437, vote CUT 318 non nuls zéro bascule. Aire BTC–ETH exact dernier différentiel, quorum disjoint ne transporte pas. **685 lots,55 957 évaluations/rejeux inchangés,5 481 historiques relus,2 893 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Prior causal en transport inter-actifs
+
+- [424 évaluations/rejeux](../results/experiments/20261230_world_covariate_prior_shift/REPORT.md),264/264 BA parents,32/32 STATIC,160 nouveaux,16 SHA/896 fixtures/640 préfixes,2 reprises. BTC COUNT-MATCH-ONLINE90 récent57,561% vs STATIC50,917,272 changements148R124D b+4,058 STATIC ; mais3R2D b−.244 LAST,−1,769 COUNT. 2019 51,636 b−.263 LAST. Prior estimé48,489 vs réel54,446. SPAN-MATCH retrouve LAST, max58,100 XRP2019 alias LAST.0/160 positives LAST/≥60. **686 lots,56 381 évaluations/rejeux (228 H1,458 autres),5 481 historiques relus,2 893 restant.** Réserve fermée.
