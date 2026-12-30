@@ -5636,3 +5636,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Support en dates distinctes monde
 
 - [392 scores/rejeux](../results/experiments/20261230_world_unique_date_support/REPORT.md),296/296 BA parent,96 nouveaux,16 SHA/64 fixtures/188 préfixes/deux reprises. 444 lignes BTC →180/188/197/197 couples date-cellule pour148 dates,29–30 contradictions. SPAN support645→602/731 et322→301/365 sans bascule vs pool ; ETH support réduit change décisions mais pas gain robuste. DATE/WEIGHT mêmes BA32 comparaisons. 3/96 b positives LAST = SHIFT BTC59,011 (16R6D,b+.609 LAST/−.231 COUNT),0 vrai bras positif,0 LAST+COUNT et≥60. **670 lots,50 893 évaluations/rejeux (224 H1,446 autres),5 401 rapports historiques relus,2 973 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Composantes connexes d'intervalles J1
+
+- [486 scores/rejeux](../results/experiments/20261230_d1_interval_component_grammar/REPORT.md),420/420 BA parent,66 nouveaux,1296 quadruplets/fenêtre/924 préfixes/deux reprises. Tous ranges complets une composante sur MONITOR (2 clés LAST). COMP-JOINT récent47,830%,133R212D,b−13,539 LAST/−8,044 COUNT,690/731 supportées,10 cellules,oracle libre57,555/support57,362. COMP-JOINT-REV exactement mêmes décisions dans six fenêtres. Max oracle libre59,270 (retard),support59,068. 11/66 bornes LAST positives,0 LAST+COUNT et≥60. **671 lots,51 379 évaluations/rejeux (224 H1,447 autres),5 401 rapports historiques relus,2 973 restant.** Réserve fermée.
