@@ -6140,3 +6140,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Déplacement ordinal prix-volume GRAM
 
 - [108 scores/rejeux](../results/experiments/20261230_gram_d1_rank_displacement/REPORT.md),72/72 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. L2 récent56,415 vsLAST57,362,9R14D (classe0 1R14D/classe1 8R0D),b−2,012 LAST/+0,172 COUNT,513 codes distincts/701 double appui,cap LAST. L1 46,864 vsROT50,091 ; MOMENT53,464 vsROT50,609. Max cap dual59,110 MOMENT-ROT2018 réel55,421 ; récent57,981.3/36 bornes positives LAST,2 COUNT,0 deux ou BA/cap≥60. **762 lots,88 763 évaluations/rejeux (245 H1,517 autres),6 041 historiques relus,2 333 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Déplacement ordinal rendement-étendue J1
+
+- [108 scores/rejeux](../results/experiments/20261230_d1_range_rank_displacement/REPORT.md),72/72 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. RANGE-L2 récent54,340 vsLAST57,362,136R138D (classe0 11R124D/classe1 125R14D),b−6,599 LAST/−1,683 COUNT,498 codes distincts/690 double appui. L1 49,530 vsROT51,730 ; ABS-L1 53,091 vsROT53,621. Max cap dual57,362, tous récents = LAST.2/36 b positives LAST,0 COUNT,0 deux ou BA/cap≥60,0 alias exact. **763 lots,88 871 évaluations/rejeux (245 H1,518 autres),6 041 historiques relus,2 333 restant.** Réserve fermée.
