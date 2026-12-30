@@ -5672,3 +5672,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 171
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_171.md),20/20 SHA et tailles. Pool BTC+ETH poids égal −4,135 points, labels décalés presque BTC seul ; retour d'accord 26 tokens,7R15D. Aire 24 bougies certifiée14/181, garde100 non franchie. Bitfinex local62,77% mais global54,673%,11 coémissions même BA60,50%, délai−5min 0 décision changée, quorum partiel+2 activations sans gain. Tresse ancrée58,598% b−1,49 ; trois dégâts ouverts retirés, simple meilleur Brier. Oracle calendrier69,879 libre→61,937 support→57,089 gain deux classes contre témoin57,250. **677 lots,53 711 évaluations/rejeux inchangés,5 441 historiques relus,2 933 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Recouvrement relatif inter-actifs
+
+- [168 évaluations/rejeux](../results/experiments/20261230_world_relative_interval_overlap/REPORT.md),96/96 BA parent,72 nouveaux,16 SHA/796 fixtures/188 nouveaux préfixes/2 reprises exactes. BTC récent RANGE et BODY exact LAST57,362% (481/540 support), SEP55,717% 20R37D b−3,276 LAST/−2,749 COUNT,606 support. RANGE et témoins exact LAST 24/24, SEP=ROT=LAG7 exact huit fenêtres. Max58,100% XRP2019 alias LAST.0/72 positives LAST/≥60. **678 lots,53 879 évaluations/rejeux (226 H1,452 autres),5 441 historiques relus,2 933 restant.** Réserve fermée.
