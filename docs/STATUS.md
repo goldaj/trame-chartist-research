@@ -5820,3 +5820,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 du contraste d'amplitude
 
 - [20 scores/rejeux](../results/experiments/20261230_h1_native_amplitude_association/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/78125 fixtures/364 préfixes/deux reprises. 16/16 exacts LAST54,954/57,019, aucune bascule ; JOINT974/1008 codes différents ASSOC,1326/1330 support dual, plafonds exactement LAST. DOWN-DIR août-sept plafond56,337%,aucune bascule. Toutes cellules récentes plafonds libres/dual57,019 ; 0/16 b positives LAST/COUNT/≥60. **705 lots,58 015 évaluations/rejeux (233 H1,472 autres),5 601 historiques relus,2 773 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 180
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_180.md),20/20 SHA et tailles. Horloge volume 351/356 frontières changées mais51,386 contre TWIN55,959 ; croisements stricts 2/1823 admissibles, aucun signe. Neuf études taux réels sans gain robuste, horloges non attestées et compensation algébriquement couplée ; proxy garde 11/104 dates, plafond57,075 contre66,876 naïf. Menu prix/flux exige capture ≥64,91 % des erreurs réparables sans dégâts ; 65 % exige précision pondérée99,86 %. Budget trois champs améliore couverture pas décision. **705 lots,58 015 évaluations/rejeux inchangés,5 621 historiques relus,2 753 restant.** Réserve fermée.
