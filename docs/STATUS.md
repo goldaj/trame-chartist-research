@@ -6194,3 +6194,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Tiers des extrémités OHLC J1
 
 - [180 scores/rejeux](../results/experiments/20261230_d1_endpoint_thirds/REPORT.md),144/144 BA parent,36 nouveaux,6 561 nouvelles fixtures/116 préfixes/deux reprises exactes. RESIDE récent54,344 vsLAST57,362,50R83D (cl0 48R2D/cl1 2R81D),b−5,166 LAST/−2,257 COUNT. CROSS44,780 vs rotation52,582,rotation b+5,194 mais sous LAST. Max57,901 MOVE-ROT2015 sans transport, cap58,584 MOVE2015.7/36 b positives LAST,0 COUNT,0 BA/cap≥60,0 alias. **773 lots,90 359 évaluations/rejeux (248 H1,525 autres),6 101 rapports historiques relus,2 273 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Ancres de clôture pondérées H1
+
+- [76 scores/rejeux](../results/experiments/20261230_h1_close_weighted_proxies/REPORT.md),60/60 BA parent,16 nouveaux,16 SHA/6 561 nouvelles fixtures/364 préfixes/deux reprises. PROXY-MEAN récent57,443 vsLAST57,019 (50Rcl1/46Dcl0,b−.565 LAST/−.538 COUNT/−.184 rotation), égal poids57,393 ; ancien54,965. TILT-ROT exact LAST deux fenêtres malgré1066/1089 codes distincts, TILT réel sous LAST. Max cap57,505 MEAN-ROT récent réel56,740.0/16 bornes positives LAST/COUNT ou BA/cap≥60,2 alias. **774 lots,90 435 évaluations/rejeux (249 H1,525 autres),6 101 rapports historiques relus,2 273 restant.** Réserve fermée.
