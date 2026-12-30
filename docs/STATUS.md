@@ -6202,3 +6202,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Ordre des événements exclusifs (grammaire J1)
 
 - [216 scores/rejeux](../results/experiments/20261230_gram_d1_exclusive_event_order/REPORT.md),180/180 BA parent,36 nouveaux,6 561 nouvelles fixtures/116 préfixes/deux reprises. PAIR/GAP réels récents50,780/51,800, b+.395/+.973 rotation mais négatifs LAST/COUNT. GAP170R209D,b−9,408 LAST. Max59,437 PAIR2018 b−.053 LAST/+3,917 COUNT/+5,264 rotation, 46,320 en2019 puis50,780. Max cap59,487 PAIR2016, réel53,645.6/36 b positives LAST,1 COUNT,0 deux ou BA/cap≥60,0 alias. **775 lots,90 651 évaluations/rejeux (249 H1,526 autres),6 101 rapports historiques relus,2 273 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 205
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_205.md),20/20 SHA et tailles (22679 octets). Q4 27 orientations précoces (0,154%) mais107→69 total ; quorum111 bascules61R50D b−.123, mémoire672h ne change20/31 des147/173 occasions, TIC3 éditions cap57,266 même avec1 612h. Triangle fin confirmé52,005 vs témoin52,757 ; routeur Brier améliore perte mais BA non transportée. Horloge déplacée51,316 contre vraie51,041 et CUT53,808. **775 lots,90 651 évaluations/rejeux inchangés,6 121 historiques relus,2 253 restant.** Réserve fermée.
