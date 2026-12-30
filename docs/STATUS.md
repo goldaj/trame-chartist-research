@@ -6000,3 +6000,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Centres multiplicatifs des extrêmes OHLC J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_ohlc_multiplicative_midrange/REPORT.md), 12/12 BA parent, 60 nouveaux ; 11 875 fixtures (926 distinctions), 116 préfixes, deux reprises identiques. GEOM/HARM 6/9 codes différents d'ARITH sur 731, veille 1/9. HARM récent56,721 contreLAST57,362, borne −2,039 LAST/−0,241 ARITH, 20R classe1/21D classe0. HARM2017 54,864 b+5,393 ARITH mais−1,017 LAST. 2/60 b posLAST,9 COUNT,0 deux/≥60 ; cap max58,123 (2016). **739 lots,74 255 évaluations/rejeux (241 H1,498 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Visibilité horizontale des rendements GRAM J1
+
+- [72 scores/rejeux](../results/experiments/20261230_gram_d1_return_visibility_graph/REPORT.md),12/12 BA parent,60 nouveaux,6 561 fixtures (2 247 distinctions abs,3 016 rev),116 préfixes/deux runs. VIS-SIGNED récent55,783 vsLAST57,362,104R99D (cl0 6R96D/cl1 98R3D),b−4,062 LAST,−0,893 rang ;448/731 codes différents du rang. b+0,994 ABS/+1,137 SIGN, mais contrôles d'ordre négatifs. Deux positifs LAST2019 concernent REV/ROT ;6/60 posLAST,1 COUNT,0 deux/≥60. Max BA56,016 2018,cap58,900. **740 lots,74 327 évaluations/rejeux (241 H1,499 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
