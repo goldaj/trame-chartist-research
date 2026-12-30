@@ -6092,3 +6092,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Concordance ordinale rendement/étendue J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_return_range_kendall/REPORT.md),12/12 BA parent,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. TAU-SIGNED récent49,912 vsLAST57,362,181R228D,b−12,161 LAST/−7,194 ROT; appui731/731. ABS51,315,2R182D classe0/167R0D classe1,b−9,208 LAST. LOC exact LAST malgré583 codes vsSIGNED. Seul cap dual≥60 CHANGE2017 61,251 réel50,687 b−7,530 LAST; récent cap LAST,réel51,144.10/60 b posLAST,2 COUNT,0 deux ou BA≥60. **754 lots,88 071 évaluations/rejeux (244 H1,510 autres),5 961 historiques relus,2 413 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 198
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_198.md), 20/20 SHA et tailles. Bande marge≤1 point : plafond60,573, exige 88,2 % de réparations sans dégâts ; à 10 % bascules précision pondérée71,43 %. 1 095 éditions quotidiennes réutilisées sur26 256 heures ; Brier et BA divergent. Veto1 323→7 bascules annulées ; coupures dynamiques zéro ; FIFO2020 57,000 sous max placebo57,072 puis53,654 vsCUT53,813. **754 lots,88 071 évaluations/rejeux inchangés,5 981 historiques relus,2 393 restant.** Réserve fermée.
