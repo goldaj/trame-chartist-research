@@ -5768,3 +5768,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Stabilité des décisions d'excursions J1
 
 - [168 scores/rejeux](../results/experiments/20261230_d1_excursion_order_stability/REPORT.md),72/72 BA parent,96 nouveaux,6561 fixtures/116 préfixes/deux reprises. ORDER ALL2019 56,010 % (100R73D,b+2,480/+0,915 LAST/COUNT), puis récent55,395 (53R79D,b−4,370/−1,212). Cellule6 récente filtrée (−4,613pp), cellule2 stable demeure nuisible (−1,967pp). JOINT ALL55,723→53,522. 8/96 bornes positives LAST+COUNT exclusivement2019 dont2 retards,0/96 également témoins/≥60,12 alias. **695 lots,57 271 évaluations/rejeux (230 H1,465 autres),5 561 historiques relus,2 813 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Excursions contiguës sur résidu inter-actifs J1
+
+- [96 scores/rejeux](../results/experiments/20261230_world_residual_contiguous_excursions/REPORT.md),24/24 BA parent,72 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC récent RES-EXC55,428 vsNAT49,622 b+1,977 mais vsLAST57,362 b−3,621 (36R classe1/43D classe0), support731. RES-ORDER392 codes différents/726 support,0 décisions ; JOINT425 support/plafond57,969,réel57,362. XRP2019 plafond max libre59,638/soutenu58,658,réel54,668 b−7,217 LAST. 34/72 alias,0/72 b positives LAST/≥60,4 positives COUNT toutes alias. **696 lots,57 367 évaluations/rejeux (230 H1,466 autres),5 561 historiques relus,2 813 restant.** Réserve fermée.
