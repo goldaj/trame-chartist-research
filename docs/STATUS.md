@@ -5604,3 +5604,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Facteurs conditionnels multi-actifs
 
 - [296 scores/rejeux](../results/experiments/20261230_world_conditional_factor_transfer/REPORT.md),200/200 BA parent,96 nouveaux,16 SHA/284 fixtures/188 préfixes/deux reprises. Factoriser BODY/VOL/SPAN conditionnellement au signe, pool 444 contre148 appariées. BTC récent pool supporté 509/731 contre481 natives, mais56,786% (25R29D,b−2,303 LAST). MATCH-MEAN58,450%b−1,190 LAST/−0,967 COUNT/−1,587 SHIFT,2019 48,561. Seul positif LAST = SHIFT-SUPPORTED59,011% (16R6D,b+.609 LAST/−.231 COUNT), max global aussi SHIFT XRP59,201%. 0/96≥60,0 LAST+COUNT. **664 lots,48 785 évaluations/rejeux (222 H1,442 autres),5 361 rapports historiques relus,3 013 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 168
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_168.md),20/20 SHA et tailles. NFCI : 260 premières valeurs,259 dates,2 fois positives,78/552 jeudis, dérive rétrospective19j ; reconstruction 1988–2011 ≠ diffusion. NBER61 j rétrospectifs/406 j dernier pic annoncé, intersection0. Kraken11/20 correspondances,126,17ms médiane reçue, neuf non résolues. NOK expiration distincte ; WTI hausse45,89 USD mais rendement−124,09% ; deux clases Purpose même fonds, port vides/chargés ; PCE queue20/26/19% malgré médiane2,05. **664 lots,48 785 évaluations/rejeux inchangés,5 381 rapports historiques relus,2 993 restant.** Réserve fermée.
