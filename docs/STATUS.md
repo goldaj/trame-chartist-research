@@ -5544,3 +5544,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transfert étendue-volume H1
 
 - [148 scores/rejeux](../results/experiments/20261230_h1_native_relative_range_volume/REPORT.md),132/132 BA parent,16 nouveaux ;16 SHA/19 842 nouvelles fixtures/364 préfixes/deux reprises identiques. **16/16 vecteurs exactement LAST**, 54,954% et57,019%, zéro décision sur2 670 heures par bras, malgré921/1 335 codes diff retard dans chacun des deux lots ; zéro cellule MONITOR inédite. J1 DIFF avait136 bascules ; aucune ici. 0/16 b positives LAST,0≥60. **656 lots,46 407 évaluations/rejeux (221 H1,435 autres),5 301 rapports historiques relus,3 073 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 165
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_165.md), 20/20 SHA et tailles ; 5 321 lus, 3 053 restant. Flux Binance brut/agrégé 1 440/1 440 identiques à la minute ; Bitfinex te/tu double volume, crée des franchissements et décale jusqu'à 7,20 s. GLI et calendrier bancaire distincts de six jours ; échéances swap nominales non constantes. Taux réel canadien long et roll de six ans, pas 10 ans ; faux appariement 65–71 pb. CES reconstruit ≠ édition originale. **656 lots,46 407 évaluations/rejeux inchangés.** Réserve fermée.
