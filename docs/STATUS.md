@@ -6084,3 +6084,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 de la dispersion inter/intra OHLC
 
 - [24 scores/rejeux](../results/experiments/20261230_h1_ohlc_temporal_variance_partition/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/400 fixtures/364 préfixes/deux reprises. TIME/GAP7=LAST54,954/57,019 malgré957/925 codes Gap7. BODY54,696/57,266,4R8D puis10R7D (classe1 R/classe0 D),b−0,681/−0,266 LAST ; CROSS54,862/57,083,13R13D puis5R4D classe inverse,b−0,700/−0,250 LAST.14/20 alias LAST,0 positives aux témoins/BA≥60. Cap dual55,136/57,628. **752 lots,87 911 évaluations/rejeux (244 H1,508 autres),5 961 historiques relus,2 413 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Dispersion inter/intra OHLC WORLD
+
+- [88 scores/rejeux](../results/experiments/20261230_world_ohlc_temporal_variance/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/400 fixtures/188 préfixes/deux reprises. BTC récent OWN56,519 vsLAST57,362,22R classe0/33D classe1,b−2,550 LAST. GAP7 51,319 116R152D b−9,877 ; PEER-BODY54,016 b−5,892. PEER/DIFF/JOINT/retards=LAST,116/731 codes OWN/PEER distincts ; plafonds soutenus BTC récent=LAST. Max cap soutenu58,538 ETH GAP7 2019 réel55,903.46/64 alias LAST,0 posLAST,4 COUNT alias,0 BA≥60. **753 lots,87 999 évaluations/rejeux (244 H1,509 autres),5 961 historiques relus,2 413 restant.** Réserve fermée.
