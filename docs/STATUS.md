@@ -5868,3 +5868,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Retour causal du label sur demi-motifs J1
 
 - [180 scores/rejeux](../results/experiments/20261230_d1_half_motif_online_feedback/REPORT.md),60/60 BA parent,120 nouveaux,6561 fixtures/116 préfixes/120 coupes+perturbations/deux reprises. AGREE EXPAND récent55,468 vs gel44,722,b+6,121,mais sous LAST57,362,b−4,349 et COUNT b−.716 ;19R37D,731 support. SIGNAGREE56,549 gel=EXPAND, JOINT51,672 et fenêtre180/retard sans gain robuste. 12/90 actualisés b+ sur gel propre,0/90 b+ LAST+COUNT, seul COUNT8 gel2015 double positif,0/120≥60. **714 lots,58 811 évaluations/rejeux (235 H1,479 autres),5 661 historiques relus,2 713 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 183
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_183.md),20/20 SHA et tailles (23 684 o). Horloge, frontière et neutralité : 392/400 écarts de signe par zéro ; parité du budget crée les neutres. Égalités Kraken somme 0,16–0,33 %, ambiguïtés ordre non mesurées. Résidus/pentes quotient équivalent, flèche des trigrammes réduite aux bords. Aire bloc exacte mais 1 216 passages omis ; retards par lots et simultanéité non attestée. Feedback synthétique fenêtre90 réagit après53 pas médians, sans transport marché ; filtre ABA dépend du tempo. **714 lots,58 811 évaluations/rejeux inchangés,5 681 historiques relus,2 693 restant.** Réserve fermée.
