@@ -5840,3 +5840,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Aire orientée actif–marché WORLD
 
 - [88 scores/rejeux](../results/experiments/20261230_world_oriented_market_area/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC LOCAL 2019 53,931 vsLAST51,005,b−2,046 ; 2020–21 51,298 vs57,362,b−10,745 (127R170D). AREA récent56,124,614 support,b−2,245 LAST. JOINT729 codes différents,580 support,0 décisions vsLAST,plafond57,744. LTC HALF2019 plafond libre60,548 mais soutenu55,601,réel54,204. REV exact AREA 8/8.26/64 alias LAST,0/64 positives LAST ou≥60,5 positives COUNT dont2 alias. **708 lots,58 319 évaluations/rejeux (233 H1,475 autres),5 641 historiques relus,2 733 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Évidence factorisée du triplet J1
+
+- [108 scores/rejeux](../results/experiments/20261230_d1_conditional_factorized_chirality/REPORT.md),60/60 BA parent,48 nouveaux,78125 fixtures/116 préfixes/deux reprises. 48/48 support intégral, SINGLE=PARITY et REV=ADD2 en6/6. ADD2 récent55,833 vsJOINT55,496 et LAST57,362,117R128D,b−1,175/−4,743. HALF2 56,396,b+.501 COUNT mais−3,584 LAST,36R60D cl0/63R42D cl1. ADD2-LAG2017 59,732 et2019 55,524,b positives LAST+COUNT mais récent49,395,b−12,157 LAST. 5/48 posLAST,3 COUNT,2 les deux (témoins retardés),0≥60. **709 lots,58 427 évaluations/rejeux (233 H1,476 autres),5 641 historiques relus,2 733 restant.** Réserve fermée.
