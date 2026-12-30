@@ -5552,3 +5552,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Accord de réparations hors actif WORLD
 
 - [168 évaluations/rejeux](../results/experiments/20261230_world_cross_asset_repair_consensus/REPORT.md), 40/40 BA parent, 128 nouveaux, 16 SHA/256 fixtures/188 préfixes/deux reprises identiques. TRAIN 148 origines ; accord 2/3 et 3/3 identiques, 24/24 BODY/VOL/SPAN couple-fenêtre sans changement, COUNT BTC récent 55,717 % (20R37D, b−3,276 LAST), BODY natif 59,335 ramené à LAST57,362. SPAN étranger58,551 b−1,446 LAST, 2019 49,841 ; 0/128 b positives LAST et 0≥60. **657 lots,46 575 évaluations/rejeux (221 H1,436 autres),5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Audit support / accord WORLD
+
+- [Diagnostic](../results/experiments/20261230_world_cross_asset_repair_consensus/DIAGNOSTIC_REPORT.md),168/168 BA parent,256 fixtures/188 préfixes/deux reprises. BODY/VOL/SPAN : 2 222 corrections natives,1 407 avec ≥2 votes étrangers,399 avec 3, **0 avec support≥2**. BTC BODY récent 39/50 à ≥2 votes (26R13D),17/50 à 3 (10R7D) mais aucun support ; COUNT filtre conserve20R37D, retire16R6D. Le manque de support explique l'extinction des rangs, et SPAN sans unanimité à trois. Aucun nouveau score ; **657 lots,46 575 évaluations/rejeux,5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
