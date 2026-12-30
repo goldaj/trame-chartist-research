@@ -5892,3 +5892,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 184
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_184.md),20/20 SHA et tailles (25 826 o). Budget512 gain événements +0,11 pp vs neuf signes,128 inversion ; 3 triplets donnent2,44× fronts sans signal. Rang causal max dates (280/280 sinon anticipés), poids 1/d futur 1190/1225 fuites, corde repeinte49,99% frontières et16,93% signes à date égale. Resynchronisation certifiée sans reconstruire le trou. Numéraire commun indépendant accord51,25→79,79 mais score59,30→54,06. Reconstruction/régime ≠ prévision ; recul bit alias pente. **718 lots,59 039 évaluations/rejeux inchangés,5 701 historiques relus,2 673 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Coïncidence WORLD des jours extrêmes
+
+- [88 scores/rejeux](../results/experiments/20261230_world_extreme_day_overlap/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC OVERLAP récent600/731 support, exact LAST57,362, plafond libre58,609 mais soutenu57,362 ; OWN51,374,PEER54,516 (53R86D, classe0 53R0D/classe1 0R86D), INTER54,801 (723 support), JOINT53,997 (471 support), tous plafonds soutenus LAST. XRP2019 cap libre60,920 OVERLAP/JOINT, soutenu58,100 ; 16/64 alias,0 positifs LAST/COUNT/≥60. **719 lots,59 127 évaluations/rejeux (236 H1,483 autres),5 701 historiques relus,2 673 restant.** Réserve fermée.
