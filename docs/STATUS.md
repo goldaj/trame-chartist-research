@@ -6032,3 +6032,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rang de localisation de clôture H1 à horloge appariée
 
 - [24 scores/rejeux](../results/experiments/20261230_h1_clock_close_location/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/81 fixtures/364 préfixes/deux reprises. Tous exact LAST54,954/57,019, double support1335/1335 partout. LOC24/LOC1 707/701 codes distincts mais zéro bascule. Plafond dual max56,354 LOC25 puis57,868 LOC24,0/20 bornes positives LAST/COUNT/BA≥60. **744 lots,87 415 évaluations/rejeux (242 H1,502 autres),5 861 historiques relus,2 513 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 193
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_193.md),20/20 SHA et tailles (27 099 o). Troisième lecture vraie traversée45,96 vs21,64 %, pas de gain adaptatif sur fixe ; ABABAB=AABBAB. Ordre certifié185 544 commun contre54 648 délais indépendants ; aire signée frontière conditionnelle exacte mais signe après émission redondant. 2 556 ensembles différents,174 disjoints ; 93,65 % signes parmi rares émissions,0,0106 % de tous chemins. Exclure imputations et ambiguïtés. **744 lots,87 415 évaluations/rejeux inchangés,5 881 historiques relus,2 493 restant.** Réserve fermée.
