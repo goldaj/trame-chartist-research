@@ -5780,3 +5780,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Barycentres temporels des masses signées J1
 
 - [66 scores/rejeux](../results/experiments/20261230_d1_signed_mass_barycentre/REPORT.md),18/18 BA parent dont BAG,48 nouveaux,6561 mots×3/116 préfixes/deux reprises. MASS-REV renommage exact,727 codes distincts mais0 décisions récent. MASS50,421 (96R145D,b−10,193 LAST57,362) ; SEPARATION55,692 b+1,701 MASS mais −5,209 LAST/−.473 COUNT,114R123D. JOINT53,997,plafond58,250. 5/54 b positives LAST dont témoins/rejeu,0 LAST+COUNT/≥60,plafond max libre59,080/dual58,798 ROT2019. **698 lots,57 457 évaluations/rejeux (231 H1,467 autres),5 561 historiques relus,2 813 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 178
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_178.md),20/20 SHA et tailles. Oracle seuil monotone54,571 vsTWIN54,521, annuel56,408 ; paquets26 nouvelles dates/13 erreurs plafond59,214,21 robustes/11 erreurs plafond58,679. Parité59,357/59,907 en2021, retrait mois n'explique pas le gain mais 3/128 partitions rivalisent ; TRAIN87→146 dégrade malgré couverture ; expansion causale56,744/58,209 vs fixe57,806/59,907, b−.446/+ .797 fixe contreTWIN ; non transport. Quatre mouvements H4 59,232→54,201. **698 lots,57 457 évaluations/rejeux inchangés,5 581 historiques relus,2 793 restant.** Réserve fermée.
