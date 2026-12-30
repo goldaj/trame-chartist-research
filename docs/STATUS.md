@@ -5828,3 +5828,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Chiralité des triplets ordinaux J1
 
 - [60 scores/rejeux](../results/experiments/20261230_d1_ordinal_triplet_chirality/REPORT.md),12/12 BA parent,48 nouveaux,78125 fixtures/116 préfixes/deux reprises. PARITY-REV exact PARITY en6/6 ; récent PARITY54,208 vsLAST57,362 (187R200D,b−7,516),731 dual, aucune cellule inédite. JOINT55,496,647 dual,b−5,855 LAST/−1,023 COUNT ; JOINT2016 libre60,980 et soutenu59,936 mais réalisé49,771 sous COUNT54,954.5/48 b positives LAST (2015–16,2 témoins),0 positives COUNT/≥60,3 alias. **706 lots,58 075 évaluations/rejeux (233 H1,473 autres),5 621 historiques relus,2 753 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Réapprentissage causal des triplets J1
+
+- [156 scores/rejeux](../results/experiments/20261230_d1_ordinal_online_label_updates/REPORT.md),60/60 BA parent,96 nouveaux,78125 fixtures/116 préfixes/120 préfixes route+120 perturbations labels/deux reprises. PARITY récent EXPAND56,405 vs gel53,592 (160 changements,91R69D,b−.460), vsLAST57,362 b−3,851,classe0 3R83D/cls1 95R7D. JOINT EXPAND54,926 vs gel53,498 (17R7D,b+.456),vsLAST b−6,059. LAST récent tous modes identiques.0/72 actualisés b positives LAST+COUNT,17/72 b positives propre gel ; unique double 2015 COUNT8 gel TC,0≥60. **707 lots,58 231 évaluations/rejeux (233 H1,474 autres),5 621 historiques relus,2 753 restant.** Réserve fermée.
