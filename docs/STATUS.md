@@ -6310,3 +6310,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Décalage mèches-corps entre actifs WORLD
 
 - [472 évaluations/rejeux](../results/experiments/20261230_world_peer_tail_body_crosslag/REPORT.md),424/424 BA parent,48 nouveaux,16 SHA/105 bougies/6 561 mots +6 561 complément/188 préfixes/deux reprises. BTC PEER-TAIL-OWN-BODY récent55,713 vsLAST57,362 et COUNT57,365,55R cl1/57D cl0,b−3,631/−4,224/−2,436 rotation. OWN-TAIL-PEER-BODY alias LAST deux fenêtres. Max58,137 XRP2019 cap59,804, récent52,305. 0/48 b positives LAST ou COUNT,0 BA/cap≥60,2 alias. **794 lots,95 783 évaluations/rejeux (253 H1,541 autres),6 261 historiques relus,2 113 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Support et accord de calibration J1
+
+- [468 évaluations/rejeux](../results/experiments/20261230_d1_joint_calibration_agreement/REPORT.md),396/396 BA parent,72 nouvelles politiques DUAL/AGREE,116 préfixes/deux reprises. LEADS récent parent50,473→54,460→56,115 ; support342→121/731,31R38D,b+2,428 vs parent mais −2,942 LAST/−0,044 COUNT/−.910 rot. TAIL-REUSE2019 54,479→52,584→49,244 ; récent AGREE53,737. Max57,362 alias LAST,3/72 b positives LAST,7 COUNT,0 deux,5 alias,0 BA≥60. **795 lots,96 251 évaluations/rejeux (253 H1,542 autres),6 261 historiques relus,2 113 restant.** Réserve fermée.
