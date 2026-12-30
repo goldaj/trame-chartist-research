@@ -6100,3 +6100,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Concordance ordinale prix-volume GRAM
 
 - [72 scores/rejeux](../results/experiments/20261230_gram_d1_volume_kendall/REPORT.md), 18/18 BA parent,54 nouveaux,6 561 fixtures/116 préfixes/deux reprises. VOL-SIGNED récent53,826 vsLAST57,362,80R106D,b−5,982 LAST/−2,278 ROT, appui731/731. ABS55,894,91R90D mais classe0 13R78D/classe1 78R12D,b−4,361 LAST. Seul cap dual≥60 SIGNED2015 60,659 réel48,845 b−11,814 COUNT ; récent cap57,398.4/54 b posLAST,2 COUNT,0 deux ou BA≥60. **755 lots,88 143 évaluations/rejeux (244 H1,511 autres),5 981 historiques relus,2 393 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Concordance ordinale volume relatif WORLD
+
+- [88 scores/rejeux](../results/experiments/20261230_world_peer_volume_kendall/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC récent OWN55,465 vsLAST57,362,20R classe0/39D classe1,b−3,122 ; PEER/ABS-PEER/MARKET=LAST,371/731 codes OWN/PEER distincts. RES51,855,b−8,855,DELTA52,159,44R classe1/94D classe0,b−7,646. Cap soutenu BTC récent=LAST; max XRP ABS2019 59,110 réel54,940.16/64 alias LAST,0 posLAST,1 COUNT alias,0 BA≥60. **756 lots,88 231 évaluations/rejeux (244 H1,512 autres),5 981 historiques relus,2 393 restant.** Réserve fermée.
