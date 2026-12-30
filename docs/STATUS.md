@@ -5704,3 +5704,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Prior estimé par covariables J1
 
 - [72 évaluations/rejeux](../results/experiments/20261230_d1_covariate_prior_shift/REPORT.md),12/12 BA LAST/COUNT8 et12/12 STATIC exactes,60 scores,896 fixtures/300 préfixes,2 reprises. En2015 COUNT8 CAL90 57,785% b+.564 COUNT8/+.701 STATIC, LAG7-90 58,168 b+.578/+.661, meilleurs que ONLINE90 ; 2016 51,035/49,652. Récent ONLINE180 COUNT8 53,890%,64 changements,b−.699 STATIC/−7,440 LAST, prior estimé53,712 vs réel54,446. COMPACT 50,863 b+.154 STATIC mais−10,433 LAST.10/60 positives LAST,2 LAST+COUNT8+STATIC uniquement2015,0≥60. **684 lots,55 771 évaluations/rejeux (227 H1,457 autres),5 461 historiques relus,2 913 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Prior estimé par covariables H1
+
+- [186 évaluations/rejeux](../results/experiments/20261230_h1_covariate_prior_shift/REPORT.md),166/166 BA parents,4/4 STATIC,20 scores,16 SHA,896 fixtures/50 préfixes par fenêtre,2 reprises. COUNT ONLINE180 54,105/55,929% vs STATIC54,648/56,076,23/10 changements b−1,258/−.529 STATIC. ONLINE90 estime49,952/49,674 vs réel47,640/49,139. COMPACT CAL90 exact STATIC56,753/53,994.0/20 positives LAST ou STATIC/≥60. **685 lots,55 957 évaluations/rejeux (228 H1,457 autres),5 461 historiques relus,2 913 restant.** Réserve fermée.

@@ -1,0 +1,1215 @@
+{
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "cal": 4416,
+  "fixtures": 60106,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "periodRotDiff": 56,
+  "periodfixtures": 256,
+  "prefix": 364,
+  "rvfixtures": 19842,
+  "train": 4215,
+  "wickfixtures": 26581,
+  "windows": [
+    {
+      "window": "2019AugSep",
+      "priors": {
+        "checks": 946,
+        "variants": [
+          {
+            "actualPrevalence": 0.4764044943820225,
+            "name": "COUNT",
+            "results": [
+              {
+                "ba": 0.5464781223850784,
+                "changedBase": 0,
+                "maxPrior": 0.49537366548042705,
+                "meanPrior": 0.4953736654804271,
+                "minPrior": 0.49537366548042705,
+                "name": "STATIC",
+                "vsBase": {
+                  "damages": 0,
+                  "lower": 0,
+                  "repairs": 0
+                },
+                "vsCOUNT": {
+                  "damages": 107,
+                  "lower": -0.023043515400558386,
+                  "repairs": 101
+                },
+                "vsLAST": {
+                  "damages": 103,
+                  "lower": -0.019997744191292577,
+                  "repairs": 101
+                }
+              },
+              {
+                "ba": 0.54890072070613,
+                "changedBase": 26,
+                "maxPrior": 0.4885481762462937,
+                "meanPrior": 0.4885481762462937,
+                "minPrior": 0.4885481762462937,
+                "name": "CAL90",
+                "vsBase": {
+                  "damages": 12,
+                  "lower": -0.003602810757981612,
+                  "repairs": 14
+                },
+                "vsCOUNT": {
+                  "damages": 119,
+                  "lower": -0.02199340873073044,
+                  "repairs": 115
+                },
+                "vsLAST": {
+                  "damages": 115,
+                  "lower": -0.01879402218561033,
+                  "repairs": 115
+                }
+              },
+              {
+                "ba": 0.5386873431047048,
+                "changedBase": 28,
+                "maxPrior": 0.525323206440983,
+                "meanPrior": 0.4995155907352104,
+                "minPrior": 0.47858956868069835,
+                "name": "ONLINE90",
+                "vsBase": {
+                  "damages": 19,
+                  "lower": -0.015601799775028121,
+                  "repairs": 9
+                },
+                "vsCOUNT": {
+                  "damages": 126,
+                  "lower": -0.03217378221308015,
+                  "repairs": 110
+                },
+                "vsLAST": {
+                  "damages": 122,
+                  "lower": -0.029176021553659635,
+                  "repairs": 110
+                }
+              },
+              {
+                "ba": 0.5410458336707427,
+                "changedBase": 23,
+                "maxPrior": 0.5121007562217808,
+                "meanPrior": 0.49894270791807493,
+                "minPrior": 0.48441572163642993,
+                "name": "ONLINE180",
+                "vsBase": {
+                  "damages": 15,
+                  "lower": -0.012576703700700131,
+                  "repairs": 8
+                },
+                "vsCOUNT": {
+                  "damages": 122,
+                  "lower": -0.029066159408558633,
+                  "repairs": 109
+                },
+                "vsLAST": {
+                  "damages": 118,
+                  "lower": -0.026611946735673082,
+                  "repairs": 109
+                }
+              },
+              {
+                "ba": 0.5379720355224444,
+                "changedBase": 27,
+                "maxPrior": 0.525323206440983,
+                "meanPrior": 0.4994791772566095,
+                "minPrior": 0.47858956868069835,
+                "name": "LAG7-90",
+                "vsBase": {
+                  "damages": 19,
+                  "lower": -0.015749887741356085,
+                  "repairs": 8
+                },
+                "vsCOUNT": {
+                  "damages": 125,
+                  "lower": -0.03215436974827696,
+                  "repairs": 108
+                },
+                "vsLAST": {
+                  "damages": 121,
+                  "lower": -0.0293517469289355,
+                  "repairs": 108
+                }
+              }
+            ],
+            "support": 1301,
+            "trainPrior": 0.49537366548042705
+          },
+          {
+            "actualPrevalence": 0.4764044943820225,
+            "name": "COMPACT",
+            "results": [
+              {
+                "ba": 0.5675290846762221,
+                "changedBase": 0,
+                "maxPrior": 0.49537366548042705,
+                "meanPrior": 0.4953736654804271,
+                "minPrior": 0.49537366548042705,
+                "name": "STATIC",
+                "vsBase": {
+                  "damages": 0,
+                  "lower": 0,
+                  "repairs": 0
+                },
+                "vsCOUNT": {
+                  "damages": 129,
+                  "lower": -0.005858760969738343,
+                  "repairs": 145
+                },
+                "vsLAST": {
+                  "damages": 125,
+                  "lower": -0.002580810649050254,
+                  "repairs": 145
+                }
+              },
+              {
+                "ba": 0.5675290846762221,
+                "changedBase": 0,
+                "maxPrior": 0.49695950611583567,
+                "meanPrior": 0.4969595061158357,
+                "minPrior": 0.49695950611583567,
+                "name": "CAL90",
+                "vsBase": {
+                  "damages": 0,
+                  "lower": 0,
+                  "repairs": 0
+                },
+                "vsCOUNT": {
+                  "damages": 129,
+                  "lower": -0.005858760969738343,
+                  "repairs": 145
+                },
+                "vsLAST": {
+                  "damages": 125,
+                  "lower": -0.002580810649050254,
+                  "repairs": 145
+                }
+              },
+              {
+                "ba": 0.5543836208060031,
+                "changedBase": 40,
+                "maxPrior": 0.5095740732792837,
+                "meanPrior": 0.49800398651057315,
+                "minPrior": 0.48399094499104883,
+                "name": "ONLINE90",
+                "vsBase": {
+                  "damages": 28,
+                  "lower": -0.020493037513821588,
+                  "repairs": 12
+                },
+                "vsCOUNT": {
+                  "damages": 139,
+                  "lower": -0.019807853985300897,
+                  "repairs": 139
+                },
+                "vsLAST": {
+                  "damages": 135,
+                  "lower": -0.01694795176170534,
+                  "repairs": 139
+                }
+              },
+              {
+                "ba": 0.5580310146570573,
+                "changedBase": 39,
+                "maxPrior": 0.5083537545086106,
+                "meanPrior": 0.4983610613823775,
+                "minPrior": 0.4906769640072929,
+                "name": "ONLINE180",
+                "vsBase": {
+                  "damages": 25,
+                  "lower": -0.017076281480281803,
+                  "repairs": 14
+                },
+                "vsCOUNT": {
+                  "damages": 139,
+                  "lower": -0.016379601485984465,
+                  "repairs": 144
+                },
+                "vsLAST": {
+                  "damages": 135,
+                  "lower": -0.01380592657798058,
+                  "repairs": 144
+                }
+              },
+              {
+                "ba": 0.5545253326855075,
+                "changedBase": 36,
+                "maxPrior": 0.5095740732792837,
+                "meanPrior": 0.4979714608746422,
+                "minPrior": 0.48399094499104883,
+                "name": "LAG7-90",
+                "vsBase": {
+                  "damages": 26,
+                  "lower": -0.019348845996410468,
+                  "repairs": 10
+                },
+                "vsCOUNT": {
+                  "damages": 138,
+                  "lower": -0.01872665949308714,
+                  "repairs": 138
+                },
+                "vsLAST": {
+                  "damages": 134,
+                  "lower": -0.015912373940787608,
+                  "repairs": 138
+                }
+              }
+            ],
+            "support": 971,
+            "trainPrior": 0.49537366548042705
+          }
+        ]
+      },
+      "n": 1335,
+      "ba": [
+        {
+          "name": "LAST",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5526830782519503
+        },
+        {
+          "name": "PAIR",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "CHAIN",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "TRI",
+          "ba": 0.5477400329311415
+        },
+        {
+          "name": "REL-CENTER",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "OLDER",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "SWAP",
+          "ba": 0.5477400329311415
+        },
+        {
+          "name": "LEGAL",
+          "ba": 0.5477400329311415
+        },
+        {
+          "name": "BPAIR",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "BCHAIN",
+          "ba": 0.5489648284611439
+        },
+        {
+          "name": "BTRI",
+          "ba": 0.5419973277188437
+        },
+        {
+          "name": "BCENTER",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "BOLDER",
+          "ba": 0.5516067427861906
+        },
+        {
+          "name": "BSWAP",
+          "ba": 0.5419973277188437
+        },
+        {
+          "name": "BLEGAL",
+          "ba": 0.5419973277188437
+        },
+        {
+          "name": "DISJOINT-MASK",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "GAP3",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "BODY3",
+          "ba": 0.5516202391556672
+        },
+        {
+          "name": "GAP-BODY",
+          "ba": 0.5516202391556672
+        },
+        {
+          "name": "GAP-DOM",
+          "ba": 0.5428610953653468
+        },
+        {
+          "name": "GAP-LAG",
+          "ba": 0.5550415688179879
+        },
+        {
+          "name": "GAP-LAG7",
+          "ba": 0.5483271250033741
+        },
+        {
+          "name": "GAP-COUNT8",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "GAP-ABS",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "EXTREME-PAIR",
+          "ba": 0.5527201932680109
+        },
+        {
+          "name": "OUT-MASK",
+          "ba": 0.5512187221637379
+        },
+        {
+          "name": "OUT-CLOSE",
+          "ba": 0.5512187221637379
+        },
+        {
+          "name": "REENTRY-MASK",
+          "ba": 0.5512187221637379
+        },
+        {
+          "name": "EXTENT-DOM",
+          "ba": 0.5449867735579129
+        },
+        {
+          "name": "WIDTH",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "OVERLAP",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "DOM-CLOSE",
+          "ba": 0.548391232758388
+        },
+        {
+          "name": "DOM-LAG1",
+          "ba": 0.5398885199881232
+        },
+        {
+          "name": "DOM-LAG7",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "MEAN-MAG",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "MED-MAG",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "MEAN-COUNT",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "MEAN-ROT",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "MEAN-LAG7",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "SUM-MAG",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "MAG-COUNT",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RUN",
+          "ba": 0.5451116149755716
+        },
+        {
+          "name": "TRANS",
+          "ba": 0.5476118174211138
+        },
+        {
+          "name": "RUN-COUNT",
+          "ba": 0.550246983561422
+        },
+        {
+          "name": "RUN-TRANS",
+          "ba": 0.544588630658353
+        },
+        {
+          "name": "RUN-ROT",
+          "ba": 0.5460394903770887
+        },
+        {
+          "name": "RUN-LAG7",
+          "ba": 0.5502537317461602
+        },
+        {
+          "name": "TRANS-LAG7",
+          "ba": 0.5293309849650444
+        },
+        {
+          "name": "RUN-CAP3",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RUN-LEGAL",
+          "ba": 0.5451116149755716
+        },
+        {
+          "name": "TRANS-LEGAL",
+          "ba": 0.5476118174211138
+        },
+        {
+          "name": "RUN-COUNT-LEGAL",
+          "ba": 0.550246983561422
+        },
+        {
+          "name": "RUN-TRANS-LEGAL",
+          "ba": 0.544588630658353
+        },
+        {
+          "name": "RUN-ROT-LEGAL",
+          "ba": 0.5460394903770887
+        },
+        {
+          "name": "RUN-LAG7-LEGAL",
+          "ba": 0.5502537317461602
+        },
+        {
+          "name": "TRANS-LAG7-LEGAL",
+          "ba": 0.5293309849650444
+        },
+        {
+          "name": "RUN-CAP3-LEGAL",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "WICK-SIGN",
+          "ba": 0.5502537317461602
+        },
+        {
+          "name": "WICK-RANK8",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "CLOSEPOS-RANK8",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "TOTAL-RANK8",
+          "ba": 0.542712635301104
+        },
+        {
+          "name": "ABS-RANK8",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "WICK-LAG7",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "WICK-ALIGN8",
+          "ba": 0.5478952411801226
+        },
+        {
+          "name": "WICK-ALIGN-ROT",
+          "ba": 0.558489891219262
+        },
+        {
+          "name": "RV-RANGE3",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RV-VOL3",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RV-DIFF3",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RV-JOINT3",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RV-DIFF-LAG7",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RV-JOINT-LAG7",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RV-RANGE17",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "RV-VOL17",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "PER-2",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "PER-3",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "PER-CMP",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "PER-JOINT",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "PER-CMP-ROT",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "PER-CMP-LAG7",
+          "ba": 0.5502537317461602
+        },
+        {
+          "name": "PER-PHASE",
+          "ba": 0.5495384241638999
+        },
+        {
+          "name": "PER-PHASE-ROT",
+          "ba": 0.5462621804734527
+        },
+        {
+          "name": "PER-PHASE-LAG7",
+          "ba": 0.5502537317461602
+        }
+      ]
+    },
+    {
+      "window": "2019NovDec",
+      "priors": {
+        "checks": 946,
+        "variants": [
+          {
+            "actualPrevalence": 0.49138576779026216,
+            "name": "COUNT",
+            "results": [
+              {
+                "ba": 0.5607634523510183,
+                "changedBase": 0,
+                "maxPrior": 0.49537366548042705,
+                "meanPrior": 0.4953736654804271,
+                "minPrior": 0.49537366548042705,
+                "name": "STATIC",
+                "vsBase": {
+                  "damages": 0,
+                  "lower": 0,
+                  "repairs": 0
+                },
+                "vsCOUNT": {
+                  "damages": 115,
+                  "lower": -0.027088659923521774,
+                  "repairs": 103
+                },
+                "vsLAST": {
+                  "damages": 115,
+                  "lower": -0.02698662788348887,
+                  "repairs": 103
+                }
+              },
+              {
+                "ba": 0.5588899565357951,
+                "changedBase": 29,
+                "maxPrior": 0.4885481762462937,
+                "meanPrior": 0.4885481762462937,
+                "minPrior": 0.4885481762462937,
+                "name": "CAL90",
+                "vsBase": {
+                  "damages": 16,
+                  "lower": -0.008599012123933544,
+                  "repairs": 13
+                },
+                "vsCOUNT": {
+                  "damages": 130,
+                  "lower": -0.029967444993264484,
+                  "repairs": 115
+                },
+                "vsLAST": {
+                  "damages": 131,
+                  "lower": -0.030083131978190767,
+                  "repairs": 116
+                }
+              },
+              {
+                "ba": 0.558425230791336,
+                "changedBase": 31,
+                "maxPrior": 0.5137979775564914,
+                "meanPrior": 0.4967407411247351,
+                "minPrior": 0.482142642835292,
+                "name": "ONLINE90",
+                "vsBase": {
+                  "damages": 17,
+                  "lower": -0.00904640368102019,
+                  "repairs": 14
+                },
+                "vsCOUNT": {
+                  "damages": 132,
+                  "lower": -0.03021885521885522,
+                  "repairs": 117
+                },
+                "vsLAST": {
+                  "damages": 132,
+                  "lower": -0.030211480362537766,
+                  "repairs": 117
+                }
+              },
+              {
+                "ba": 0.5592906983009447,
+                "changedBase": 10,
+                "maxPrior": 0.5043974090426742,
+                "meanPrior": 0.4966702251542941,
+                "minPrior": 0.48746840481311077,
+                "name": "ONLINE180",
+                "vsBase": {
+                  "damages": 6,
+                  "lower": -0.005294374417798818,
+                  "repairs": 4
+                },
+                "vsCOUNT": {
+                  "damages": 121,
+                  "lower": -0.02950402608309045,
+                  "repairs": 107
+                },
+                "vsLAST": {
+                  "damages": 121,
+                  "lower": -0.02923214694515143,
+                  "repairs": 107
+                }
+              },
+              {
+                "ba": 0.5577404899601279,
+                "changedBase": 26,
+                "maxPrior": 0.5137979775564914,
+                "meanPrior": 0.49667893250122974,
+                "minPrior": 0.482142642835292,
+                "name": "LAG7-90",
+                "vsBase": {
+                  "damages": 15,
+                  "lower": -0.009855652595827269,
+                  "repairs": 11
+                },
+                "vsCOUNT": {
+                  "damages": 130,
+                  "lower": -0.031320294715857816,
+                  "repairs": 114
+                },
+                "vsLAST": {
+                  "damages": 130,
+                  "lower": -0.031379090484572006,
+                  "repairs": 114
+                }
+              }
+            ],
+            "support": 1315,
+            "trainPrior": 0.49537366548042705
+          },
+          {
+            "actualPrevalence": 0.49138576779026216,
+            "name": "COMPACT",
+            "results": [
+              {
+                "ba": 0.5399372283487194,
+                "changedBase": 0,
+                "maxPrior": 0.49537366548042705,
+                "meanPrior": 0.4953736654804271,
+                "minPrior": 0.49537366548042705,
+                "name": "STATIC",
+                "vsBase": {
+                  "damages": 0,
+                  "lower": 0,
+                  "repairs": 0
+                },
+                "vsCOUNT": {
+                  "damages": 159,
+                  "lower": -0.05158633888619332,
+                  "repairs": 117
+                },
+                "vsLAST": {
+                  "damages": 158,
+                  "lower": -0.05136566507417652,
+                  "repairs": 116
+                }
+              },
+              {
+                "ba": 0.5399372283487194,
+                "changedBase": 0,
+                "maxPrior": 0.49695950611583567,
+                "meanPrior": 0.4969595061158357,
+                "minPrior": 0.49695950611583567,
+                "name": "CAL90",
+                "vsBase": {
+                  "damages": 0,
+                  "lower": 0,
+                  "repairs": 0
+                },
+                "vsCOUNT": {
+                  "damages": 159,
+                  "lower": -0.05158633888619332,
+                  "repairs": 117
+                },
+                "vsLAST": {
+                  "damages": 158,
+                  "lower": -0.05136566507417652,
+                  "repairs": 116
+                }
+              },
+              {
+                "ba": 0.5303777973346744,
+                "changedBase": 48,
+                "maxPrior": 0.5113991187104611,
+                "meanPrior": 0.4960345797155637,
+                "minPrior": 0.4776108098559477,
+                "name": "ONLINE90",
+                "vsBase": {
+                  "damages": 30,
+                  "lower": -0.01704647507858105,
+                  "repairs": 18
+                },
+                "vsCOUNT": {
+                  "damages": 170,
+                  "lower": -0.06253118636296207,
+                  "repairs": 116
+                },
+                "vsLAST": {
+                  "damages": 169,
+                  "lower": -0.06228537954995354,
+                  "repairs": 115
+                }
+              },
+              {
+                "ba": 0.5350026042602105,
+                "changedBase": 40,
+                "maxPrior": 0.5078794834466575,
+                "meanPrior": 0.4965305167076509,
+                "minPrior": 0.48265643683554943,
+                "name": "ONLINE180",
+                "vsBase": {
+                  "damages": 23,
+                  "lower": -0.01188594166838829,
+                  "repairs": 17
+                },
+                "vsCOUNT": {
+                  "damages": 170,
+                  "lower": -0.05777414185485934,
+                  "repairs": 122
+                },
+                "vsLAST": {
+                  "damages": 169,
+                  "lower": -0.05760081406005714,
+                  "repairs": 121
+                }
+              },
+              {
+                "ba": 0.5342662272351737,
+                "changedBase": 39,
+                "maxPrior": 0.5113991187104611,
+                "meanPrior": 0.49603275993826573,
+                "minPrior": 0.4776108098559477,
+                "name": "LAG7-90",
+                "vsBase": {
+                  "damages": 23,
+                  "lower": -0.012273168059907877,
+                  "repairs": 16
+                },
+                "vsCOUNT": {
+                  "damages": 168,
+                  "lower": -0.05827574128709803,
+                  "repairs": 119
+                },
+                "vsLAST": {
+                  "damages": 167,
+                  "lower": -0.0584891937757585,
+                  "repairs": 118
+                }
+              }
+            ],
+            "support": 1027,
+            "trainPrior": 0.49537366548042705
+          }
+        ]
+      },
+      "n": 1335,
+      "ba": [
+        {
+          "name": "LAST",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5702196109774058
+        },
+        {
+          "name": "PAIR",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "CHAIN",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "TRI",
+          "ba": 0.5699479596968282
+        },
+        {
+          "name": "REL-CENTER",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "OLDER",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "SWAP",
+          "ba": 0.5699479596968282
+        },
+        {
+          "name": "LEGAL",
+          "ba": 0.5699479596968282
+        },
+        {
+          "name": "BPAIR",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "BCHAIN",
+          "ba": 0.5666151801429649
+        },
+        {
+          "name": "BTRI",
+          "ba": 0.560232497575344
+        },
+        {
+          "name": "BCENTER",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "BOLDER",
+          "ba": 0.5637213082366463
+        },
+        {
+          "name": "BSWAP",
+          "ba": 0.560232497575344
+        },
+        {
+          "name": "BLEGAL",
+          "ba": 0.560232497575344
+        },
+        {
+          "name": "DISJOINT-MASK",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "GAP3",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "BODY3",
+          "ba": 0.5704912622579834
+        },
+        {
+          "name": "GAP-BODY",
+          "ba": 0.5704912622579834
+        },
+        {
+          "name": "GAP-DOM",
+          "ba": 0.5750891285606523
+        },
+        {
+          "name": "GAP-LAG",
+          "ba": 0.572351287761773
+        },
+        {
+          "name": "GAP-LAG7",
+          "ba": 0.5716407288336507
+        },
+        {
+          "name": "GAP-COUNT8",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "GAP-ABS",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "EXTREME-PAIR",
+          "ba": 0.569404657135673
+        },
+        {
+          "name": "OUT-MASK",
+          "ba": 0.5731898146485147
+        },
+        {
+          "name": "OUT-CLOSE",
+          "ba": 0.5731898146485147
+        },
+        {
+          "name": "REENTRY-MASK",
+          "ba": 0.5731898146485147
+        },
+        {
+          "name": "EXTENT-DOM",
+          "ba": 0.5742360088365244
+        },
+        {
+          "name": "WIDTH",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "OVERLAP",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "DOM-CLOSE",
+          "ba": 0.570981806099357
+        },
+        {
+          "name": "DOM-LAG1",
+          "ba": 0.5788731635475413
+        },
+        {
+          "name": "DOM-LAG7",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "MEAN-MAG",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "MED-MAG",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "MEAN-COUNT",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "MEAN-ROT",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "MEAN-LAG7",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "SUM-MAG",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "MAG-COUNT",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RUN",
+          "ba": 0.5670417400050289
+        },
+        {
+          "name": "TRANS",
+          "ba": 0.5768211861058228
+        },
+        {
+          "name": "RUN-COUNT",
+          "ba": 0.5695348701461977
+        },
+        {
+          "name": "RUN-TRANS",
+          "ba": 0.5714465318438162
+        },
+        {
+          "name": "RUN-ROT",
+          "ba": 0.5664086353676496
+        },
+        {
+          "name": "RUN-LAG7",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "TRANS-LAG7",
+          "ba": 0.5692901594884874
+        },
+        {
+          "name": "RUN-CAP3",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RUN-LEGAL",
+          "ba": 0.5670417400050289
+        },
+        {
+          "name": "TRANS-LEGAL",
+          "ba": 0.5768211861058228
+        },
+        {
+          "name": "RUN-COUNT-LEGAL",
+          "ba": 0.5695348701461977
+        },
+        {
+          "name": "RUN-TRANS-LEGAL",
+          "ba": 0.5714465318438162
+        },
+        {
+          "name": "RUN-ROT-LEGAL",
+          "ba": 0.5664086353676496
+        },
+        {
+          "name": "RUN-LAG7-LEGAL",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "TRANS-LAG7-LEGAL",
+          "ba": 0.5692901594884874
+        },
+        {
+          "name": "RUN-CAP3-LEGAL",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "WICK-SIGN",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "WICK-RANK8",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "CLOSEPOS-RANK8",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "TOTAL-RANK8",
+          "ba": 0.5755931427134595
+        },
+        {
+          "name": "ABS-RANK8",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "WICK-LAG7",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "WICK-ALIGN8",
+          "ba": 0.5672482847803442
+        },
+        {
+          "name": "WICK-ALIGN-ROT",
+          "ba": 0.5664995599698265
+        },
+        {
+          "name": "RV-RANGE3",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RV-VOL3",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RV-DIFF3",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RV-JOINT3",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RV-DIFF-LAG7",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RV-JOINT-LAG7",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RV-RANGE17",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "RV-VOL17",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "PER-2",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "PER-3",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "PER-CMP",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "PER-JOINT",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "PER-CMP-ROT",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "PER-CMP-LAG7",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "PER-PHASE",
+          "ba": 0.5701937928804914
+        },
+        {
+          "name": "PER-PHASE-ROT",
+          "ba": 0.5440961870038435
+        },
+        {
+          "name": "PER-PHASE-LAG7",
+          "ba": 0.5701937928804914
+        }
+      ]
+    }
+  ]
+}
