@@ -5708,3 +5708,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Prior estimé par covariables H1
 
 - [186 évaluations/rejeux](../results/experiments/20261230_h1_covariate_prior_shift/REPORT.md),166/166 BA parents,4/4 STATIC,20 scores,16 SHA,896 fixtures/50 préfixes par fenêtre,2 reprises. COUNT ONLINE180 54,105/55,929% vs STATIC54,648/56,076,23/10 changements b−1,258/−.529 STATIC. ONLINE90 estime49,952/49,674 vs réel47,640/49,139. COMPACT CAL90 exact STATIC56,753/53,994.0/20 positives LAST ou STATIC/≥60. **685 lots,55 957 évaluations/rejeux (228 H1,457 autres),5 461 historiques relus,2 913 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 173
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_173.md),20/20 SHA et tailles. Lexique53,210 vs54,214 TWIN, rythme 73/27/70 votes mais0 décisions ; alterné59,357 en2021 puis55,436 en2020, TRAIN87 dates même taille 55,863 vs52,522 selon période, classes différentes ; surprise plafond54,682, CUT ordre56,978, CFTC55,521. Pente financière56,528 b−.437, vote CUT 318 non nuls zéro bascule. Aire BTC–ETH exact dernier différentiel, quorum disjoint ne transporte pas. **685 lots,55 957 évaluations/rejeux inchangés,5 481 historiques relus,2 893 restant.** Réserve fermée.
