@@ -6108,3 +6108,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 199
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_199.md),20/20 SHA et tailles. Arbre 2 438 désaccords fortes marges/1 155R1 283D ; rang168h dérive8,58→0,32 pp mais Jaccard37–41 %, 6/8 bascules. Premier passage2021 b+0,030 mais2019 b−0,460 ; factorisation73 décisions, sous CUT. Grille fragile cap59,065 et erreurs sous null médian. Taux réels960 heures/40 éditions, H4.1 faux jeudi120 heures prématurées,59 erreurs inadmissibles. **756 lots,88 231 évaluations/rejeux inchangés,6 001 historiques relus,2 373 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 de la concordance ordinale prix-volume
+
+- [20 scores/rejeux](../results/experiments/20261230_h1_volume_kendall/REPORT.md), 4/4 BA parent,16 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. 14/16 alias LAST54,954/57,019 malgré SIGNED/ROT 985/994 codes distincts et support complet. RANGE55,040/56,244,10R8D puis5R15D (classe0 R, classe1 D),b−0,513/−1,298 LAST ; aucune borne positive aux témoins, cap dual max56,154 ancien, récent tous57,019. **757 lots,88 251 évaluations/rejeux (245 H1,512 autres),6 001 historiques relus,2 373 restant.** Réserve fermée.
