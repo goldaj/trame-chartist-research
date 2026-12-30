@@ -5908,3 +5908,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Retour causal du label sur renouvellement top3 J1
 
 - [192 scores/rejeux](../results/experiments/20261230_d1_extreme_basket_online_feedback/REPORT.md),72/72 BA parent,120 nouveaux,19683 fixtures+9 rotations/116 préfixes/120 coupes+perturbations/deux reprises. JOINT ROLL180 récent56,458 vs gel50,296 b+2,099 propre,195R144D,388/731 soutien ; b+0,283 COUNT8 mais−2,091 LAST57,362. PAIR EXPAND54,876,73R56D b−1,717 gel/−5,023 LAST. 9/90 b+ gel, seul MODE EXPAND2019 56,787 b+ LAST/COUNT mais−0,302 gel ; 0/90 les trois,0/120≥60. **722 lots,59 411 évaluations/rejeux (237 H1,485 autres),5 701 historiques relus,2 673 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 185
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_185.md),20/20 SHA et tailles (27 119 o). Déclencheur fort709/710 clôtures TRAIN ; certificat suppression = barrière±3 +60 veto ; aire du retour96,78 % opposée dernier mouvement. Codeur uniforme plus de fronts, surprise 2,38 %, mémoire augmente aussi fronts IID. Accord partagé croît mais fiabilité décroît ; âge élimine41 664 accords naïfs, pagination fabrique908 fronts. Routeur anticipé7 108R0D, après retard1 2 736R2 736D. Distinguer maturité, couverture, décision différente, transport. **722 lots,59 411 évaluations/rejeux inchangés,5 721 historiques relus,2 653 restant.** Réserve fermée.
