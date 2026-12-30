@@ -5872,3 +5872,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 183
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_183.md),20/20 SHA et tailles (23 684 o). Horloge, frontière et neutralité : 392/400 écarts de signe par zéro ; parité du budget crée les neutres. Égalités Kraken somme 0,16–0,33 %, ambiguïtés ordre non mesurées. Résidus/pentes quotient équivalent, flèche des trigrammes réduite aux bords. Aire bloc exacte mais 1 216 passages omis ; retards par lots et simultanéité non attestée. Feedback synthétique fenêtre90 réagit après53 pas médians, sans transport marché ; filtre ABA dépend du tempo. **714 lots,58 811 évaluations/rejeux inchangés,5 681 historiques relus,2 693 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport WORLD de demi-motifs résiduels
+
+- [88 scores/rejeux](../results/experiments/20261230_world_residual_half_motif_recurrence/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC RES357 codes distincts NAT/521 support,exact LAST57,362. SIGN731 support,48,745,103R163D,b−12,391. JOINT716 codes,363 support,alias LAST,cap libre58,651/soutenu57,515. XRP2019 cap libre61,833 JOINT mais173/365 support,cap soutenu58,514,alias LAST58,100 ; max soutenu58,816 NAT. REV=RES8/8,26/64 alias,0 positifs LAST/≥60,4 COUNT (3 alias et1 retard). **715 lots,58 899 évaluations/rejeux (235 H1,480 autres),5 681 historiques relus,2 693 restant.** Réserve fermée.
