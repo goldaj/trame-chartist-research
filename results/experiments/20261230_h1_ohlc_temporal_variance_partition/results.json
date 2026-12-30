@@ -1,0 +1,1957 @@
+{
+  "cal": 4416,
+  "fixtures": {
+    "crossDistinct": 146,
+    "n": 400
+  },
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "prefix": 364,
+  "train": 4215,
+  "windows": [
+    {
+      "n": 1335,
+      "results": [
+        {
+          "ba": 0.5495384241638999,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5526830782519503,
+          "name": "COUNT8"
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromTIME": 0,
+          "dual": 1335,
+          "name": "TIME",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": 0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.0053692209577019465,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": -0.0001349636947661076,
+            "flips": 25,
+            "harms": 12,
+            "lower": -0.005638108348854158,
+            "repairs": 13
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5256070143884892,
+          "ba": 0.5469606175938673,
+          "covered": 1335,
+          "differentCodeFromTIME": 562,
+          "dual": 1335,
+          "name": "BODY",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 8,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 4
+              }
+            ],
+            "delta": -0.005722460658082976,
+            "flips": 16,
+            "harms": 12,
+            "lower": -0.011038759060910959,
+            "repairs": 4
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 21,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 17
+              }
+            ],
+            "delta": -0.0016566793532539741,
+            "flips": 38,
+            "harms": 21,
+            "lower": -0.00954062649213056,
+            "repairs": 17
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 8,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.002577806570032661,
+            "flips": 12,
+            "harms": 8,
+            "lower": -0.006811952309582641,
+            "repairs": 4
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 8,
+                "R": 13
+              },
+              {
+                "D": 12,
+                "R": 4
+              }
+            ],
+            "delta": -0.0027127702647987695,
+            "flips": 37,
+            "harms": 20,
+            "lower": -0.00952193475815523,
+            "repairs": 17
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 8,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.002577806570032661,
+            "flips": 12,
+            "harms": 8,
+            "lower": -0.006811952309582641,
+            "repairs": 4
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromTIME": 119,
+          "dual": 1335,
+          "name": "EXTREMES",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": 0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.0053692209577019465,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": -0.0001349636947661076,
+            "flips": 25,
+            "harms": 12,
+            "lower": -0.005638108348854158,
+            "repairs": 13
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5281702971900559,
+          "ba": 0.5486172969471212,
+          "covered": 1335,
+          "differentCodeFromTIME": 287,
+          "dual": 1335,
+          "name": "CROSS",
+          "oracle": 0.5495384241639,
+          "oracleDual": 0.5495384241639,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 17,
+                "R": 0
+              }
+            ],
+            "delta": -0.0040657813048290015,
+            "flips": 30,
+            "harms": 17,
+            "lower": -0.011659516485888512,
+            "repairs": 13
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": -0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.006996470249243625,
+            "repairs": 13
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 26
+              },
+              {
+                "D": 25,
+                "R": 0
+              }
+            ],
+            "delta": -0.0010560909115447936,
+            "flips": 51,
+            "harms": 25,
+            "lower": -0.009567245353695434,
+            "repairs": 26
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": -0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.006996470249243625,
+            "repairs": 13
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromTIME": 246,
+          "dual": 1335,
+          "name": "OC-HL",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": 0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.0053692209577019465,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": -0.0001349636947661076,
+            "flips": 25,
+            "harms": 12,
+            "lower": -0.005638108348854158,
+            "repairs": 13
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5280786318489535,
+          "ba": 0.5496733878586659,
+          "covered": 1335,
+          "differentCodeFromTIME": 281,
+          "dual": 1335,
+          "name": "SWAP",
+          "oracle": 0.5496733878586659,
+          "oracleDual": 0.549673387858666,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 12
+              }
+            ],
+            "delta": -0.003009690393284206,
+            "flips": 29,
+            "harms": 17,
+            "lower": -0.008793427039872537,
+            "repairs": 12
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 26,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 25
+              }
+            ],
+            "delta": 0.0010560909115447936,
+            "flips": 51,
+            "harms": 26,
+            "lower": -0.007292645954127739,
+            "repairs": 25
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 12
+              }
+            ],
+            "delta": 0.0001349636947661076,
+            "flips": 25,
+            "harms": 13,
+            "lower": -0.005101834685293339,
+            "repairs": 12
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 12
+              }
+            ],
+            "delta": 0.0001349636947661076,
+            "flips": 25,
+            "harms": 13,
+            "lower": -0.005101834685293339,
+            "repairs": 12
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromTIME": 397,
+          "dual": 1335,
+          "name": "TIME-LAG1",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": 0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.0053692209577019465,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": -0.0001349636947661076,
+            "flips": 25,
+            "harms": 12,
+            "lower": -0.005638108348854158,
+            "repairs": 13
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromTIME": 413,
+          "dual": 1335,
+          "name": "TIME-LAG7",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": 0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.0053692209577019465,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": -0.0001349636947661076,
+            "flips": 25,
+            "harms": 12,
+            "lower": -0.005638108348854158,
+            "repairs": 13
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromTIME": 957,
+          "dual": 1335,
+          "name": "TIME-GAP7",
+          "oracle": 0.5513638081356115,
+          "oracleDual": 0.5513638081356115,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": 0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.0053692209577019465,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": -0.0001349636947661076,
+            "flips": 25,
+            "harms": 12,
+            "lower": -0.005638108348854158,
+            "repairs": 13
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromTIME": 0,
+          "dual": 1335,
+          "name": "TIME-REV",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": 0.000921127216778686,
+            "flips": 26,
+            "harms": 13,
+            "lower": -0.0053692209577019465,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": -0.0001349636947661076,
+            "flips": 25,
+            "harms": 12,
+            "lower": -0.005638108348854158,
+            "repairs": 13
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        }
+      ],
+      "window": "2019AugSep"
+    },
+    {
+      "n": 1335,
+      "results": [
+        {
+          "ba": 0.5701937928804914,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5702196109774058,
+          "name": "COUNT8"
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1333,
+          "differentCodeFromTIME": 0,
+          "dual": 1333,
+          "name": "TIME",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 5,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.000633104637379216,
+            "flips": 9,
+            "harms": 5,
+            "lower": -0.004290071740780838,
+            "repairs": 4
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 16
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": 0.0018734958152232476,
+            "flips": 29,
+            "harms": 13,
+            "lower": -0.004135181368785441,
+            "repairs": 16
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5510007948875706,
+          "ba": 0.5726611049247459,
+          "covered": 1335,
+          "differentCodeFromTIME": 553,
+          "dual": 1335,
+          "name": "BODY",
+          "oracle": 0.5762790060706204,
+          "oracleDual": 0.5762790060706204,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 7,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 10
+              }
+            ],
+            "delta": 0.0024414939473400626,
+            "flips": 19,
+            "harms": 8,
+            "lower": -0.0029027087458412468,
+            "repairs": 11
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 12,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 14
+              }
+            ],
+            "delta": 0.001834207406875248,
+            "flips": 26,
+            "harms": 12,
+            "lower": -0.004236203714928409,
+            "repairs": 14
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 7,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 10
+              }
+            ],
+            "delta": 0.002467312044254463,
+            "flips": 17,
+            "harms": 7,
+            "lower": -0.0026605298607992817,
+            "repairs": 10
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 7,
+                "R": 16
+              },
+              {
+                "D": 13,
+                "R": 10
+              }
+            ],
+            "delta": 0.004340807859477712,
+            "flips": 46,
+            "harms": 20,
+            "lower": -0.0037874528255207743,
+            "repairs": 26
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 7,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 10
+              }
+            ],
+            "delta": 0.002467312044254463,
+            "flips": 17,
+            "harms": 7,
+            "lower": -0.0026605298607992817,
+            "repairs": 10
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromTIME": 114,
+          "dual": 1335,
+          "name": "EXTREMES",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804913,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 5,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.000633104637379216,
+            "flips": 9,
+            "harms": 5,
+            "lower": -0.004290071740780838,
+            "repairs": 4
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 16
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": 0.0018734958152232476,
+            "flips": 29,
+            "harms": 13,
+            "lower": -0.004135181368785441,
+            "repairs": 16
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5479932839745925,
+          "ba": 0.5708268975178705,
+          "covered": 1335,
+          "differentCodeFromTIME": 247,
+          "dual": 1335,
+          "name": "CROSS",
+          "oracle": 0.5708268975178705,
+          "oracleDual": 0.5708268975178705,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 6
+              },
+              {
+                "D": 5,
+                "R": 0
+              }
+            ],
+            "delta": 0.0006072865404648155,
+            "flips": 11,
+            "harms": 5,
+            "lower": -0.0030622603203248368,
+            "repairs": 6
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 5
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": 0.000633104637379216,
+            "flips": 9,
+            "harms": 4,
+            "lower": -0.0025026059451493474,
+            "repairs": 5
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 21
+              },
+              {
+                "D": 17,
+                "R": 0
+              }
+            ],
+            "delta": 0.0025066004526024654,
+            "flips": 38,
+            "harms": 17,
+            "lower": -0.004205897011085518,
+            "repairs": 21
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 5
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": 0.000633104637379216,
+            "flips": 9,
+            "harms": 4,
+            "lower": -0.0025026059451493474,
+            "repairs": 5
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1333,
+          "differentCodeFromTIME": 228,
+          "dual": 1333,
+          "name": "OC-HL",
+          "oracle": 0.5709559880024426,
+          "oracleDual": 0.5701937928804914,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 5,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.000633104637379216,
+            "flips": 9,
+            "harms": 5,
+            "lower": -0.004290071740780838,
+            "repairs": 4
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 16
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": 0.0018734958152232476,
+            "flips": 29,
+            "harms": 13,
+            "lower": -0.004135181368785441,
+            "repairs": 16
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5449031252386493,
+          "ba": 0.5683202970652681,
+          "covered": 1335,
+          "differentCodeFromTIME": 256,
+          "dual": 1335,
+          "name": "SWAP",
+          "oracle": 0.5706461708394699,
+          "oracleDual": 0.5706461708394698,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 16,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 13
+              }
+            ],
+            "delta": -0.0018993139121376498,
+            "flips": 31,
+            "harms": 17,
+            "lower": -0.007841421779203194,
+            "repairs": 14
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 21,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 17
+              }
+            ],
+            "delta": -0.0025066004526024654,
+            "flips": 38,
+            "harms": 21,
+            "lower": -0.00934268351378462,
+            "repairs": 17
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 16,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": -0.0018734958152232476,
+            "flips": 29,
+            "harms": 16,
+            "lower": -0.007803553867086987,
+            "repairs": 13
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 16,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 13
+              }
+            ],
+            "delta": -0.0018734958152232476,
+            "flips": 29,
+            "harms": 16,
+            "lower": -0.007803553867086987,
+            "repairs": 13
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1333,
+          "differentCodeFromTIME": 380,
+          "dual": 1333,
+          "name": "TIME-LAG1",
+          "oracle": 0.5709301699055283,
+          "oracleDual": 0.5701937928804913,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 5,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.000633104637379216,
+            "flips": 9,
+            "harms": 5,
+            "lower": -0.004290071740780838,
+            "repairs": 4
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 16
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": 0.0018734958152232476,
+            "flips": 29,
+            "harms": 13,
+            "lower": -0.004135181368785441,
+            "repairs": 16
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1333,
+          "differentCodeFromTIME": 364,
+          "dual": 1333,
+          "name": "TIME-LAG7",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804913,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 5,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.000633104637379216,
+            "flips": 9,
+            "harms": 5,
+            "lower": -0.004290071740780838,
+            "repairs": 4
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 16
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": 0.0018734958152232476,
+            "flips": 29,
+            "harms": 13,
+            "lower": -0.004135181368785441,
+            "repairs": 16
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromTIME": 925,
+          "dual": 1335,
+          "name": "TIME-GAP7",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 5,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.000633104637379216,
+            "flips": 9,
+            "harms": 5,
+            "lower": -0.004290071740780838,
+            "repairs": 4
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 16
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": 0.0018734958152232476,
+            "flips": 29,
+            "harms": 13,
+            "lower": -0.004135181368785441,
+            "repairs": 16
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1333,
+          "differentCodeFromTIME": 0,
+          "dual": 1333,
+          "name": "TIME-REV",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsCROSS": {
+            "byClass": [
+              {
+                "D": 5,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 4
+              }
+            ],
+            "delta": -0.000633104637379216,
+            "flips": 9,
+            "harms": 5,
+            "lower": -0.004290071740780838,
+            "repairs": 4
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSWAP": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 16
+              },
+              {
+                "D": 13,
+                "R": 0
+              }
+            ],
+            "delta": 0.0018734958152232476,
+            "flips": 29,
+            "harms": 13,
+            "lower": -0.004135181368785441,
+            "repairs": 16
+          },
+          "vsTIME": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        }
+      ],
+      "window": "2019NovDec"
+    }
+  ]
+}

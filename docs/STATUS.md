@@ -6080,3 +6080,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 197
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_197.md),20/20 SHA et tailles (25583 octets). Six lettres alias au même front, onze 50 signes distincts mais une seule bascule erronée. Fourier32/128 ordre réel sous témoins permutés ; compression 10 797 tokens/951 décisions/65 erreurs nettes. CFNAI union72h cap58,838 ; 13 épisodes test/an≠heures. Horloge CP324 dates/39 signes opposés et zéro décision ; seuil oracle année×heure58,189. Routeur0/10 cellules admises,161/3 212 désaccords CUT négatifs. **751 lots,87 887 évaluations/rejeux inchangés,5 961 historiques relus,2 413 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 de la dispersion inter/intra OHLC
+
+- [24 scores/rejeux](../results/experiments/20261230_h1_ohlc_temporal_variance_partition/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/400 fixtures/364 préfixes/deux reprises. TIME/GAP7=LAST54,954/57,019 malgré957/925 codes Gap7. BODY54,696/57,266,4R8D puis10R7D (classe1 R/classe0 D),b−0,681/−0,266 LAST ; CROSS54,862/57,083,13R13D puis5R4D classe inverse,b−0,700/−0,250 LAST.14/20 alias LAST,0 positives aux témoins/BA≥60. Cap dual55,136/57,628. **752 lots,87 911 évaluations/rejeux (244 H1,508 autres),5 961 historiques relus,2 413 restant.** Réserve fermée.
