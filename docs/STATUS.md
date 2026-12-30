@@ -5948,3 +5948,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Retour causal du label sur amplitudes J1
 
 - [288 scores/rejeux](../results/experiments/20261230_d1_boundary_amplitude_online_feedback/REPORT.md),120/120 BA parent,168 modes,19 683 fixtures/116 préfixes/120 perturbations/deux runs. END EXPAND récent54,365 vs gel51,442,b+.270 propre,87R61D ; b−5,531 LAST,−1,999 COUNT. MID EXPAND52,984 vs gel50,023,b+.479 ; ROLL54,077 et DELAY54,203 bornes propres négatives. SIGNED DELAY57,423,b−1,691 LAST,−2,074 gel ; ROLL56,673. 22/126 pos gel,1/126 posLAST+COUNT (END EXPAND2019 55,841 mais−2,600 gel),0 les trois/0/168≥60. **729 lots,60 367 évaluations/rejeux (238 H1,491 autres),5 761 historiques relus,2 613 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 des amplitudes frontales natives
+
+- [36 scores/rejeux](../results/experiments/20261230_h1_native_boundary_amplitude_contrast/REPORT.md),20/20 BA parent,16 neufs,16 SHA/19 683 fixtures/364 préfixes/deux runs. 596/574 codes END/rang différents,779/818 END/MID ; pourtant **16/16 exact LAST54,954/57,019**, soutien double complet1 335/1 335,0R0D. Plafond max FLUX-AMPMAG56,656/57,740. REV relabel exact2/2,0 posLAST/COUNT/≥60. **730 lots,60 403 évaluations/rejeux (239 H1,491 autres),5 761 historiques relus,2 613 restant.** Réserve fermée.
