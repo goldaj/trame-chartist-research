@@ -5836,3 +5836,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 181
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_181.md), 20/20 SHA et tailles. Oracles d'exposition 61,140–84,267 % sans gain causal ; consensus BTC/ETH 58,197 vs55,838 en2021, 55,753 vs56,832 en2020, accords 67,8→40,1 %, profondeur TRAIN confondue. Dérive du classement prix −0,589, l'intercept et la normalisation ne la résolvent pas. Quorums à support commun, témoins macro appariés et contrôles de délai négatifs. **707 lots,58 231 évaluations/rejeux inchangés,5 641 historiques relus,2 733 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Aire orientée actif–marché WORLD
+
+- [88 scores/rejeux](../results/experiments/20261230_world_oriented_market_area/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC LOCAL 2019 53,931 vsLAST51,005,b−2,046 ; 2020–21 51,298 vs57,362,b−10,745 (127R170D). AREA récent56,124,614 support,b−2,245 LAST. JOINT729 codes différents,580 support,0 décisions vsLAST,plafond57,744. LTC HALF2019 plafond libre60,548 mais soutenu55,601,réel54,204. REV exact AREA 8/8.26/64 alias LAST,0/64 positives LAST ou≥60,5 positives COUNT dont2 alias. **708 lots,58 319 évaluations/rejeux (233 H1,475 autres),5 641 historiques relus,2 733 restant.** Réserve fermée.
