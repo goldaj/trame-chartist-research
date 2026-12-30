@@ -5624,3 +5624,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Voisinage des tokens natifs J1
 
 - [492 scores/rejeux](../results/experiments/20261230_d1_token_neighbor_kernel/REPORT.md),420/420 BA parent,72 nouveaux,512 triplets/fenêtre/1008 préfixes/deux reprises. KNN16 récent49,839% (151R198D),731/731 supportées,541 correspondances exactes,25,41 voisins/rayon1,85 ; KNN64 pondéré50,758 (192R235D,b−11,126 LAST). Maximum du lot = retard2018 55,774%, max récent = retard55,103. 5/72 b positives LAST dont4 témoins,0 LAST+COUNT/≥60. **668 lots,50 319 évaluations/rejeux (223 H1,445 autres),5 381 rapports historiques relus,2 993 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Horloge des enveloppes 24h H1
+
+- [182 scores/rejeux](../results/experiments/20261230_h1_native_multiscale_envelope_clock/REPORT.md),166/166 BA parent,16 nouveaux,16 SHA/729 mots/364 préfixes/trois reprises identiques. AGE=REV=AGEWIDTH en décisions malgré1334/1316 codes différents au renversement,0R1D/3R4D ; MID=WIDTH=MIDOLD=LAST. JOINT54,923/55,588%,26R29D/16R36D, négatif vsLAST/COUNT/REV/LAG24. 0/16 b positives LAST et≥60. **669 lots,50 501 évaluations/rejeux (224 H1,445 autres),5 381 rapports historiques relus,2 993 restant.** Réserve fermée.
