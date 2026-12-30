@@ -6096,3 +6096,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 198
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_198.md), 20/20 SHA et tailles. Bande marge≤1 point : plafond60,573, exige 88,2 % de réparations sans dégâts ; à 10 % bascules précision pondérée71,43 %. 1 095 éditions quotidiennes réutilisées sur26 256 heures ; Brier et BA divergent. Veto1 323→7 bascules annulées ; coupures dynamiques zéro ; FIFO2020 57,000 sous max placebo57,072 puis53,654 vsCUT53,813. **754 lots,88 071 évaluations/rejeux inchangés,5 981 historiques relus,2 393 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Concordance ordinale prix-volume GRAM
+
+- [72 scores/rejeux](../results/experiments/20261230_gram_d1_volume_kendall/REPORT.md), 18/18 BA parent,54 nouveaux,6 561 fixtures/116 préfixes/deux reprises. VOL-SIGNED récent53,826 vsLAST57,362,80R106D,b−5,982 LAST/−2,278 ROT, appui731/731. ABS55,894,91R90D mais classe0 13R78D/classe1 78R12D,b−4,361 LAST. Seul cap dual≥60 SIGNED2015 60,659 réel48,845 b−11,814 COUNT ; récent cap57,398.4/54 b posLAST,2 COUNT,0 deux ou BA≥60. **755 lots,88 143 évaluations/rejeux (244 H1,511 autres),5 981 historiques relus,2 393 restant.** Réserve fermée.
