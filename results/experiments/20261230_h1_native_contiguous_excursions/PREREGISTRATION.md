@@ -1,0 +1,7 @@
+# Protocole préenregistré — excursions contiguës sur H+1 natif
+
+30 décembre 2026. Transport de la grammaire d'excursions J+1 (sans promotion) sur une grille H1 indépendante. Hypothèse : une excursion sur huit heures peut séparer des états directionnels que le simple nombre de bougies positives ne distingue pas.
+
+- Même BTC Kraken H1 natif, 16 empreintes, TRAIN 4215 heures, CAL 4416, deux fenêtres MONITOR 2019 août–septembre et novembre–décembre de 1335 chacune. Grille continue à l'intérieur des segments, aucun raccord aux lacunes. Cible signe close t+1, 2022–26 fermée. Rejouer les quatre BA LAST/COUNT8 du parent Impact.
+- Retours ppm signés comme J1, rapport des excursions maximales contiguës signées par tiers, longueur et ordre de fin (égalité fin/début les plus précoces). Codes fixés EXC, LEN, ORDER, JOINT, BAG amplitude L1, rotation, inversion de l'ordre, joint inversion, retard de 7 heures pour EXC et ORDER. Signe natif de l'heure courante dans chaque code, mêmes huit retours, retard séparé. Aucun seuil réglé sur MONITOR.
+- Tables lissées TRAIN seul, support ≥5 par classe sinon LAST. BA, b bootstrap unilatérale 95% par blocs de 24 heures, 1000 tirages, R/D par classe, support TRAIN/dual TRAIN+CAL et plafonds rétrospectifs. Comparaison exacte LAST, COUNT8, BAG, rotation, inversion, retard. Vérifier 6561 mots, brute/linéaire, inversion/échelle, préfixes; 2 replays exacts. Critère : gain robuste sur références et témoins dans les deux fenêtres et BA≥60%. Sinon, aucune promotion. Aucun réglage après test.
