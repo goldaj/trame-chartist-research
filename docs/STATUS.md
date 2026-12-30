@@ -5988,3 +5988,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Phase des niveaux décimaux J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_decimal_level_phase/REPORT.md),12/12 BA parent,60 nouveaux,5 025 fixtures/116 préfixes/deux reprises. PHASE/DEMI/QUART = décisions exactes6/6 ; récent54,457. CROSS51,402,104R145D,b−10,891 LAST ; décalage demi185/731 codes,55,569 et b+1,183 vsCROSS, mais−4,386 LAST/−0,228 COUNT, totalement asymétrique par classe. CROSS2018 56,465 b−2,042 LAST.0/60 posLAST+COUNT/≥60, max cap dual58,152. **736 lots,74 087 évaluations/rejeux (240 H1,496 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Deux lectures adaptatives d'amplitude GRAM J1
+
+- [72 scores/rejeux](../results/experiments/20261230_gram_d1_two_read_adaptive_budget/REPORT.md),12/12 témoins exacts,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. OPP récent48,589,66R129D,b−11,433 LAST ; 0/18 b positives vs lectures fixes, AGE55,052 b+3,723 vsOPP,ROT53,630 b+2,239. SAME2018 58,931 b−0,810 LAST puis50,326 ; OPP-SIGN2019 55,028 seul b positives LAST+COUNT puis48,328.7/60 b posLAST,0≥60,cap dual max58,931. **737 lots,74 159 évaluations/rejeux (240 H1,497 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
