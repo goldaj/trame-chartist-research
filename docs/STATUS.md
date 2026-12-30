@@ -5564,3 +5564,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Support mutualisé des corrections WORLD
 
 - [200 évaluations/rejeux](../results/experiments/20261230_world_pooled_repair_support/REPORT.md),40/40 BA parent,160 nouveaux ; 16 SHA/256 fixtures parent/188 préfixes/deux reprises. 22/32 POOL-GATE actifs,0/32 MATCH-GATE,22/32 SHIFT. Rangs 14/24 réels contre0 au parent. BTC SPAN gate récent56,424 vsLAST57,362 (13R23D,b−2,262), décalage BODY et COUNT59,011 b+.609 LAST mais−.231 COUNT. XRP2019 MATCH BODY60,030 abs56,376,b−.489 LAST. Deux bornes positives uniquement témoins,0 LAST+COUNT,1 nominal≥60/0 absolues. **659 lots,47 279 évaluations/rejeux (221 H1,438 autres),5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Syntaxe périodique courte H1
+
+- [166 scores/rejeux](../results/experiments/20261230_h1_native_short_period_syntax/REPORT.md),148/148 BA parent,18 nouveaux ;16 SHA/256 mots/56 différences rotation/364 préfixes/deux reprises identiques. Les cinq têtes réelles exactement LAST sur2 670 heures par bras, malgré277/284 codes CMP et960/968 PHASE différents de rotation. Deux retards même unique réparation déjà présente RUN-LAG7 ; rotation PHASE183/184 changements (85R98D puis73R111D), 54,626/54,410 %, b−1,932/−4,210 LAST. 14/18 vecteurs alias LAST,0 états MONITOR inédits,0 b positives LAST,0≥60. **660 lots,47 445 évaluations/rejeux (222 H1,438 autres),5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
