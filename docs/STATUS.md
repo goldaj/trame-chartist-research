@@ -6044,3 +6044,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rang ordinal traversant les deux moitiés GRAM J1
 
 - [72 scores/rejeux](../results/experiments/20261230_gram_d1_cross_half_ordinal/REPORT.md),12/12 BA parent,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. CROSS-SIGNED récent53,023 vsLAST57,362,138R162D (classe0 46R100D/classe1 92R62D),b−7,725 LAST/−3,424 COUNT. REV permutation bijective des étiquettes,623/731 codes différents mais 0 décision changée dans les six fenêtres. LAG7 seul deux bornes positives en2019 (57,618,b+2,076/+3,134) puis51,681. INTERLEAVED 2015 cap60,314 réel44,296,365/365 dual. 0/60 BA≥60. **746 lots,87 559 évaluations/rejeux (242 H1,504 autres),5 881 historiques relus,2 493 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 194
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_194.md),20/20 SHA et tailles (27398 o). Tendance synthétique stricte64,68 %, future indépendante49,52–50,07 ; pseudo-compte cadence, aucun désaccord de lettre à front commun. Familles de seuils alias849/59 049,2 148 seulement sous masque ; 104/1 670 faux certificats d'ordre uniforme,7 304/43 960 inversions intermédiaires de budget. Veto24h déterminé par suffixe4h dans353/355, amplitude visibilité à front fixe1 534/11 294 distinctes. Révisions d'édition20 496 inversions strictes sur182 952 fixtures ; ne pas imputer. **746 lots,87 559 évaluations/rejeux inchangés,5 901 historiques relus,2 473 restant.** Réserve fermée.
