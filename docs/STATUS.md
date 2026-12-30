@@ -6008,3 +6008,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Deux lectures synchronisées WORLD J1
 
 - [88 scores/rejeux](../results/experiments/20261230_world_joint_two_read/REPORT.md),24/24 BA parent,64 neufs,16 SHA/6 561 fixtures/188 préfixes/deux runs. BTC SYNC/ASYNC/SAME exact LAST51,005/57,362,140/381 codes différents récents ; FIX4 55,775 (48R cl0/70D cl1), OWN54,745,PEER53,103.14/64 alias,0 bornes positives LAST ou COUNT et0 BA≥60. Max BA58,100 alias XRP2019 ; trois caps horsBTC ≥60 (XRP OWN60,460, LTC SAME61,164, **XRP ROT64,118 réel54,729**), pas de prévision. **741 lots,74 415 évaluations/rejeux (241 H1,500 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 190
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_190.md), 20/20 SHA et tailles (25 369 o). Phase×état non identifiable sans repère de phase ; 7 cycles de comparaisons par horloge, 150/225 ordres incertains, 13 122 préfixes disponibles trop tôt si seule réception finale ; 348 fausses fermetures par répétition murale. 96,91 % clôtures d'ordre2 sans contexte appris, 0/660 lettres différentes à front commun ; 7 116 fronts distincts malgré volume égal, non gain prédictif. **741 lots,74 415 évaluations/rejeux inchangés,5 821 historiques relus,2 553 restant.** Réserve fermée.
