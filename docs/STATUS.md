@@ -5808,3 +5808,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Expansion et contraction d'amplitude J1
 
 - [60 scores/rejeux](../results/experiments/20261230_d1_amplitude_acceleration_direction/REPORT.md),12/12 BA parent,48 nouveaux,78125 fixtures/116 préfixes/deux reprises. ASSOC2019 54,279 b−.792 LAST/−3,262 COUNT,récent49,297 (168R224D,b−13,427 LAST),722 dual/plafond57,362. JOINT54,059 b+1,981 vsASSOC mais−7,180 LAST/−2,682 COUNT/−2,758 LAG7,106R128D,plafond57,435. 1/48 b positive LAST uniquement2015 sous COUNT,0 LAST+COUNT/≥60,3 alias ; plafond max libre57,985/dual57,497. **702 lots,57 751 évaluations/rejeux (232 H1,470 autres),5 601 historiques relus,2 773 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Stabilité des cellules du contraste d'amplitude à J1
+
+- [156 scores/rejeux](../results/experiments/20261230_d1_amplitude_association_stability/REPORT.md),60/60 BA parent,96 nouveaux,78125 fixtures/116 préfixes/deux reprises. ASSOC2019 ALL revient à LAST (0 couvert) ; récent ALL52,857 vs49,297 parent et LAST57,362, borne−7,346 LAST (98R112D). Cellule6 admise détruit4,505 points. JOINT ALL54,233,475/731 support,105R126D, b−6,962 LAST/−2,429 COUNT ; 0/96 b positive LAST ou ≥60,34 alias. **703 lots,57 907 évaluations/rejeux (232 H1,471 autres),5 601 historiques relus,2 773 restant.** Réserve fermée.
