@@ -84,8 +84,6 @@ def features(q,i,g):
     w=rank(a)
     med=lambda j:sorted(q[h,j] for h in ps)[1]
     m=[med(j) for j in range(i-7,i+1)];ml=[med(j) for j in range(i-14,i-6)]
-    at=list(zz[g,i-7:i+1,8]);bt=[sg(x) for x in bo];pt=[med(zz[:,:,8],k) for k in range(i-7,i+1)];qt=[sorted(sg(zz[j,k,6]) for j in ps)[1] for k in range(i-7,i+1)]
-    ct=cross_tail(at,bt,pt,qt);rt=cross_tail(at,bt,pt[1:]+pt[:1],qt[1:]+qt[:1]);tcnew=[local(x) for j in range(3) for x in (ct[j],rt[j])]
     return [l,4*l+sum(s),4*l+bucket(*mass(v,2)),16*l+4*bucket(*mass(v[:4],2))+bucket(*mass(v[4:],2)),13*l+token(s,w),13*l+token(s,rank(b)),13*l+token(s,w[1:]+w[:1]),13*l+token(s,rank(lag))]+res_features(v,m,ml)
 def date_pool(x,y,k):
     assert x.shape==y.shape and x.shape[0]==3
@@ -310,6 +308,8 @@ def scores(q,t,s,h,z,zz,i,g):
     ownBodyShare=[zz[g,k,7]-zz[g,k-1,7] for k in range(i-7,i+1)]
     peerBodyShare=[sorted(zz[j,k,7]-zz[j,k-1,7] for j in ps)[1] for k in range(i-7,i+1)]
     sd=drift(ownBodyShare,peerBodyShare);st=drift(ownBodyShare,peerBodyShare[1:]+peerBodyShare[:1]);bsnew=[local(x) for j in range(3) for x in (sd[j],st[j])]
+    at=list(zz[g,i-7:i+1,8]);bt=[sg(x) for x in bo];pt=[med(zz[:,:,8],k) for k in range(i-7,i+1)];qt=[sorted(sg(zz[j,k,6]) for j in ps)[1] for k in range(i-7,i+1)]
+    ct=cross_tail(at,bt,pt,qt);rt=cross_tail(at,bt,pt[1:]+pt[:1],qt[1:]+qt[:1]);tcnew=[local(x) for j in range(3) for x in (ct[j],rt[j])]
     return [l,4*l+sum(q[k,i]>0 for k in ps),4*l+bucket(*mass(r,2)),c(tau(v,a)),c(tau(v,b)),f(v,b),f(v,a),f(v,b[1:]+b[:1]),f(v,b7),f(r,b),c(tau(v,b)-tau(v[:4],b[:4])-tau(v[4:],b[4:])),c(tau(x,y)),c(tau(x,yrot)),c(tau(x,ylag)),local(adj(x,y)),local(adj(x,yrot)),c(tau(v,own)),*(local(z) for z in [swing(x,y)[0],swing(x,yrot)[0],swing(x,y)[1],swing(x,yrot)[1],swing(x,y)[2],swing(x,yrot)[2]]),*extra,*new,*drnew,*cg,*bsnew,*tcnew]
 def turn_fixtures():
     n=0
