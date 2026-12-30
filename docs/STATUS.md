@@ -5784,3 +5784,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 178
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_178.md),20/20 SHA et tailles. Oracle seuil monotone54,571 vsTWIN54,521, annuel56,408 ; paquets26 nouvelles dates/13 erreurs plafond59,214,21 robustes/11 erreurs plafond58,679. Parité59,357/59,907 en2021, retrait mois n'explique pas le gain mais 3/128 partitions rivalisent ; TRAIN87→146 dégrade malgré couverture ; expansion causale56,744/58,209 vs fixe57,806/59,907, b−.446/+ .797 fixe contreTWIN ; non transport. Quatre mouvements H4 59,232→54,201. **698 lots,57 457 évaluations/rejeux inchangés,5 581 historiques relus,2 793 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Décodage continu des barycentres J1
+
+- [114 scores/rejeux](../results/experiments/20261230_d1_continuous_barycentre_decoder/REPORT.md),66/66 BA parent,48 nouveaux,6561 mots/116 préfixes/116 perturbations futures/deux reprises. LR-CENTRE=LR-REV probabilités exactes, 6/6 LR-LAST réplique LAST. Récent CENTRE50,531 vsMASS50,421 b−1,687,vsLAST57,362 b−10,455 ; JOINT52,201 vsdiscret53,997 b−3,796,vsLAST b−8,607 (132R160D,classe0 34R101D). LAG7 NLL0,690123 meilleure que LAST0,691685 mais BA53,584. 6/48 b positives LAST,0 LAST+COUNT/≥60. **699 lots,57 571 évaluations/rejeux (231 H1,468 autres),5 581 historiques relus,2 793 restant.** Réserve fermée.
