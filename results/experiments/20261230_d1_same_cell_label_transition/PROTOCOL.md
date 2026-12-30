@@ -1,0 +1,8 @@
+# Préenregistrement · Transition de label lors du retour dans une cellule J+1
+
+Hypothèse : une cellule répétée ne demande pas nécessairement une bascule globale permanente ; son dernier label observé peut définir un état transitionnel stable appris sur TRAIN. Distinct du CUSUM précédent (aucune optimisation de bascule). BTC Bitstamp D1 2012–2021, fichier admis et empreinte FNV vérifiée ; réserve 2022–2026 interdite.
+
+- Six fenêtres chronologiques exactement comme le budget de bascule. Dernier label de la cellule calculé avant émission, y de l'origine précédente connu à la clôture actuelle. Initialisation séquentielle TRAIN puis CAL puis MONITOR, sans mise à jour des poids.
+- Deux partitions anciennes COUNT8 et COMPACT. CELL (marginal, témoin), LAST-RETURN (dernier label connu de cette cellule), PAIR-RETURN (deux derniers), SEVENTH-RETURN (retour ancien), GLOBAL-LAST (label global précédent, témoin). Aucun choix après scores. États insuffisants reviennent à CELL puis LAST. Support minimum 5 par classe sur TRAIN ET CAL ; décision par fréquences de classe normalisées TRAIN, égalité au parent. CAL contrôle le support, ne choisit pas les directions.
+- 60 scores prévus, 12 replays des LAST/COUNT8. Comparaison exacte parent, corrections/dégâts, support et décisions modifiées contre CELL, bootstrap bloc14, 1000 reprises (borne basse5%). Préfixes et 128 fixtures de mémoire testés, deux exécutions identiques.
+- Critère : gain transporté positif contre LAST, COUNT8 et CELL, contrôle ancien/global, objectif 60% non déclaré sur un MONITOR exploratoire. Aucun nouveau choix de paramètres si négatif. Publication agrégats uniquement.
