@@ -6290,3 +6290,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Variation relative de part du corps WORLD
 
 - [424 scores/rejeux](../results/experiments/20261230_world_body_share_drift/REPORT.md),376/376 BA parent,48 nouveaux,16 SHA/25 bougies/6 561 mots/188 préfixes/deux reprises. BTC DRIFT récent57,892 vsLAST57,362 COUNT57,365,58R cl1/45D cl0,b−1,556/−2,391, +1,055 rotation53,890; cap réel57,892 support480/731, 2019 réel50,825. ALIGN56,801 et HALF56,286 sous témoins ; XRP DRIFT/ROT exact LAST aux deux fenêtres. Max58,100 %, cap62,722 XRP BODY-SHARE-HALF-ROT (réel55,000). 0/48 b positives LAST,1 COUNT,0 deux,0 BA≥60,10 alias. **791 lots,94 791 évaluations/rejeux (252 H1,539 autres),6 221 historiques relus,2 153 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique lot 211
+
+- [20 nouveaux rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_211.md), positions4 201–4 220, 20/20 SHA/tailles. Restauration 32 jours BTC+ETH60,064 sur148→57,595 sur180 (46,761 sur restaurés) ; quartile confiant J1 50,6→41→37,9% réparations ; 7 décodeurs perdent >58% des réparations natives ; budget idéal5% J au plus1 erreur/54. Aucune réouverture de la réserve. **791 lots,94 791 évaluations/rejeux inchangés,6 241 historiques relus,2 133 restant.**
