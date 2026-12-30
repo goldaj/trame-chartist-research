@@ -5732,3 +5732,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 175
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_175.md),20/20 SHA et tailles. Flux Bitfinex 3 erreurs inédites +.161pp oracle ; rang168h gain2020 borne+.078 puis non transporté, fréquences stables mais Jaccard fronts40%; filtre chaîne2 nettes au lieu6 ; D1 PAXG-taux une unique réparation, H.4.1 plafonds55,385/55,089 ; quatre bras nominal/réel coefficients zéro. **688 lots,56 585 évaluations/rejeux inchangés,5 521 historiques relus,2 853 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport de semi-variation multi-actifs J1
+
+- [112 scores/rejeux](../results/experiments/20261230_world_semivariance_transport/REPORT.md),16/16 BA refs exactes,96 nouveaux,16 SHA/1314 fixtures/188 préfixes/deux reprises. PEER-Q/L/ROT/LAG7 32/32 exact LAST malgré230/481 support. BTC récent Q-DATE57,301 vs native49,793/match48,901/shift52,529 b+3,158/+4,008/+.711, mais−2,588 LAST57,362 et−2,647 COUNT,59Rcls0/71Dcls1,731 support. 2019 50,903 b−2,157 LAST. Q-HALF-DATE récent51,806,550support,87R124D.0/96 b positives LAST/≥60. **689 lots,56 697 évaluations/rejeux (228 H1,461 autres),5 521 historiques relus,2 853 restant.** Réserve fermée.
