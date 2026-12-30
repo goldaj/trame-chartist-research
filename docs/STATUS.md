@@ -5560,3 +5560,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Syntaxe périodique courte J1
 
 - [504 scores/rejeux](../results/experiments/20261230_d1_short_period_syntax/REPORT.md),450/450 BA parent,54 nouveaux ;256 mots/56 différences rotation/116 préfixes/deux reprises identiques. PHASE2019 53,615 vsLAST48,995,b+.175 mais−2,118 COUNT,−3,699 TRANS ; récent55,462 vs57,362 (73R85D,b−4,547), mieux que retard (+1,186) mais rotation−1,486. CMP2018 alias LAST,2019 1 correction ; récent53,906 (64R104D). 5/54 b positives LAST,0 LAST+COUNT,0≥60. **658 lots,47 079 évaluations/rejeux (221 H1,437 autres),5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Support mutualisé des corrections WORLD
+
+- [200 évaluations/rejeux](../results/experiments/20261230_world_pooled_repair_support/REPORT.md),40/40 BA parent,160 nouveaux ; 16 SHA/256 fixtures parent/188 préfixes/deux reprises. 22/32 POOL-GATE actifs,0/32 MATCH-GATE,22/32 SHIFT. Rangs 14/24 réels contre0 au parent. BTC SPAN gate récent56,424 vsLAST57,362 (13R23D,b−2,262), décalage BODY et COUNT59,011 b+.609 LAST mais−.231 COUNT. XRP2019 MATCH BODY60,030 abs56,376,b−.489 LAST. Deux bornes positives uniquement témoins,0 LAST+COUNT,1 nominal≥60/0 absolues. **659 lots,47 279 évaluations/rejeux (221 H1,438 autres),5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
