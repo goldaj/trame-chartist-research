@@ -5824,3 +5824,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 180
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_180.md),20/20 SHA et tailles. Horloge volume 351/356 frontières changées mais51,386 contre TWIN55,959 ; croisements stricts 2/1823 admissibles, aucun signe. Neuf études taux réels sans gain robuste, horloges non attestées et compensation algébriquement couplée ; proxy garde 11/104 dates, plafond57,075 contre66,876 naïf. Menu prix/flux exige capture ≥64,91 % des erreurs réparables sans dégâts ; 65 % exige précision pondérée99,86 %. Budget trois champs améliore couverture pas décision. **705 lots,58 015 évaluations/rejeux inchangés,5 621 historiques relus,2 753 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Chiralité des triplets ordinaux J1
+
+- [60 scores/rejeux](../results/experiments/20261230_d1_ordinal_triplet_chirality/REPORT.md),12/12 BA parent,48 nouveaux,78125 fixtures/116 préfixes/deux reprises. PARITY-REV exact PARITY en6/6 ; récent PARITY54,208 vsLAST57,362 (187R200D,b−7,516),731 dual, aucune cellule inédite. JOINT55,496,647 dual,b−5,855 LAST/−1,023 COUNT ; JOINT2016 libre60,980 et soutenu59,936 mais réalisé49,771 sous COUNT54,954.5/48 b positives LAST (2015–16,2 témoins),0 positives COUNT/≥60,3 alias. **706 lots,58 075 évaluations/rejeux (233 H1,473 autres),5 621 historiques relus,2 753 restant.** Réserve fermée.
