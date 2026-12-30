@@ -5936,3 +5936,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 187
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_187.md), 20/20 SHA et tailles (26 172 o). Aire = rang de volume ; signe de remplissage alias du dernier ; 386 chemins de contenu de distance distinct à front égal. Agrégat précoce : 7 fermetures certaines contre 1 728 tardives ; deux tris globaux donnent 1 938 faux accords. L'âge en impulsions égale l'absence de limite dans le banc ; reset 57 024 reprises vs 9 072 coût moyen. Résidu conjoint et rang strict, distinguer possible et certain. **726 lots, 59 807 évaluations/rejeux inchangés, 5 761 historiques relus, 2 613 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport du contraste d'amplitude frontal WORLD
+
+- [152 scores/rejeux](../results/experiments/20261230_world_boundary_amplitude_contrast/REPORT.md), 88/88 BA parent,64 neufs,16 SHA/6 561 fixtures/188 préfixes/deux runs. BTC 383/731 amplitude propre/pairs distinctes,344 amplitude/rang ; DIFF-AMP55,422 vsLAST57,362,73R74D séparées par classe,b−4,491. FLUX-AMPMAG56,075,317 support,capLAST. Retard56,933,42R38D mais b−2,128 LAST. ETH2019 PEER-AMP58,705 (52,742 récent), XRP2019 cap RES-AMP60,339 réel56,086. 2/64 alias,0 posLAST,3 COUNT,0 les deux/≥60. **727 lots,59 959 évaluations/rejeux (238 H1,489 autres),5 761 historiques relus,2 613 restant.** Réserve fermée.
