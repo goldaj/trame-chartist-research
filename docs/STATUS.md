@@ -6072,3 +6072,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 196
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_196.md),20/20 SHA et tailles (27 754 octets). Mot rare136 tokens/4 478 bascules par vote sur nul; 3 920 proba changées/0 décision. BTC/ETH2 351 émissions atomiques→10 certifiées, cap55,730 global. Bitfinex432 origines parfaites cap56,729, seuil1 825 corrections parfaites ; 211 signes d'aire structurels ne prouvent pas prédiction. Oracle calendrier69,932 vs70,002 null médian, stabilité cinq ans réduit plafond intermédiaire à56,005. **750 lots,87 815 évaluations/rejeux inchangés,5 941 historiques relus,2 433 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Partition de dispersion inter/intra OHLC J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_ohlc_temporal_variance_partition/REPORT.md),12/12 BA parent,60 nouveaux,400 fixtures/116 préfixes/deux reprises. TIME=LAST récent57,362, OC-HL aussi malgré162 codes distincts, REV alias exact 6 fenêtres. CROSS56,731,5R classe0/11D classe1,b−1,521 LAST. TIME-GAP7 2019 56,242, b+1,725/+2,482 LAST/COUNT, abs52,650 puis49,664 b−11,717 LAST. 18/60 alias LAST,3 positives LAST,9 COUNT,1 les deux,0 BA≥60. Max cap dual58,117, récent tous LAST. **751 lots,87 887 évaluations/rejeux (243 H1,508 autres),5 941 historiques relus,2 433 restant.** Réserve fermée.
