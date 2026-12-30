@@ -5668,3 +5668,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Retour causal sous budget de bascules H1
 
 - [202 évaluations/rejeux](../results/experiments/20261230_h1_cell_switch_causal_feedback/REPORT.md),166/166 BA parent,36 nouveaux scores dont 4 gels exacts,16 SHA/180 préfixes décisionnels et deux exécutions exactes. COUNT CUSUM6 55,798/56,583% (125R113D/80R86D,b−1,162/−1,897 LAST) sous gel en nov–déc57,754%. COMPACT CUSUM3 53,916/54,527%,8 bascules chaque, bornes négatives. Max global témoin CALROT3 58,612% b−.281 LAST ; max retour immédiat56,583%. Aucun des36 scores ≥60 ou borne LAST positive. **677 lots,53 711 évaluations/rejeux (226 H1,451 autres),5 421 historiques relus,2 953 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 171
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_171.md),20/20 SHA et tailles. Pool BTC+ETH poids égal −4,135 points, labels décalés presque BTC seul ; retour d'accord 26 tokens,7R15D. Aire 24 bougies certifiée14/181, garde100 non franchie. Bitfinex local62,77% mais global54,673%,11 coémissions même BA60,50%, délai−5min 0 décision changée, quorum partiel+2 activations sans gain. Tresse ancrée58,598% b−1,49 ; trois dégâts ouverts retirés, simple meilleur Brier. Oracle calendrier69,879 libre→61,937 support→57,089 gain deux classes contre témoin57,250. **677 lots,53 711 évaluations/rejeux inchangés,5 441 historiques relus,2 933 restant.** Réserve fermée.
