@@ -6076,3 +6076,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Partition de dispersion inter/intra OHLC J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_ohlc_temporal_variance_partition/REPORT.md),12/12 BA parent,60 nouveaux,400 fixtures/116 préfixes/deux reprises. TIME=LAST récent57,362, OC-HL aussi malgré162 codes distincts, REV alias exact 6 fenêtres. CROSS56,731,5R classe0/11D classe1,b−1,521 LAST. TIME-GAP7 2019 56,242, b+1,725/+2,482 LAST/COUNT, abs52,650 puis49,664 b−11,717 LAST. 18/60 alias LAST,3 positives LAST,9 COUNT,1 les deux,0 BA≥60. Max cap dual58,117, récent tous LAST. **751 lots,87 887 évaluations/rejeux (243 H1,508 autres),5 941 historiques relus,2 433 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 197
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_197.md),20/20 SHA et tailles (25583 octets). Six lettres alias au même front, onze 50 signes distincts mais une seule bascule erronée. Fourier32/128 ordre réel sous témoins permutés ; compression 10 797 tokens/951 décisions/65 erreurs nettes. CFNAI union72h cap58,838 ; 13 épisodes test/an≠heures. Horloge CP324 dates/39 signes opposés et zéro décision ; seuil oracle année×heure58,189. Routeur0/10 cellules admises,161/3 212 désaccords CUT négatifs. **751 lots,87 887 évaluations/rejeux inchangés,5 961 historiques relus,2 413 restant.** Réserve fermée.
