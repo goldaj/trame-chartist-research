@@ -5844,3 +5844,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Évidence factorisée du triplet J1
 
 - [108 scores/rejeux](../results/experiments/20261230_d1_conditional_factorized_chirality/REPORT.md),60/60 BA parent,48 nouveaux,78125 fixtures/116 préfixes/deux reprises. 48/48 support intégral, SINGLE=PARITY et REV=ADD2 en6/6. ADD2 récent55,833 vsJOINT55,496 et LAST57,362,117R128D,b−1,175/−4,743. HALF2 56,396,b+.501 COUNT mais−3,584 LAST,36R60D cl0/63R42D cl1. ADD2-LAG2017 59,732 et2019 55,524,b positives LAST+COUNT mais récent49,395,b−12,157 LAST. 5/48 posLAST,3 COUNT,2 les deux (témoins retardés),0≥60. **709 lots,58 427 évaluations/rejeux (233 H1,476 autres),5 641 historiques relus,2 733 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Chiralité et factorisation H1 native
+
+- [36 scores/rejeux](../results/experiments/20261230_h1_native_factorized_chirality/REPORT.md),4/4 BA parent,32 nouveaux,16 SHA/78125 fixtures/364 préfixes/deux reprises. 30/32 alias LAST,16/16 factorisés exact LAST54,954/57,019 malgré support 1335/1335. JOINT1307/1306 codes différents,28/29 modifications,14R0/14D1 puis16R0/13D1, BA54,855/57,207, b−.722/−.414 LAST ; plafond55,952/57,550. 0/32 b positives LAST/COUNT ou≥60. **710 lots,58 463 évaluations/rejeux (234 H1,476 autres),5 641 historiques relus,2 733 restant.** Réserve fermée.
