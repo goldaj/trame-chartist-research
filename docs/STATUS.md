@@ -6270,3 +6270,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 209
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_209.md),20/20 SHA et tailles (25767 octets). Oracle huit J1 97,462 vs placebo conjoint97,749, rotations70,97 % ≥ réel vs permutations70,95 %. Trio gelé S1 couvre91,616 % masse réparable S2, mais vote huit55,081 vsTWIN55,738. Rang causal 118 bascules54,013,63,1 % placebo≥. Amplitude même connue ne cible pas mieux; M2 zéro réparation nouvelle. Paquets mêmes365 décisions, deux frontières expliquent petit gain Brier. Parité mixte8/10 corrections nettes T1. **787 lots,93 323 évaluations/rejeux inchangés,6 201 historiques relus,2 173 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Recouvrement consécutif corps/fourchette J1
+
+- [324 scores/rejeux](../results/experiments/20261230_d1_consecutive_body_range_reuse/REPORT.md),288/288 BA parent,36 nouveaux,400 géométries/6 561 mots/116 préfixes/deux reprises. RANGE récent52,705 vsLAST57,362,83R123D (cl0 55R40D/cl1 28R83D),b−7,445 LAST/−3,800 COUNT/−3,289 rotation,711/731 double et cap LAST. BODY51,733 vsROT52,560,107R144D ; DISPARITY50,363,128R180D. Max 56.711 RANGE-REUSE-ROT 2018, cap59.964 REUSE-DISPARITY 2015 réel54.460.6/36 b positives LAST,2 COUNT,0 deux ou BA/cap≥60,0 alias. **788 lots,93 647 évaluations/rejeux (252 H1,536 autres),6 201 historiques relus,2 173 restant.** Réserve fermée.
