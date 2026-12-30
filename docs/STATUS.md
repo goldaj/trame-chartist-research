@@ -5760,3 +5760,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Syntaxe des excursions contiguës J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_contiguous_excursion_grammar/REPORT.md),18/18 parent,54 nouveaux,6561 mots/116 préfixes/deux reprises. ORDER2019 56,293 vsLAST48,995/COUNT50,239,101R73D,b+2,735/+1,045 mais−2,188 BAG/−3,483 inversion/−3,792 retard. Récent50,782 vsLAST57,362 (186R221D,b−11,382),joint50,265.11/54 b positives LAST,3 LAST+COUNT seulement2019 dont retard,0≥60. Max plafond soutenu59,050 EXC-ROT2015. **694 lots,57 103 évaluations/rejeux (230 H1,464 autres),5 541 historiques relus,2 833 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 177
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_177.md),20/20 SHA et tailles. Ratio Kraken synthétique57,964/56,914 mais bornes négatives et train récent non transféré ; 714 rangs véto local/plat identiques ; M2 accélération intra édition +.062 vs raccord−.183pp,5 épisodes par test. Mark/index deux émissions sans erreur, plafond exact TWIN ; facteur ETH explique67,46% variance mais résidu51,215 ; fréquences séparées60,064 sur148 dates→56,304 semestre avec repli. Excursions, refrain et piles ne résistent pas aux témoins. **694 lots,57 103 évaluations/rejeux inchangés,5 561 historiques relus,2 813 restant.** Réserve fermée.
