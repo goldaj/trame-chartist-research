@@ -6160,3 +6160,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Franchissements des médianes causales GRAM
 
 - [144 scores/rejeux](../results/experiments/20261230_gram_d1_causal_rank_crossings/REPORT.md),108/108 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. HIST-CROSS récent48,948 vsLAST57,362,161R227D (cl0 82R87D/cl1 79R140D),b−12,237 LAST/−7,187 COUNT,470 nouveaux codes,666/731 double appui,cap LAST. Trois rotations supérieures aux bras réels récents. Max BA56,480 HIST-ENTER 2018, b+1,466 COUNT mais−1,934 LAST ; max plafond dual58,662 HIST-CROSS-ROT 2018.5/36 b positives LAST,1 COUNT,0 deux ou BA/cap≥60,0 alias. **766 lots,89 235 évaluations/rejeux (246 H1,520 autres),6 061 historiques relus,2 313 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Âge relatif des franchissements J1
+
+- [144 scores/rejeux](../results/experiments/20261230_d1_relative_age_crossings/REPORT.md),108/108 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. AGE récent49,704 vsLAST57,362,149R200D (classe0 50R101D/classe1 99R99D),b−11,040 LAST/−6,394 COUNT. ENTRY réel51,025 contreROT56,402, b rotation+2,031 vs réel/+0,696 COUNT/−4,161 LAST. Max BA57,465 EXIT-ROT2018, cap maximal60,275 ENTRY-ROT2018 réel44,795 b−15,104 LAST, récent cap59,038 rotation.6/36 bornes positives LAST,2 COUNT,0 deux ou BA≥60,1 plafond non causal≥60,0 alias. **767 lots,89 379 évaluations/rejeux (246 H1,521 autres),6 061 historiques relus,2 313 restant.** Réserve fermée.
