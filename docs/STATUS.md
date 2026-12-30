@@ -5556,3 +5556,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Audit support / accord WORLD
 
 - [Diagnostic](../results/experiments/20261230_world_cross_asset_repair_consensus/DIAGNOSTIC_REPORT.md),168/168 BA parent,256 fixtures/188 préfixes/deux reprises. BODY/VOL/SPAN : 2 222 corrections natives,1 407 avec ≥2 votes étrangers,399 avec 3, **0 avec support≥2**. BTC BODY récent 39/50 à ≥2 votes (26R13D),17/50 à 3 (10R7D) mais aucun support ; COUNT filtre conserve20R37D, retire16R6D. Le manque de support explique l'extinction des rangs, et SPAN sans unanimité à trois. Aucun nouveau score ; **657 lots,46 575 évaluations/rejeux,5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Syntaxe périodique courte J1
+
+- [504 scores/rejeux](../results/experiments/20261230_d1_short_period_syntax/REPORT.md),450/450 BA parent,54 nouveaux ;256 mots/56 différences rotation/116 préfixes/deux reprises identiques. PHASE2019 53,615 vsLAST48,995,b+.175 mais−2,118 COUNT,−3,699 TRANS ; récent55,462 vs57,362 (73R85D,b−4,547), mieux que retard (+1,186) mais rotation−1,486. CMP2018 alias LAST,2019 1 correction ; récent53,906 (64R104D). 5/54 b positives LAST,0 LAST+COUNT,0≥60. **658 lots,47 079 évaluations/rejeux (221 H1,437 autres),5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
