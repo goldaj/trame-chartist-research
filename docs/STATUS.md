@@ -6230,3 +6230,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 207
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_207.md), 20/20 SHA et tailles (26193 octets). Volume marginal H1 59 réparations inédites contre placebo141–171 malgré cap62,322 ; BTC/PAXG 328 strictes→40 robustes. Séjour central élimine3 sans changer frontière commune ; passage causal à début/fin fixes seulement35/916 H1 et5/141 J1 signes distincts. Aire seule6/211 vs témoin temporel, synthétique Brier .20979→.19498 et0 décision modifiée. Cap horloge58,477 sous médianes rotations58,563/58,515 ; seuil2018 sans gain transporté. **779 lots,91 255 évaluations/rejeux inchangés,6 161 historiques relus,2 213 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Milieu de fourchette et résidu J1
+
+- [252 scores/rejeux](../results/experiments/20261230_d1_midpoint_residual_contrast/REPORT.md),216/216 BA parent,36 nouveaux,1 225 géométries/6 561 ternaires/116 préfixes/deux reprises. MID-CENTER récent46,067 vsLAST57,362,219R289D (cl0 68R170D/cl1 151R119D),b−15,684 LAST,−10,413 COUNT,−10,094 rotation, support731/731 et cap exact LAST. MID-RESID50,418 et MID-CONFLICT51,087 sous témoins. Max57,556 CONFLICT-ROT2015 et cap double59,370, libre60,533 ; b−3,218 COUNT.4/36 b positives LAST,0 COUNT,0 BA/cap double≥60,0 alias. **780 lots,91 507 évaluations/rejeux (250 H1,530 autres),6 161 historiques relus,2 213 restant.** Réserve fermée.
