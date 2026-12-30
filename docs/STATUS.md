@@ -5696,3 +5696,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Retour dans un état inter-actifs
 
 - [264 évaluations/rejeux](../results/experiments/20261230_world_same_cell_label_transition/REPORT.md),168/168 BA parents,96 nouveaux,16 SHA/128 fixtures mémoire/256 préfixes/deux reprises. BTC récent NATIVE CELL exact LAST57,362%, dernier retour53,390 b−6,630 LAST, septième55,746 b−4,009 ; MATCH CELL50,917, dernier retour53,390 b+.418 CELL mais −6,630 LAST. Agrégats COUNT/SPAN identiques malgré606/481 support marginal. Max58,100 XRP2019 alias LAST.0/96 positives LAST/≥60. **682 lots,55 015 évaluations/rejeux (227 H1,455 autres),5 461 historiques relus,2 913 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Mesure de couverture des intervalles J1
+
+- [684 évaluations/rejeux](../results/experiments/20261230_d1_interval_coverage_measure/REPORT.md),618/618 BA parent,66 nouveaux,1296 fixtures/fenêtre/924 préfixes/2 reprises exactes. JOINT récent50,094% 156R216D,b−11,515 LAST/−6,075 COUNT8 ;634 support/18 cellules/417 codes distincts range ; oracle57,843/57,362. RANGE-JOINT54,314 b−5,735 LAST. Max réel RANGE-NEW2015 54,547 b+2,932 LAST/−5,153 COUNT8. JOINT oracle libre2019 60,975 même SHIFT, support58,532 ; max support59,068 ancien.8/66 positives LAST,0 LAST+COUNT8/≥60. **683 lots,55 699 évaluations/rejeux (227 H1,456 autres),5 461 historiques relus,2 913 restant.** Réserve fermée.
