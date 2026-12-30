@@ -5684,3 +5684,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transition de label lors du retour dans une cellule J1
 
 - [72 évaluations/rejeux](../results/experiments/20261230_d1_same_cell_label_transition/REPORT.md),12/12 BA parents,60 scores,128 fixtures mémoire/60 préfixes,2 reprises exactes. COUNT8 LAST-RETURN récent51,194% vs CELL53,020,108 changements b−4,173 CELL/−10,770 LAST. COMPACT PAIR-RETURN51,503%,69 changements,b−.219 CELL/−9,217 LAST. GLOBAL-LAST exact CELL 12/12. Max56,638% en2015,9/60 positives LAST,0 LAST+COUNT8/≥60. **680 lots,54 569 évaluations/rejeux (226 H1,454 autres),5 441 historiques relus,2 933 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transition de label lors du retour dans une cellule H1
+
+- [182 évaluations/rejeux](../results/experiments/20261230_h1_same_cell_label_transition/REPORT.md),166/166 BA parents,16 nouveaux scores,16 SHA,256 fixtures de mémoire/20 préfixes,2 reprises exactes. COUNT PAIR-RETURN 57,134% nov–déc vs CELL56,076,117 changements,b−.341 CELL/−1,841 LAST, puis comparaison août–septembre54,388 b−1,572 CELL. SEVENTH témoin +.180 CELL ancien, négatif LAST/COUNT. COMPACT PAIR support348/389 contre971/1027. Aucun score ≥60 ou b positive LAST. **681 lots,54 751 évaluations/rejeux (227 H1,454 autres),5 441 historiques relus,2 933 restant.** Réserve fermée.
