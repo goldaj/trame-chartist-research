@@ -6214,3 +6214,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Pont centré des désaccords (grammaire J1)
 
 - [252 scores/rejeux](../results/experiments/20261230_gram_d1_centered_disagreement_bridge/REPORT.md),216/216 BA parent,36 nouveaux,6 561 nouvelles fixtures/116 préfixes/deux reprises. DWELL récent56,804 vsLAST57,362 (159R149D, cl0 42R116D/cl1 117R33D,b−4,248), COUNT52,992 b+.639, rotation47,817 b+5,301. Les 3 vrais bras récents b positives vs rotation conjointe à contenu apparié (+4,870/+3,395/+5,301) mais sous LAST ; DWELL2019 47,265 sous rotation53,466. Max cap60,965 récent, cap HEIGHT2016 60,760 (réel54,286).10/36 b positives LAST,1 COUNT,0 deux ou BA≥60,2 cap≥60,0 alias. **777 lots,90 951 évaluations/rejeux (249 H1,528 autres),6 121 historiques relus,2 253 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 206
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_206.md),20/20 SHA et tailles (26198 octets). Réentrée cap75,307 dans intervalle placebo74,90–75,56 ; WEI 2021 cap66,319 mais82,62 % placebos≥. USDC 53 signes BTC vs761 bases,11 communs ; visibilité1727 lettres→62 décisions ; volume2425 inversions→46R45D. Jaccard groupes H1 1,11→1,37, b négative H1 et J1 dégradé ; six mouvements864 inversions strictes même à moitiés actives (fixtures). **777 lots,90 951 évaluations/rejeux inchangés,6 141 historiques relus,2 233 restant.** Réserve fermée.
