@@ -5648,3 +5648,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Budget de changements par cellule H1
 
 - [366 plafonds/rejeux](../results/experiments/20261230_h1_cell_switch_budget_oracle/REPORT.md),166/166 BA parent,200 plafonds et témoins,16 SHA/442 fixtures exactes/364 préfixes/deux reprises. COUNT (votes positifs du menu, non COUNT8) support1301/1315,21 cellules, ancré CAL55,574/57,754→58,263/59,737 (4)→**60,331/61,164 (8)** ; rotations max56,995/57,786. COMPACT support971/1027,85/86 cellules, plafond libre statique61,453/60,961 mais ancré à8 seulement57,599/58,270. Sept des huit rotations COMPACT libres à8 ≥60 ; aucune rotation ancrée ≥60. Diagnostic seulement, pas prévision. **673 lots,52 357 évaluations/rejeux (225 H1,448 autres),5 401 rapports historiques relus,2 973 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 170
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_170.md),20/20 SHA et tailles. TIC signe prose/table écart121,8 Md$, révision juillet retard768h. BTS amplitude bascule1% sans changement signe ; WTI prix négatif inverse rendement. WASDE annulation59j et WEI stade d'édition distinct, TWIP dates par champ. J1 oracle catégorie amplitude future50,441/49,570% sous TWIN, experts1034 désaccords, 900/1826 activations vs25% CAL. Mi-activité aucune inversion sur365, triplets26 décisions distinctes sans gain. **673 lots,52 357 évaluations/rejeux inchangés,5 421 historiques relus,2 953 restant.** Réserve fermée.
