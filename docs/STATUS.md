@@ -5816,3 +5816,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Persistance des rangs relatifs WORLD
 
 - [88 scores/rejeux](../results/experiments/20261230_world_pairwise_rank_persistence/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC récent JOINT729 codes différents de DOM,573 support,alias LAST57,362,plafond soutenu identique ; 7/8 codes alias, LAG7 seul56,473 b−2,124. ETH STABLE 2019 b+.772 COUNT mais−1,366 LAST ; XRP JOINT2019 plafond58,152,réel53,054 b−8,962 LAST. Max libre59,623 (témoin retardé),36/64 alias,0/64 positives LAST ou ≥60. **704 lots,57 995 évaluations/rejeux (232 H1,472 autres),5 601 historiques relus,2 773 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 du contraste d'amplitude
+
+- [20 scores/rejeux](../results/experiments/20261230_h1_native_amplitude_association/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/78125 fixtures/364 préfixes/deux reprises. 16/16 exacts LAST54,954/57,019, aucune bascule ; JOINT974/1008 codes différents ASSOC,1326/1330 support dual, plafonds exactement LAST. DOWN-DIR août-sept plafond56,337%,aucune bascule. Toutes cellules récentes plafonds libres/dual57,019 ; 0/16 b positives LAST/COUNT/≥60. **705 lots,58 015 évaluations/rejeux (233 H1,472 autres),5 601 historiques relus,2 773 restant.** Réserve fermée.
