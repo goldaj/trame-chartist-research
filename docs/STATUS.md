@@ -6068,3 +6068,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rang de longueur minimale compatible avec OHLC J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_ohlc_minimum_path_rank/REPORT.md),12/12 BA parent,60 nouveaux,505 fixtures/116 préfixes/deux reprises. MIN4 récent52,058 vsLAST57,362 (161R196D, classe0 62R99D/classe1 99R97D), b−9,785 LAST/−2,085 RANGE ; MIN/RANGE 229 codes distincts, tous appuyés. AMB/RATIO alias exact sur6 fenêtres,54,684 récent b−5,078 LAST. Meilleure BA55,593 retard2019 puis51,552. Plafond dual max59,685 retard2018 réel51,515.6/60 b posLAST,1 COUNT,0 deux ou BA≥60. **750 lots,87 815 évaluations/rejeux (243 H1,507 autres),5 921 historiques relus,2 453 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 196
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_196.md),20/20 SHA et tailles (27 754 octets). Mot rare136 tokens/4 478 bascules par vote sur nul; 3 920 proba changées/0 décision. BTC/ETH2 351 émissions atomiques→10 certifiées, cap55,730 global. Bitfinex432 origines parfaites cap56,729, seuil1 825 corrections parfaites ; 211 signes d'aire structurels ne prouvent pas prédiction. Oracle calendrier69,932 vs70,002 null médian, stabilité cinq ans réduit plafond intermédiaire à56,005. **750 lots,87 815 évaluations/rejeux inchangés,5 941 historiques relus,2 433 restant.** Réserve fermée.
