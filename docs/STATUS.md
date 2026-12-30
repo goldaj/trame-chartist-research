@@ -6198,3 +6198,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Ancres de clôture pondérées H1
 
 - [76 scores/rejeux](../results/experiments/20261230_h1_close_weighted_proxies/REPORT.md),60/60 BA parent,16 nouveaux,16 SHA/6 561 nouvelles fixtures/364 préfixes/deux reprises. PROXY-MEAN récent57,443 vsLAST57,019 (50Rcl1/46Dcl0,b−.565 LAST/−.538 COUNT/−.184 rotation), égal poids57,393 ; ancien54,965. TILT-ROT exact LAST deux fenêtres malgré1066/1089 codes distincts, TILT réel sous LAST. Max cap57,505 MEAN-ROT récent réel56,740.0/16 bornes positives LAST/COUNT ou BA/cap≥60,2 alias. **774 lots,90 435 évaluations/rejeux (249 H1,525 autres),6 101 rapports historiques relus,2 273 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Ordre des événements exclusifs (grammaire J1)
+
+- [216 scores/rejeux](../results/experiments/20261230_gram_d1_exclusive_event_order/REPORT.md),180/180 BA parent,36 nouveaux,6 561 nouvelles fixtures/116 préfixes/deux reprises. PAIR/GAP réels récents50,780/51,800, b+.395/+.973 rotation mais négatifs LAST/COUNT. GAP170R209D,b−9,408 LAST. Max59,437 PAIR2018 b−.053 LAST/+3,917 COUNT/+5,264 rotation, 46,320 en2019 puis50,780. Max cap59,487 PAIR2016, réel53,645.6/36 b positives LAST,1 COUNT,0 deux ou BA/cap≥60,0 alias. **775 lots,90 651 évaluations/rejeux (249 H1,526 autres),6 101 rapports historiques relus,2 273 restant.** Réserve fermée.
