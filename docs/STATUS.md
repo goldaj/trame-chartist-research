@@ -5536,3 +5536,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Syntaxe étendue-volume J1
 
 - [450 scores/rejeux](../results/experiments/20261230_d1_relative_range_volume_syntax/REPORT.md),414/414 BA parent,36 nouveaux ;60 106 fixtures parent/11 340 enveloppes/19 737 nouvelles/116 préfixes/deux reprises identiques. Récent DIFF55,437 vsLAST57,362 (62R74D,b−4,219 pp), mieux que RANGE52,271 (b+.443), VOL49,502 (b+2,673), DIFF-LAG50,581 (b+1,122) mais COUNT b−.249 ; 2019 DIFF50,221 b−2,702 LAST. Paire52,410 vs retard54,417. 456/731 codes diff retard, 2015 VOL alias LAST. 4/36 b positives LAST,0/36 LAST+COUNT,0≥60. **654 lots,45 419 évaluations/rejeux (220 H1,434 autres),5 301 rapports historiques relus,3 073 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Amplitude relative des pairs WORLD
+
+- [840 scores/rejeux](../results/experiments/20261230_world_peer_relative_span/REPORT.md),776/776 BA parent,64 nouveaux ;16 SHA/6 666 fixtures/188 préfixes/deux reprises identiques. BTC récent SPAN-RANK57,368 vsLAST57,362,b−2,296 ; rotation57,920. XRP SPAN-RANK58,219 abs55,206,b+.797 COUNT/+1,863 BODY/+.588 VOL/+.396 WICK/+.196 rotation/+1,734 retard mais−.518 LAST ; 2019 57,572 b−3,257 LAST. 0/64 b positives LAST,0/64 LAST+COUNT,0≥60. **655 lots,46 259 évaluations/rejeux (220 H1,435 autres),5 301 rapports historiques relus,3 073 restant.** Réserve fermée.
