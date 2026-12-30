@@ -6056,3 +6056,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 195
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_195.md),20/20 SHA et tailles (23942 o). Extrêmes allocation :5 512 absences intermédiaires malgré deux fermetures,238 verdicts changés par reçu tardif ; résidu aire nulle bigrammes réfutés à12 pas/trigrammes à14 (pas marché). Marque active saturation96,58 %,8 742 activations couture pour4 oppositions/0 décision. Lectures adaptatives certifient passé non futur. CUT62,121 % douze jeudis sans flux,470/4 096 témoins≥score ; plafond 45 jours58,251 %, ADS48h73,401 dans null. **747 lots,87 647 évaluations/rejeux inchangés,5 921 historiques relus,2 453 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 du rang ordinal inter-moitiés
+
+- [24 scores/rejeux](../results/experiments/20261230_h1_cross_half_ordinal/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. CROSS-SIGNED54,115/56,371 vsLAST54,954/57,019,33R48D puis34R44D (classe1 réparations/classe0 dégâts),b−1,895/−1,683 LAST. 18/20 alias LAST,LOC809/838 codes distincts mais zéro bascule. Plafond dual55,947/57,404 ;0/20 bornes positives LAST/COUNT/BA≥60. **748 lots,87 671 évaluations/rejeux (243 H1,505 autres),5 921 historiques relus,2 453 restant.** Réserve fermée.
