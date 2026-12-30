@@ -6330,3 +6330,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Franchissements corps/quartiles H1
 
 - [136 évaluations/rejeux](../results/experiments/20261230_h1_prior_quantile_cross/REPORT.md),124/124 BA parent,12 nouveaux,16 SHA/180 géom/729 cas/96–272–292 distinctions/364 préfixes/deux reprises. QCROSS récent56,975 vsLAST57,019 COUNT57,022,40R cl1/42D cl0,b−1,039 LAST/−1,001 COUNT/−.957 retardé56,317 ; BCROSS56,739 b−1,315 LAST. CROSSDIFF exact LAST deux fenêtres. Support double1335, max57,019 alias, cap57,249 retardé.0/12 b positives LAST ou COUNT,0 BA/cap≥60,4 alias. **797 lots,96 783 évaluations/rejeux (254 H1,543 autres),6 301 historiques relus,2 073 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire de transitions entre demi-fenêtres J1
+
+- [432 évaluations/rejeux](../results/experiments/20261231_gram_d1_transition_inventory/REPORT.md),396/396 BA parent,36 nouveaux,6 561 mots/2562–3222–3546 distinctions/116 préfixes/deux reprises. ADDED2019 56,308,117R90D,b+.218 LAST/+1,440 COUNT/+5,561 perm mais récent51,871,71R119D,b−8,445/−4,441/+.175 perm. LOST récent56,084,40R49D,b−3,733 LAST/−.109 COUNT/+2,531 perm. Max cap58,621 BRIDGE-PERM récent (joué50,740).2/36 b posLAST,2 COUNT,1 deux isolé,0 alias,0 BA/cap≥60. **798 lots,97 215 évaluations/rejeux (254 H1,544 autres),6 301 historiques relus,2 073 restant.** Réserve fermée.
