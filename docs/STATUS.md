@@ -5966,3 +5966,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Null d'oracle grammatical sur double soutien
 
 - [4 920 diagnostics/rejeux](../results/experiments/20261230_d1_dual_support_oracle_null/REPORT.md),120/120 objets parent exacts,24 plafonds et4 776 rotations,19 683 fixtures/116 préfixes/deux runs. BTC récent les quatre plafonds = LAST57,362, END soutien complet731/731,796/796 rotations ≥ réel, une ≥60. 2019 MID et FLUX dépassent Q95 descriptif (1/199 et3/199 ≥ réel), plafonds55,459/59,233 puis = LAST. Maximum59,846 (2015 FLUX,41/199 ≥ réel) ; 80/4 776 nulls≥60,0/24 réels. Zéro nouvelle stratégie. **732 lots,71 875 évaluations/rejeux (239 H1,493 autres),5 781 historiques relus,2 593 restant.** Réserve fermée.
+
+
+### 30 décembre 2026 · Feedback J+1 : dissociation fréquences et marges
+
+- [432 scores/rejeux](../results/experiments/20261230_d1_online_factor_feedback/REPORT.md),288/288 parent,144 nouveaux dont36 témoins gelés,19 683 fixtures/116 prefix/120+60 contrôles labels/deux runs. MID ROLL CELL-ONLY récent54,583 vs gel49,946,b+.972,193R160D ; b−4,588 LAST/−1,606 COUNT. MID EXPAND BASE-ONLY52,766,b+.375,76R classe0/69D classe1 ; END EXPAND FULL54,365,b+.270 propre ; CELL53,743 négatif. 13/108 pos gel,2 posLAST+COUNT 2019 (contre gel négatifs),0 les trois/0/144≥60. **733 lots,72 307 évaluations/rejeux (239 H1,494 autres),5 781 historiques relus,2 593 restant.** Réserve fermée.
