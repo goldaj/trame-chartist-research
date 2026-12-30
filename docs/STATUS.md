@@ -5664,3 +5664,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Retour causal sous budget de bascules J1
 
 - [120 évaluations/rejeux](../results/experiments/20261230_d1_cell_switch_causal_feedback/REPORT.md),12/12 BA bases et 12/12 gels ancrés,108 scores,540 préfixes,2 reprises exactes. COUNT8 CUSUM6 récent52,364% (47R78D,b−7,734 LAST,−4,291 COUNT8), COMPACT CUSUM3 **54,836%** (127R135D,b−6,206 LAST/−2,264 COUNT8/−0,012 gel),8 bascules dans les deux. Ancien plafond COMPACT 62,470% à8, non atteint causalement. 2019 COMPACT48,431%. Maximum réel56,870% (2015 COUNT8 CUSUM6) sous gel57,668%.9/108 positives LAST,0 LAST+COUNT8,0≥60. **676 lots,53 509 évaluations/rejeux (225 H1,451 autres),5 421 historiques relus,2 953 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Retour causal sous budget de bascules H1
+
+- [202 évaluations/rejeux](../results/experiments/20261230_h1_cell_switch_causal_feedback/REPORT.md),166/166 BA parent,36 nouveaux scores dont 4 gels exacts,16 SHA/180 préfixes décisionnels et deux exécutions exactes. COUNT CUSUM6 55,798/56,583% (125R113D/80R86D,b−1,162/−1,897 LAST) sous gel en nov–déc57,754%. COMPACT CUSUM3 53,916/54,527%,8 bascules chaque, bornes négatives. Max global témoin CALROT3 58,612% b−.281 LAST ; max retour immédiat56,583%. Aucun des36 scores ≥60 ou borne LAST positive. **677 lots,53 711 évaluations/rejeux (226 H1,451 autres),5 421 historiques relus,2 953 restant.** Réserve fermée.
