@@ -1,0 +1,6081 @@
+{
+  "cal": 4416,
+  "fixtures": {
+    "ageDistinct": [
+      2324,
+      3508,
+      3508
+    ],
+    "dispL1Distinct": 4572,
+    "dispL2Distinct": 4788,
+    "n": 6561,
+    "phaseFixtures": 729,
+    "rotDistinct": 4788
+  },
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "prefix": 364,
+  "train": 4215,
+  "windows": [
+    {
+      "n": 1335,
+      "results": [
+        {
+          "ba": 0.5495384241638999,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5526830782519503,
+          "name": "COUNT8"
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 0,
+          "dual": 1335,
+          "name": "SIGNED",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1011,
+          "dual": 1335,
+          "name": "ABS",
+          "oracle": 0.5497779847221098,
+          "oracleDual": 0.5497779847221098,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5295978294699523,
+          "ba": 0.550402191810403,
+          "covered": 1320,
+          "differentCodeFromSIGNED": 1039,
+          "dual": 1320,
+          "name": "RANGE",
+          "oracle": 0.5544949658541852,
+          "oracleDual": 0.5542823980349285,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 10
+              },
+              {
+                "D": 8,
+                "R": 0
+              }
+            ],
+            "delta": 0.0008637676465030903,
+            "flips": 18,
+            "harms": 8,
+            "lower": -0.005127530009046597,
+            "repairs": 10
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 10
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": -0.0022808864415472235,
+            "flips": 22,
+            "harms": 12,
+            "lower": -0.008962820558997263,
+            "repairs": 10
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 10
+              },
+              {
+                "D": 8,
+                "R": 0
+              }
+            ],
+            "delta": 0.0008637676465030903,
+            "flips": 18,
+            "harms": 8,
+            "lower": -0.005127530009046597,
+            "repairs": 10
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 10
+              },
+              {
+                "D": 8,
+                "R": 0
+              }
+            ],
+            "delta": 0.0008637676465030903,
+            "flips": 18,
+            "harms": 8,
+            "lower": -0.005127530009046597,
+            "repairs": 10
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 10
+              },
+              {
+                "D": 8,
+                "R": 0
+              }
+            ],
+            "delta": 0.0008637676465030903,
+            "flips": 18,
+            "harms": 8,
+            "lower": -0.005127530009046597,
+            "repairs": 10
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 729,
+          "dual": 1335,
+          "name": "CHANGE",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 985,
+          "dual": 1335,
+          "name": "ROT",
+          "oracle": 0.5502672281156369,
+          "oracleDual": 0.5502672281156369,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 967,
+          "dual": 1335,
+          "name": "ABS-ROT",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 993,
+          "dual": 1335,
+          "name": "LAG1",
+          "oracle": 0.5521634680271008,
+          "oracleDual": 0.5521634680271008,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 972,
+          "dual": 1335,
+          "name": "LAG7",
+          "oracle": 0.5615400707209761,
+          "oracleDual": 0.5615400707209761,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1326,
+          "differentCodeFromSIGNED": 939,
+          "dual": 1326,
+          "name": "L1",
+          "oracle": 0.5504662995654168,
+          "oracleDual": 0.5495384241638999,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1023,
+          "dual": 1335,
+          "name": "L1-ROT",
+          "oracle": 0.5509656652360515,
+          "oracleDual": 0.5509656652360515,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1257,
+          "dual": 1335,
+          "name": "L2",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1013,
+          "dual": 1335,
+          "name": "L2-ROT",
+          "oracle": 0.5534422490350095,
+          "oracleDual": 0.5534422490350095,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 969,
+          "dual": 1335,
+          "name": "RANGE-L1",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 995,
+          "dual": 1335,
+          "name": "RANGE-L1-ROT",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5248934726130224,
+          "ba": 0.5462588063810835,
+          "covered": 1329,
+          "differentCodeFromSIGNED": 1022,
+          "dual": 1329,
+          "name": "RANGE-L2",
+          "oracle": 0.554822252813993,
+          "oracleDual": 0.5534624935892246,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 16,
+                "R": 0
+              }
+            ],
+            "delta": -0.003279617782816423,
+            "flips": 29,
+            "harms": 16,
+            "lower": -0.011084263758769055,
+            "repairs": 13
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 20,
+                "R": 0
+              }
+            ],
+            "delta": -0.006424271870866737,
+            "flips": 33,
+            "harms": 20,
+            "lower": -0.01479229989868288,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 16,
+                "R": 0
+              }
+            ],
+            "delta": -0.003279617782816423,
+            "flips": 29,
+            "harms": 16,
+            "lower": -0.011084263758769055,
+            "repairs": 13
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 16,
+                "R": 0
+              }
+            ],
+            "delta": -0.003279617782816423,
+            "flips": 29,
+            "harms": 16,
+            "lower": -0.011084263758769055,
+            "repairs": 13
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 16,
+                "R": 0
+              }
+            ],
+            "delta": -0.003279617782816423,
+            "flips": 29,
+            "harms": 16,
+            "lower": -0.011084263758769055,
+            "repairs": 13
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 13
+              },
+              {
+                "D": 16,
+                "R": 0
+              }
+            ],
+            "delta": -0.003279617782816423,
+            "flips": 29,
+            "harms": 16,
+            "lower": -0.011084263758769055,
+            "repairs": 13
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 965,
+          "dual": 1335,
+          "name": "RANGE-L2-ROT",
+          "oracle": 0.5495384241638999,
+          "oracleDual": 0.5495384241638999,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 13,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 16
+              }
+            ],
+            "delta": 0.003279617782816423,
+            "flips": 29,
+            "harms": 13,
+            "lower": -0.00403579871664978,
+            "repairs": 16
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 999,
+          "dual": 1335,
+          "name": "HIST-AGE",
+          "oracle": 0.5495384241639,
+          "oracleDual": 0.5495384241639,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1022,
+          "dual": 1335,
+          "name": "HIST-AGE-ROT",
+          "oracle": 0.5503718249790807,
+          "oracleDual": 0.5503718249790807,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 999,
+          "dual": 1335,
+          "name": "HIST-ENTER",
+          "oracle": 0.556789348665209,
+          "oracleDual": 0.556789348665209,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1037,
+          "dual": 1335,
+          "name": "HIST-ENTER-ROT",
+          "oracle": 0.5569378087294518,
+          "oracleDual": 0.5569378087294518,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1040,
+          "dual": 1335,
+          "name": "HIST-EXIT",
+          "oracle": 0.55411706750884,
+          "oracleDual": 0.55411706750884,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1069,
+          "dual": 1335,
+          "name": "HIST-EXIT-ROT",
+          "oracle": 0.5495384241639,
+          "oracleDual": 0.5495384241639,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1165,
+          "dual": 1335,
+          "name": "PHASE-RANK",
+          "oracle": 0.5576902313277728,
+          "oracleDual": 0.5576902313277728,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1166,
+          "dual": 1335,
+          "name": "PHASE-RANK-SHIFT",
+          "oracle": 0.5501491348827166,
+          "oracleDual": 0.5501491348827166,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1008,
+          "dual": 1335,
+          "name": "PHASE-ALIGN",
+          "oracle": 0.5557771209544633,
+          "oracleDual": 0.5557771209544633,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1019,
+          "dual": 1335,
+          "name": "PHASE-ALIGN-SHIFT",
+          "oracle": 0.5522950576294977,
+          "oracleDual": 0.5522950576294977,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5284750704155754,
+          "ba": 0.5495384241638999,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1091,
+          "dual": 1335,
+          "name": "PHASE-SURPRISE",
+          "oracle": 0.5536986800550652,
+          "oracleDual": 0.5536986800550652,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 0
+              }
+            ],
+            "delta": -0.0031446540880503146,
+            "flips": 4,
+            "harms": 4,
+            "lower": -0.00631911532385466,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 12
+              },
+              {
+                "D": 14,
+                "R": 0
+              }
+            ],
+            "delta": -0.0024225983210516364,
+            "flips": 26,
+            "harms": 14,
+            "lower": -0.008845513263192105,
+            "repairs": 12
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5311973964762653,
+          "ba": 0.5519610224849516,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1088,
+          "dual": 1335,
+          "name": "PHASE-SURPRISE-SHIFT",
+          "oracle": 0.5562933570869435,
+          "oracleDual": 0.5562933570869435,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 12,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 14
+              }
+            ],
+            "delta": 0.0024225983210516364,
+            "flips": 26,
+            "harms": 12,
+            "lower": -0.003985111461746976,
+            "repairs": 14
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 12,
+                "R": 0
+              },
+              {
+                "D": 4,
+                "R": 14
+              }
+            ],
+            "delta": -0.0007220557669986773,
+            "flips": 30,
+            "harms": 16,
+            "lower": -0.0078090614305347215,
+            "repairs": 14
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 12,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 14
+              }
+            ],
+            "delta": 0.0024225983210516364,
+            "flips": 26,
+            "harms": 12,
+            "lower": -0.003985111461746976,
+            "repairs": 14
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 12,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 14
+              }
+            ],
+            "delta": 0.0024225983210516364,
+            "flips": 26,
+            "harms": 12,
+            "lower": -0.003985111461746976,
+            "repairs": 14
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 12,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 14
+              }
+            ],
+            "delta": 0.0024225983210516364,
+            "flips": 26,
+            "harms": 12,
+            "lower": -0.003985111461746976,
+            "repairs": 14
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 12,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 14
+              }
+            ],
+            "delta": 0.0024225983210516364,
+            "flips": 26,
+            "harms": 12,
+            "lower": -0.003985111461746976,
+            "repairs": 14
+          }
+        }
+      ],
+      "window": "2019AugSep"
+    },
+    {
+      "n": 1335,
+      "results": [
+        {
+          "ba": 0.5701937928804914,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5702196109774058,
+          "name": "COUNT8"
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 0,
+          "dual": 1335,
+          "name": "SIGNED",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 968,
+          "dual": 1335,
+          "name": "ABS",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5402683433069169,
+          "ba": 0.5624427511764072,
+          "covered": 1306,
+          "differentCodeFromSIGNED": 1036,
+          "dual": 1306,
+          "name": "RANGE",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 5
+              },
+              {
+                "D": 15,
+                "R": 0
+              }
+            ],
+            "delta": -0.007751041704084198,
+            "flips": 20,
+            "harms": 15,
+            "lower": -0.012981911077388622,
+            "repairs": 5
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 6
+              },
+              {
+                "D": 16,
+                "R": 0
+              }
+            ],
+            "delta": -0.0077768598009986,
+            "flips": 22,
+            "harms": 16,
+            "lower": -0.013632201038772149,
+            "repairs": 6
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 5
+              },
+              {
+                "D": 15,
+                "R": 0
+              }
+            ],
+            "delta": -0.007751041704084198,
+            "flips": 20,
+            "harms": 15,
+            "lower": -0.012981911077388622,
+            "repairs": 5
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 5
+              },
+              {
+                "D": 15,
+                "R": 0
+              }
+            ],
+            "delta": -0.007751041704084198,
+            "flips": 20,
+            "harms": 15,
+            "lower": -0.012981911077388622,
+            "repairs": 5
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 5
+              },
+              {
+                "D": 15,
+                "R": 0
+              }
+            ],
+            "delta": -0.007751041704084198,
+            "flips": 20,
+            "harms": 15,
+            "lower": -0.012981911077388622,
+            "repairs": 5
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 791,
+          "dual": 1335,
+          "name": "CHANGE",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 994,
+          "dual": 1335,
+          "name": "ROT",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 983,
+          "dual": 1335,
+          "name": "ABS-ROT",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1011,
+          "dual": 1335,
+          "name": "LAG1",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 940,
+          "dual": 1335,
+          "name": "LAG7",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": null,
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1331,
+          "differentCodeFromSIGNED": 933,
+          "dual": 1331,
+          "name": "L1",
+          "oracle": 0.5702196109774058,
+          "oracleDual": 0.5701937928804913,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1330,
+          "differentCodeFromSIGNED": 1019,
+          "dual": 1330,
+          "name": "L1-ROT",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1234,
+          "dual": 1335,
+          "name": "L2",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1000,
+          "dual": 1335,
+          "name": "L2-ROT",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 920,
+          "dual": 1335,
+          "name": "RANGE-L1",
+          "oracle": 0.5733469682819067,
+          "oracleDual": 0.5733469682819067,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1332,
+          "differentCodeFromSIGNED": 954,
+          "dual": 1332,
+          "name": "RANGE-L1-ROT",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5413320434722104,
+          "ba": 0.5629725834261288,
+          "covered": 1322,
+          "differentCodeFromSIGNED": 1003,
+          "dual": 1322,
+          "name": "RANGE-L2",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804913,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 14
+              },
+              {
+                "D": 23,
+                "R": 0
+              }
+            ],
+            "delta": -0.007221209454362587,
+            "flips": 37,
+            "harms": 23,
+            "lower": -0.014252978301268527,
+            "repairs": 14
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 15
+              },
+              {
+                "D": 24,
+                "R": 0
+              }
+            ],
+            "delta": -0.007247027551276984,
+            "flips": 39,
+            "harms": 24,
+            "lower": -0.014370073438313612,
+            "repairs": 15
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 14
+              },
+              {
+                "D": 23,
+                "R": 0
+              }
+            ],
+            "delta": -0.007221209454362587,
+            "flips": 37,
+            "harms": 23,
+            "lower": -0.014252978301268527,
+            "repairs": 14
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 14
+              },
+              {
+                "D": 23,
+                "R": 0
+              }
+            ],
+            "delta": -0.007221209454362587,
+            "flips": 37,
+            "harms": 23,
+            "lower": -0.014252978301268527,
+            "repairs": 14
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 14
+              },
+              {
+                "D": 23,
+                "R": 0
+              }
+            ],
+            "delta": -0.007221209454362587,
+            "flips": 37,
+            "harms": 23,
+            "lower": -0.014252978301268527,
+            "repairs": 14
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 14
+              },
+              {
+                "D": 23,
+                "R": 0
+              }
+            ],
+            "delta": -0.007221209454362587,
+            "flips": 37,
+            "harms": 23,
+            "lower": -0.014252978301268527,
+            "repairs": 14
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 947,
+          "dual": 1335,
+          "name": "RANGE-L2-ROT",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 14,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 23
+              }
+            ],
+            "delta": 0.007221209454362587,
+            "flips": 37,
+            "harms": 14,
+            "lower": 0.00044903457566232603,
+            "repairs": 23
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 997,
+          "dual": 1335,
+          "name": "HIST-AGE",
+          "oracle": 0.5708268975178706,
+          "oracleDual": 0.5708268975178706,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1038,
+          "dual": 1335,
+          "name": "HIST-AGE-ROT",
+          "oracle": 0.5751014763461332,
+          "oracleDual": 0.5751014763461332,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 986,
+          "dual": 1335,
+          "name": "HIST-ENTER",
+          "oracle": 0.5701937928804913,
+          "oracleDual": 0.5701937928804913,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1041,
+          "dual": 1335,
+          "name": "HIST-ENTER-ROT",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 990,
+          "dual": 1335,
+          "name": "HIST-EXIT",
+          "oracle": 0.5707494432271273,
+          "oracleDual": 0.5707494432271273,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1082,
+          "dual": 1335,
+          "name": "HIST-EXIT-ROT",
+          "oracle": 0.5716137882107835,
+          "oracleDual": 0.5716137882107835,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1172,
+          "dual": 1335,
+          "name": "PHASE-RANK",
+          "oracle": 0.5763710531987498,
+          "oracleDual": 0.5763710531987498,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1180,
+          "dual": 1335,
+          "name": "PHASE-RANK-SHIFT",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 991,
+          "dual": 1335,
+          "name": "PHASE-ALIGN",
+          "oracle": 0.5701937928804914,
+          "oracleDual": 0.5701937928804914,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1083,
+          "dual": 1335,
+          "name": "PHASE-ALIGN-SHIFT",
+          "oracle": 0.5724433348899026,
+          "oracleDual": 0.5724433348899026,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5469051638218208,
+          "ba": 0.5701937928804914,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1097,
+          "dual": 1335,
+          "name": "PHASE-SURPRISE",
+          "oracle": 0.5892093825209239,
+          "oracleDual": 0.5892093825209239,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 0
+              }
+            ],
+            "delta": -2.58180969144007e-05,
+            "flips": 2,
+            "harms": 1,
+            "lower": -0.0015685490752634086,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 17
+              },
+              {
+                "D": 12,
+                "R": 0
+              }
+            ],
+            "delta": 0.0033720679622112875,
+            "flips": 29,
+            "harms": 12,
+            "lower": -0.003102906520031423,
+            "repairs": 17
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 0,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 0
+              }
+            ],
+            "delta": 0.0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0.0,
+            "repairs": 0
+          }
+        },
+        {
+          "absoluteLower": 0.5430030299629671,
+          "ba": 0.5668217249182801,
+          "covered": 1335,
+          "differentCodeFromSIGNED": 1104,
+          "dual": 1335,
+          "name": "PHASE-SURPRISE-SHIFT",
+          "oracle": 0.574765841086246,
+          "oracleDual": 0.574765841086246,
+          "vsABSROT": {
+            "byClass": [
+              {
+                "D": 17,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 12
+              }
+            ],
+            "delta": -0.0033720679622112875,
+            "flips": 29,
+            "harms": 17,
+            "lower": -0.009111003288586985,
+            "repairs": 12
+          },
+          "vsCOUNT": {
+            "byClass": [
+              {
+                "D": 17,
+                "R": 1
+              },
+              {
+                "D": 1,
+                "R": 12
+              }
+            ],
+            "delta": -0.0033978860591256863,
+            "flips": 31,
+            "harms": 18,
+            "lower": -0.009695794449157677,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "byClass": [
+              {
+                "D": 17,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 12
+              }
+            ],
+            "delta": -0.0033720679622112875,
+            "flips": 29,
+            "harms": 17,
+            "lower": -0.009111003288586985,
+            "repairs": 12
+          },
+          "vsMatchedRotation": {
+            "byClass": [
+              {
+                "D": 17,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 12
+              }
+            ],
+            "delta": -0.0033720679622112875,
+            "flips": 29,
+            "harms": 17,
+            "lower": -0.009111003288586985,
+            "repairs": 12
+          },
+          "vsROT": {
+            "byClass": [
+              {
+                "D": 17,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 12
+              }
+            ],
+            "delta": -0.0033720679622112875,
+            "flips": 29,
+            "harms": 17,
+            "lower": -0.009111003288586985,
+            "repairs": 12
+          },
+          "vsSIGNED": {
+            "byClass": [
+              {
+                "D": 17,
+                "R": 0
+              },
+              {
+                "D": 0,
+                "R": 12
+              }
+            ],
+            "delta": -0.0033720679622112875,
+            "flips": 29,
+            "harms": 17,
+            "lower": -0.009111003288586985,
+            "repairs": 12
+          }
+        }
+      ],
+      "window": "2019NovDec"
+    }
+  ]
+}

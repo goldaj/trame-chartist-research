@@ -6184,3 +6184,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 204
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_204.md),20/20 SHA et tailles (25001 octets). Proxy réel résidu 104→11 oppositions certifiées, cap24h66,890→55,123, cap1h53,830 ; écho504h mais21 éditions, coefficient nul. Réentrée cap75,31 réel53,396 ; tresse cap69,442 16R21D ; certificat suppression cap67,035 8R7D. Horloge, certification et activations ≠ gain réel ; mémoire +8,87 % tokens mais409R513D. **770 lots,89 839 évaluations/rejeux inchangés,6 101 historiques relus,2 273 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rangs par phase horaire H1
+
+- [60 scores/rejeux](../results/experiments/20261230_h1_phase_volume_rank/REPORT.md),48/48 BA parent,12 nouveaux,16 SHA/729 nouvelles fixtures/364 préfixes/deux reprises. Six bras même heure LAST exact54,954/57,019 malgré991–1172 codes différents SIGNED et double appui complet. SURPRISE-SHIFT seul modifie les décisions,55,196 14Rcl1/12Dcl0 puis56,682 12Rcl1/17Dcl0,b−0,399/−0,911 LAST. Max cap58,921 SURPRISE récent alias LAST.10/12 alias,0 bornes positives LAST/COUNT ou BA/cap≥60. **771 lots,89 899 évaluations/rejeux (248 H1,523 autres),6 101 historiques relus,2 273 restant.** Réserve fermée.
