@@ -6048,3 +6048,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 194
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_194.md),20/20 SHA et tailles (27398 o). Tendance synthétique stricte64,68 %, future indépendante49,52–50,07 ; pseudo-compte cadence, aucun désaccord de lettre à front commun. Familles de seuils alias849/59 049,2 148 seulement sous masque ; 104/1 670 faux certificats d'ordre uniforme,7 304/43 960 inversions intermédiaires de budget. Veto24h déterminé par suffixe4h dans353/355, amplitude visibilité à front fixe1 534/11 294 distinctes. Révisions d'édition20 496 inversions strictes sur182 952 fixtures ; ne pas imputer. **746 lots,87 559 évaluations/rejeux inchangés,5 901 historiques relus,2 473 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport transversal du rang inter-moitiés WORLD J1
+
+- [88 scores/rejeux](../results/experiments/20261230_world_cross_half_ordinal/REPORT.md),24/24 BA parent,64 neufs,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC DIFF récent55,030 vsLAST57,362,40R classe1/49D classe0,b−4,547 LAST ; RES51,908,b−8,749 ; JOINT exact LAST deux fenêtres,392/731 codes OWN/PEER distincts. XRP JOINT 2019 BA58,477 b−2,482 LAST puis54,327 ; XRP ROT cap libre61,576→soutenu59,683, réel48,009. 4 alias,0/64 b posLAST,1 COUNT,0 deux/BA≥60. **747 lots,87 647 évaluations/rejeux (242 H1,505 autres),5 901 historiques relus,2 473 restant.** Réserve fermée.
