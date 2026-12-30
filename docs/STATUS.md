@@ -6294,3 +6294,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique lot 211
 
 - [20 nouveaux rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_211.md), positions4 201–4 220, 20/20 SHA/tailles. Restauration 32 jours BTC+ETH60,064 sur148→57,595 sur180 (46,761 sur restaurés) ; quartile confiant J1 50,6→41→37,9% réparations ; 7 décodeurs perdent >58% des réparations natives ; budget idéal5% J au plus1 erreur/54. Aucune réouverture de la réserve. **791 lots,94 791 évaluations/rejeux inchangés,6 241 historiques relus,2 133 restant.**
+
+### 30 décembre 2026 · Décalage orienté mèches-corps H1
+
+- [124 scores/rejeux](../results/experiments/20261230_h1_tail_body_crosslag/REPORT.md),112/112 BA parent,12 nouveaux,16 SHA/105 bougies/6 561 mots/364 préfixes/deux reprises. 12/12 alias LAST (54,954 puis57,019), zéro R/D, b négatives COUNT8 ; support double1328–1335/1335 récent, tous caps réels exactement LAST, cap maximum témoin57,238. 0/12 b positives LAST ou COUNT,0 BA/cap≥60. **792 lots,94 915 évaluations/rejeux (253 H1,539 autres),6 241 historiques relus,2 133 restant.** Réserve fermée.
