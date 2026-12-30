@@ -5568,3 +5568,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Syntaxe périodique courte H1
 
 - [166 scores/rejeux](../results/experiments/20261230_h1_native_short_period_syntax/REPORT.md),148/148 BA parent,18 nouveaux ;16 SHA/256 mots/56 différences rotation/364 préfixes/deux reprises identiques. Les cinq têtes réelles exactement LAST sur2 670 heures par bras, malgré277/284 codes CMP et960/968 PHASE différents de rotation. Deux retards même unique réparation déjà présente RUN-LAG7 ; rotation PHASE183/184 changements (85R98D puis73R111D), 54,626/54,410 %, b−1,932/−4,210 LAST. 14/18 vecteurs alias LAST,0 états MONITOR inédits,0 b positives LAST,0≥60. **660 lots,47 445 évaluations/rejeux (222 H1,438 autres),5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 166
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_166.md),20/20 SHA et tailles. CFNAI 51/85 intrants, clôture 4–7 jours avant embargo ; changement imputation et révision distincts. COT standard/micro inverse deux signes avec unités brutes, micro 61,325% des contrats contre3,074% de l'exposition ; Juneteenth 72H1/3J1 prématurés. Essence EIA inverse signe au changement d'échantillon ; deux dates parasites 2016 sur PDF 2021. Swaps service intégral non surprise, €STR/SOFR horloges 5–6 h distinctes ; Deribit non qualifié. **660 lots,47 445 évaluations/rejeux inchangés,5 341 rapports historiques relus,3 033 restant.** Réserve fermée.
