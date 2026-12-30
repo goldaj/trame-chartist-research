@@ -6124,3 +6124,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Variation de concordance volume propre/tiers WORLD
 
 - [88 scores/rejeux](../results/experiments/20261230_world_peer_volume_half_contrast/REPORT.md),40/40 BA parent,48 nouveaux,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC HALF-RES-PEER2019 56,437 vsLAST51,005/COUNT51,651,b+1,060/+0,801,66R48D puis récent53,373 vsLAST57,362,71R109D,b−7,155/−6,932 (classe0 +32 net, classe1 −70). HALF-PEER54,366 sous rotation54,488. Max cap soutenu58,703 XRP2019 (cap libre60,694, réel56,463).1/48 b posLAST,2 COUNT,1 les deux,0 BA/plafond soutenu≥60. **759 lots,88 411 évaluations/rejeux (245 H1,514 autres),6 021 historiques relus,2 353 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rythme local de concordance prix-volume GRAM
+
+- [108 scores/rejeux](../results/experiments/20261230_gram_d1_adjacent_volume_rhythm/REPORT.md),72/72 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. RUN récent55,872 vsLAST57,362,71R77D (classe0 21R51D/classe1 50R26D),b−4,037 LAST/−0,438 COUNT,692/731 double appui. ADJ51,874 vsROT53,483 ; REPEAT50,440 vsROT53,348. Maximum BA et plafond dual RUN-ROT2018 57,461/58,984 %, récent cap58,177 REPEAT réel50,440.3/36 bornes positives LAST,1 COUNT,0 deux ou BA/plafond≥60. **760 lots,88 519 évaluations/rejeux (245 H1,515 autres),6 021 historiques relus,2 353 restant.** Réserve fermée.
