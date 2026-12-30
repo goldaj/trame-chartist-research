@@ -5884,3 +5884,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 de la flèche binaire d'ordre quatre
 
 - [20 scores/rejeux](../results/experiments/20261230_h1_native_tetragram_boundary_arrow/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/4096 fixtures/364 préfixes/deux reprises. 16/16 alias LAST54,954/57,019, tous supports dual1335/1335. ARROW4 761/733 codes distincts BOUND3 ; JOINT1316/1317, zéro décision. Plafond JOINT55,373/57,619 ; BOUND3 exactement LAST.0/16 positifs LAST/COUNT/≥60. **717 lots,58 979 évaluations/rejeux (236 H1,481 autres),5 681 historiques relus,2 693 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Panier top3 amplitudes et certificats d'égalité J1
+
+- [60 scores/rejeux](../results/experiments/20261230_d1_top3_amplitude_tie_certificate/REPORT.md),12/12 BA parent,48 nouveaux,6561 fixtures/116 préfixes/deux reprises. Synthétique somme/run ambigu4074/5418 ; 1586/1832 malgré accord départages. Marché0/2557 ambiguïtés de signe, FIRST=LAST=CERT (somme/run)6/6. SUM-CERT récent48,337 b−13,362 LAST, RUN-CERT54,923 b+3,211 vsSUM mais−5,668 LAST,82R94D,731 dual,plafond LAST. JOINT50,655 b−10,301. LAG7 2019 56,108 b+1,194/+1,958 LAST/COUNT, récent53,777 sousLAST. 12/48 posLAST,4 COUNT,1 les deux (retard),0≥60 ; max cap58,969 LAG7 2015. **718 lots,59 039 évaluations/rejeux (236 H1,482 autres),5 681 historiques relus,2 693 restant.** Réserve fermée.

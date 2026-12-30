@@ -1,0 +1,8152 @@
+{
+  "fixtures": 6561,
+  "ambS": 4074,
+  "ambR": 5418,
+  "hiddenS": 1586,
+  "hiddenR": 1832,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.44058781103498007
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281279
+        },
+        {
+          "name": "SUM-FIRST",
+          "ba": 0.4807819449453053,
+          "absoluteLower": 0.4363999519432933,
+          "vsLAST": {
+            "delta": 0.04019413391032578,
+            "lower": 0.014834364761558081,
+            "repairs": 34,
+            "harms": 21,
+            "flips": 55,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 21
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07195876908282244,
+            "lower": -0.1316738816738816,
+            "repairs": 83,
+            "harms": 109,
+            "flips": 192,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 56
+              },
+              {
+                "R": 44,
+                "D": 53
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.026295227791801885,
+            "lower": -0.07090225563909758,
+            "repairs": 83,
+            "harms": 95,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 63,
+                "D": 29
+              },
+              {
+                "R": 20,
+                "D": 66
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5594121889650199,
+          "restricted": 0.5594121889650199,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-LAST",
+          "ba": 0.4807819449453053,
+          "absoluteLower": 0.4363999519432933,
+          "vsLAST": {
+            "delta": 0.04019413391032578,
+            "lower": 0.014834364761558081,
+            "repairs": 34,
+            "harms": 21,
+            "flips": 55,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 21
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07195876908282244,
+            "lower": -0.1316738816738816,
+            "repairs": 83,
+            "harms": 109,
+            "flips": 192,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 56
+              },
+              {
+                "R": 44,
+                "D": 53
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.026295227791801885,
+            "lower": -0.07090225563909758,
+            "repairs": 83,
+            "harms": 95,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 63,
+                "D": 29
+              },
+              {
+                "R": 20,
+                "D": 66
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5594121889650199,
+          "restricted": 0.5594121889650199,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.4807819449453053,
+          "absoluteLower": 0.4363999519432933,
+          "vsLAST": {
+            "delta": 0.04019413391032578,
+            "lower": 0.014834364761558081,
+            "repairs": 34,
+            "harms": 21,
+            "flips": 55,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 21
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07195876908282244,
+            "lower": -0.1316738816738816,
+            "repairs": 83,
+            "harms": 109,
+            "flips": 192,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 56
+              },
+              {
+                "R": 44,
+                "D": 53
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.018932564010097366,
+            "lower": -0.0045284949148462405,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 12
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.026295227791801885,
+            "lower": -0.07090225563909758,
+            "repairs": 83,
+            "harms": 95,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 63,
+                "D": 29
+              },
+              {
+                "R": 20,
+                "D": 66
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5594121889650199,
+          "restricted": 0.5594121889650199,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-FIRST",
+          "ba": 0.46184938093520816,
+          "absoluteLower": 0.41896355011109104,
+          "vsLAST": {
+            "delta": 0.021261569900228393,
+            "lower": 0.009373310100342484,
+            "repairs": 16,
+            "harms": 9,
+            "flips": 25,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 9
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.09089133309291983,
+            "lower": -0.15232732732732726,
+            "repairs": 93,
+            "harms": 125,
+            "flips": 218,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 73
+              },
+              {
+                "R": 55,
+                "D": 52
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.045227791801899224,
+            "lower": -0.09718051885659368,
+            "repairs": 74,
+            "harms": 92,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 51,
+                "D": 35
+              },
+              {
+                "R": 23,
+                "D": 57
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5594121889650199,
+          "restricted": 0.5594121889650199,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 200,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-LAST",
+          "ba": 0.46184938093520816,
+          "absoluteLower": 0.41896355011109104,
+          "vsLAST": {
+            "delta": 0.021261569900228393,
+            "lower": 0.009373310100342484,
+            "repairs": 16,
+            "harms": 9,
+            "flips": 25,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 9
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.09089133309291983,
+            "lower": -0.15232732732732726,
+            "repairs": 93,
+            "harms": 125,
+            "flips": 218,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 73
+              },
+              {
+                "R": 55,
+                "D": 52
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.045227791801899224,
+            "lower": -0.09718051885659368,
+            "repairs": 74,
+            "harms": 92,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 51,
+                "D": 35
+              },
+              {
+                "R": 23,
+                "D": 57
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5594121889650199,
+          "restricted": 0.5594121889650199,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 200,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.46184938093520816,
+          "absoluteLower": 0.41896355011109104,
+          "vsLAST": {
+            "delta": 0.021261569900228393,
+            "lower": 0.009373310100342484,
+            "repairs": 16,
+            "harms": 9,
+            "flips": 25,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 9
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.09089133309291983,
+            "lower": -0.15232732732732726,
+            "repairs": 93,
+            "harms": 125,
+            "flips": 218,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 73
+              },
+              {
+                "R": 55,
+                "D": 52
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.018932564010097366,
+            "lower": -0.04559293422559836,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 18
+              },
+              {
+                "R": 12,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.045227791801899224,
+            "lower": -0.09718051885659368,
+            "repairs": 74,
+            "harms": 92,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 51,
+                "D": 35
+              },
+              {
+                "R": 23,
+                "D": 57
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5594121889650199,
+          "restricted": 0.5594121889650199,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 200,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.49027827863925943,
+          "absoluteLower": 0.4499908408133357,
+          "vsLAST": {
+            "delta": 0.04969046760427935,
+            "lower": 0.0055545547348826415,
+            "repairs": 62,
+            "harms": 44,
+            "flips": 106,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 23
+              },
+              {
+                "R": 28,
+                "D": 21
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.062462435388868906,
+            "lower": -0.11710818766144046,
+            "repairs": 83,
+            "harms": 104,
+            "flips": 187,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 67
+              },
+              {
+                "R": 56,
+                "D": 37
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.009496333693953607,
+            "lower": -0.023522444268966766,
+            "repairs": 28,
+            "harms": 23,
+            "flips": 51,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 23
+              },
+              {
+                "R": 28,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.009496333693953607,
+            "lower": -0.023522444268966766,
+            "repairs": 28,
+            "harms": 23,
+            "flips": 51,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 23
+              },
+              {
+                "R": 28,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.009496333693953607,
+            "lower": -0.023522444268966766,
+            "repairs": 28,
+            "harms": 23,
+            "flips": 51,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 23
+              },
+              {
+                "R": 28,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.028428897704050965,
+            "lower": -0.015227969003424081,
+            "repairs": 46,
+            "harms": 35,
+            "flips": 81,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 23
+              },
+              {
+                "R": 28,
+                "D": 12
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.028428897704050965,
+            "lower": -0.015227969003424081,
+            "repairs": 46,
+            "harms": 35,
+            "flips": 81,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 23
+              },
+              {
+                "R": 28,
+                "D": 12
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.028428897704050965,
+            "lower": -0.015227969003424081,
+            "repairs": 46,
+            "harms": 35,
+            "flips": 81,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 23
+              },
+              {
+                "R": 28,
+                "D": 12
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.016798894097848304,
+            "lower": -0.0657894736842106,
+            "repairs": 85,
+            "harms": 92,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 53,
+                "D": 42
+              },
+              {
+                "R": 32,
+                "D": 50
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 8,
+          "oracle": 0.5594121889650199,
+          "restricted": 0.5594121889650199,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 334,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "LAG7",
+          "ba": 0.5070771727371077,
+          "absoluteLower": 0.4727067669172935,
+          "vsLAST": {
+            "delta": 0.06648936170212766,
+            "lower": 0.01919492544492543,
+            "repairs": 92,
+            "harms": 67,
+            "flips": 159,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 41
+              },
+              {
+                "R": 51,
+                "D": 26
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.04566354129102062,
+            "lower": -0.0864114114114114,
+            "repairs": 87,
+            "harms": 101,
+            "flips": 188,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 68
+              },
+              {
+                "R": 70,
+                "D": 33
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.026295227791801885,
+            "lower": -0.017194570135746705,
+            "repairs": 95,
+            "harms": 83,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 63
+              },
+              {
+                "R": 66,
+                "D": 20
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.026295227791801885,
+            "lower": -0.017194570135746705,
+            "repairs": 95,
+            "harms": 83,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 63
+              },
+              {
+                "R": 66,
+                "D": 20
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.026295227791801885,
+            "lower": -0.017194570135746705,
+            "repairs": 95,
+            "harms": 83,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 63
+              },
+              {
+                "R": 66,
+                "D": 20
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.045227791801899224,
+            "lower": -0.0031976220500810506,
+            "repairs": 92,
+            "harms": 74,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 51
+              },
+              {
+                "R": 57,
+                "D": 23
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.045227791801899224,
+            "lower": -0.0031976220500810506,
+            "repairs": 92,
+            "harms": 74,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 51
+              },
+              {
+                "R": 57,
+                "D": 23
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.045227791801899224,
+            "lower": -0.0031976220500810506,
+            "repairs": 92,
+            "harms": 74,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 51
+              },
+              {
+                "R": 57,
+                "D": 23
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 8,
+          "oracle": 0.5896892655367232,
+          "restricted": 0.5896892655367232,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 348,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "cal": 365,
+      "cls": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46932234432234327
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421231
+        },
+        {
+          "name": "SUM-FIRST",
+          "ba": 0.49212454212454093,
+          "absoluteLower": 0.44126580709149466,
+          "vsLAST": {
+            "delta": 0.022802197802197804,
+            "lower": -0.03240357175734132,
+            "repairs": 75,
+            "harms": 63,
+            "flips": 138,
+            "byClass": [
+              {
+                "R": 22,
+                "D": 29
+              },
+              {
+                "R": 53,
+                "D": 34
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05741758241758241,
+            "lower": -0.09896471453075231,
+            "repairs": 67,
+            "harms": 79,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 52
+              },
+              {
+                "R": 50,
+                "D": 27
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.009065934065934072,
+            "lower": -0.06079449408355474,
+            "repairs": 94,
+            "harms": 85,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 42
+              },
+              {
+                "R": 67,
+                "D": 43
+              }
+            ]
+          },
+          "covered": 366,
+          "coveredDual": 366,
+          "cells": 4,
+          "oracle": 0.5436813186813186,
+          "restricted": 0.5436813186813186,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-LAST",
+          "ba": 0.49212454212454093,
+          "absoluteLower": 0.44126580709149466,
+          "vsLAST": {
+            "delta": 0.022802197802197804,
+            "lower": -0.03240357175734132,
+            "repairs": 75,
+            "harms": 63,
+            "flips": 138,
+            "byClass": [
+              {
+                "R": 22,
+                "D": 29
+              },
+              {
+                "R": 53,
+                "D": 34
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05741758241758241,
+            "lower": -0.09896471453075231,
+            "repairs": 67,
+            "harms": 79,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 52
+              },
+              {
+                "R": 50,
+                "D": 27
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.009065934065934072,
+            "lower": -0.06079449408355474,
+            "repairs": 94,
+            "harms": 85,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 42
+              },
+              {
+                "R": 67,
+                "D": 43
+              }
+            ]
+          },
+          "covered": 366,
+          "coveredDual": 366,
+          "cells": 4,
+          "oracle": 0.5436813186813186,
+          "restricted": 0.5436813186813186,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.49212454212454093,
+          "absoluteLower": 0.44126580709149466,
+          "vsLAST": {
+            "delta": 0.022802197802197804,
+            "lower": -0.03240357175734132,
+            "repairs": 75,
+            "harms": 63,
+            "flips": 138,
+            "byClass": [
+              {
+                "R": 22,
+                "D": 29
+              },
+              {
+                "R": 53,
+                "D": 34
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05741758241758241,
+            "lower": -0.09896471453075231,
+            "repairs": 67,
+            "harms": 79,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 52
+              },
+              {
+                "R": 50,
+                "D": 27
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.009065934065934072,
+            "lower": -0.06079449408355474,
+            "repairs": 94,
+            "harms": 85,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 42
+              },
+              {
+                "R": 67,
+                "D": 43
+              }
+            ]
+          },
+          "covered": 366,
+          "coveredDual": 366,
+          "cells": 4,
+          "oracle": 0.5436813186813186,
+          "restricted": 0.5436813186813186,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-FIRST",
+          "ba": 0.5147435897435885,
+          "absoluteLower": 0.4756917902461401,
+          "vsLAST": {
+            "delta": 0.04542124542124546,
+            "lower": 0.005065581184984304,
+            "repairs": 82,
+            "harms": 83,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 66,
+                "D": 8
+              },
+              {
+                "R": 16,
+                "D": 75
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03479853479853477,
+            "lower": -0.07620851370851381,
+            "repairs": 53,
+            "harms": 78,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 13
+              },
+              {
+                "R": 10,
+                "D": 65
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.03168498168498178,
+            "lower": -0.038366336633663345,
+            "repairs": 85,
+            "harms": 89,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 66,
+                "D": 16
+              },
+              {
+                "R": 19,
+                "D": 73
+              }
+            ]
+          },
+          "covered": 366,
+          "coveredDual": 366,
+          "cells": 6,
+          "oracle": 0.5372710622710622,
+          "restricted": 0.5372710622710622,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 236,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-LAST",
+          "ba": 0.5147435897435885,
+          "absoluteLower": 0.4756917902461401,
+          "vsLAST": {
+            "delta": 0.04542124542124546,
+            "lower": 0.005065581184984304,
+            "repairs": 82,
+            "harms": 83,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 66,
+                "D": 8
+              },
+              {
+                "R": 16,
+                "D": 75
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03479853479853477,
+            "lower": -0.07620851370851381,
+            "repairs": 53,
+            "harms": 78,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 13
+              },
+              {
+                "R": 10,
+                "D": 65
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.03168498168498178,
+            "lower": -0.038366336633663345,
+            "repairs": 85,
+            "harms": 89,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 66,
+                "D": 16
+              },
+              {
+                "R": 19,
+                "D": 73
+              }
+            ]
+          },
+          "covered": 366,
+          "coveredDual": 366,
+          "cells": 6,
+          "oracle": 0.5372710622710622,
+          "restricted": 0.5372710622710622,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 236,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.5147435897435885,
+          "absoluteLower": 0.4756917902461401,
+          "vsLAST": {
+            "delta": 0.04542124542124546,
+            "lower": 0.005065581184984304,
+            "repairs": 82,
+            "harms": 83,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 66,
+                "D": 8
+              },
+              {
+                "R": 16,
+                "D": 75
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03479853479853477,
+            "lower": -0.07620851370851381,
+            "repairs": 53,
+            "harms": 78,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 13
+              },
+              {
+                "R": 10,
+                "D": 65
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.022619047619047594,
+            "lower": -0.011442786069651635,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 78
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.03168498168498178,
+            "lower": -0.038366336633663345,
+            "repairs": 85,
+            "harms": 89,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 66,
+                "D": 16
+              },
+              {
+                "R": 19,
+                "D": 73
+              }
+            ]
+          },
+          "covered": 366,
+          "coveredDual": 366,
+          "cells": 6,
+          "oracle": 0.5372710622710622,
+          "restricted": 0.5372710622710622,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 236,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.49212454212454093,
+          "absoluteLower": 0.44126580709149466,
+          "vsLAST": {
+            "delta": 0.022802197802197804,
+            "lower": -0.03240357175734132,
+            "repairs": 75,
+            "harms": 63,
+            "flips": 138,
+            "byClass": [
+              {
+                "R": 22,
+                "D": 29
+              },
+              {
+                "R": 53,
+                "D": 34
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05741758241758241,
+            "lower": -0.09896471453075231,
+            "repairs": 67,
+            "harms": 79,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 52
+              },
+              {
+                "R": 50,
+                "D": 27
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.022619047619047594,
+            "lower": -0.058516483516483454,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 65
+              },
+              {
+                "R": 78,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.009065934065934072,
+            "lower": -0.06079449408355474,
+            "repairs": 94,
+            "harms": 85,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 42
+              },
+              {
+                "R": 67,
+                "D": 43
+              }
+            ]
+          },
+          "covered": 366,
+          "coveredDual": 366,
+          "cells": 8,
+          "oracle": 0.5558608058608059,
+          "restricted": 0.5558608058608059,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 342,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "LAG7",
+          "ba": 0.4830586080586069,
+          "absoluteLower": 0.4375661375661381,
+          "vsLAST": {
+            "delta": 0.013736263736263748,
+            "lower": -0.051113596123380865,
+            "repairs": 69,
+            "harms": 66,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 24
+              },
+              {
+                "R": 37,
+                "D": 42
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06648351648351652,
+            "lower": -0.11995260231519451,
+            "repairs": 81,
+            "harms": 102,
+            "flips": 183,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 51
+              },
+              {
+                "R": 50,
+                "D": 51
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.009065934065934072,
+            "lower": -0.07391836110686448,
+            "repairs": 85,
+            "harms": 94,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 27
+              },
+              {
+                "R": 43,
+                "D": 67
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.009065934065934072,
+            "lower": -0.07391836110686448,
+            "repairs": 85,
+            "harms": 94,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 27
+              },
+              {
+                "R": 43,
+                "D": 67
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.009065934065934072,
+            "lower": -0.07391836110686448,
+            "repairs": 85,
+            "harms": 94,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 27
+              },
+              {
+                "R": 43,
+                "D": 67
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.03168498168498178,
+            "lower": -0.0950435729847494,
+            "repairs": 89,
+            "harms": 85,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 66
+              },
+              {
+                "R": 73,
+                "D": 19
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.03168498168498178,
+            "lower": -0.0950435729847494,
+            "repairs": 89,
+            "harms": 85,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 66
+              },
+              {
+                "R": 73,
+                "D": 19
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.03168498168498178,
+            "lower": -0.0950435729847494,
+            "repairs": 89,
+            "harms": 85,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 66
+              },
+              {
+                "R": 73,
+                "D": 19
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "covered": 366,
+          "coveredDual": 366,
+          "cells": 8,
+          "oracle": 0.5560439560439561,
+          "restricted": 0.5560439560439561,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 357,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "cal": 366,
+      "cls": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953665
+        },
+        {
+          "name": "SUM-FIRST",
+          "ba": 0.543265039232781,
+          "absoluteLower": 0.5084378166160073,
+          "vsLAST": {
+            "delta": 0.009232158425706818,
+            "lower": -0.026666461500584784,
+            "repairs": 70,
+            "harms": 59,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 34
+              },
+              {
+                "R": 51,
+                "D": 25
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05146967243741439,
+            "lower": -0.0004334703313638201,
+            "repairs": 86,
+            "harms": 59,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 36
+              },
+              {
+                "R": 60,
+                "D": 23
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0009185452733839858,
+            "lower": -0.033529266941589156,
+            "repairs": 60,
+            "harms": 61,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 21
+              },
+              {
+                "R": 36,
+                "D": 40
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5432650392327811,
+          "restricted": 0.5432650392327811,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-LAST",
+          "ba": 0.543265039232781,
+          "absoluteLower": 0.5084378166160073,
+          "vsLAST": {
+            "delta": 0.009232158425706818,
+            "lower": -0.026666461500584784,
+            "repairs": 70,
+            "harms": 59,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 34
+              },
+              {
+                "R": 51,
+                "D": 25
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05146967243741439,
+            "lower": -0.0004334703313638201,
+            "repairs": 86,
+            "harms": 59,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 36
+              },
+              {
+                "R": 60,
+                "D": 23
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0009185452733839858,
+            "lower": -0.033529266941589156,
+            "repairs": 60,
+            "harms": 61,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 21
+              },
+              {
+                "R": 36,
+                "D": 40
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5432650392327811,
+          "restricted": 0.5432650392327811,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.543265039232781,
+          "absoluteLower": 0.5084378166160073,
+          "vsLAST": {
+            "delta": 0.009232158425706818,
+            "lower": -0.026666461500584784,
+            "repairs": 70,
+            "harms": 59,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 34
+              },
+              {
+                "R": 51,
+                "D": 25
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05146967243741439,
+            "lower": -0.0004334703313638201,
+            "repairs": 86,
+            "harms": 59,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 36
+              },
+              {
+                "R": 60,
+                "D": 23
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0009185452733839858,
+            "lower": -0.033529266941589156,
+            "repairs": 60,
+            "harms": 61,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 21
+              },
+              {
+                "R": 36,
+                "D": 40
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5432650392327811,
+          "restricted": 0.5432650392327811,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-FIRST",
+          "ba": 0.5401513264416496,
+          "absoluteLower": 0.49258333333333304,
+          "vsLAST": {
+            "delta": 0.006118445634574664,
+            "lower": -0.04530986706609231,
+            "repairs": 74,
+            "harms": 83,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 19
+              },
+              {
+                "R": 30,
+                "D": 64
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.04835595964628224,
+            "lower": -0.007721215183477653,
+            "repairs": 68,
+            "harms": 61,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 15
+              },
+              {
+                "R": 23,
+                "D": 46
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0021951675177481686,
+            "lower": -0.04892250033462741,
+            "repairs": 67,
+            "harms": 88,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 6
+              },
+              {
+                "R": 18,
+                "D": 82
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5510960269024785,
+          "restricted": 0.5510960269024785,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 168,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-LAST",
+          "ba": 0.5401513264416496,
+          "absoluteLower": 0.49258333333333304,
+          "vsLAST": {
+            "delta": 0.006118445634574664,
+            "lower": -0.04530986706609231,
+            "repairs": 74,
+            "harms": 83,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 19
+              },
+              {
+                "R": 30,
+                "D": 64
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.04835595964628224,
+            "lower": -0.007721215183477653,
+            "repairs": 68,
+            "harms": 61,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 15
+              },
+              {
+                "R": 23,
+                "D": 46
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0021951675177481686,
+            "lower": -0.04892250033462741,
+            "repairs": 67,
+            "harms": 88,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 6
+              },
+              {
+                "R": 18,
+                "D": 82
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5510960269024785,
+          "restricted": 0.5510960269024785,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 168,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.5401513264416496,
+          "absoluteLower": 0.49258333333333304,
+          "vsLAST": {
+            "delta": 0.006118445634574664,
+            "lower": -0.04530986706609231,
+            "repairs": 74,
+            "harms": 83,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 19
+              },
+              {
+                "R": 30,
+                "D": 64
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.04835595964628224,
+            "lower": -0.007721215183477653,
+            "repairs": 68,
+            "harms": 61,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 15
+              },
+              {
+                "R": 23,
+                "D": 46
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.003113712791132154,
+            "lower": -0.037652439024390215,
+            "repairs": 40,
+            "harms": 60,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 60
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0021951675177481686,
+            "lower": -0.04892250033462741,
+            "repairs": 67,
+            "harms": 88,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 6
+              },
+              {
+                "R": 18,
+                "D": 82
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5510960269024785,
+          "restricted": 0.5510960269024785,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 168,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.543265039232781,
+          "absoluteLower": 0.5084378166160073,
+          "vsLAST": {
+            "delta": 0.009232158425706818,
+            "lower": -0.026666461500584784,
+            "repairs": 70,
+            "harms": 59,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 34
+              },
+              {
+                "R": 51,
+                "D": 25
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05146967243741439,
+            "lower": -0.0004334703313638201,
+            "repairs": 86,
+            "harms": 59,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 36
+              },
+              {
+                "R": 60,
+                "D": 23
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.003113712791132154,
+            "lower": -0.03225340354482403,
+            "repairs": 60,
+            "harms": 40,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 40
+              },
+              {
+                "R": 60,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0009185452733839858,
+            "lower": -0.033529266941589156,
+            "repairs": 60,
+            "harms": 61,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 21
+              },
+              {
+                "R": 36,
+                "D": 40
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 8,
+          "oracle": 0.5510960269024785,
+          "restricted": 0.5510960269024785,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 338,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "LAG7",
+          "ba": 0.5423464939593974,
+          "absoluteLower": 0.5046766264444872,
+          "vsLAST": {
+            "delta": 0.008313613152322829,
+            "lower": -0.03595238095238105,
+            "repairs": 81,
+            "harms": 69,
+            "flips": 150,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 42
+              },
+              {
+                "R": 57,
+                "D": 27
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05055112716403038,
+            "lower": -0.005300184631056148,
+            "repairs": 94,
+            "harms": 66,
+            "flips": 160,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 38
+              },
+              {
+                "R": 69,
+                "D": 28
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.0009185452733839858,
+            "lower": -0.032502637130801655,
+            "repairs": 61,
+            "harms": 60,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 24
+              },
+              {
+                "R": 40,
+                "D": 36
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.0009185452733839858,
+            "lower": -0.032502637130801655,
+            "repairs": 61,
+            "harms": 60,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 24
+              },
+              {
+                "R": 40,
+                "D": 36
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.0009185452733839858,
+            "lower": -0.032502637130801655,
+            "repairs": 61,
+            "harms": 60,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 24
+              },
+              {
+                "R": 40,
+                "D": 36
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.0021951675177481686,
+            "lower": -0.03923563998190848,
+            "repairs": 88,
+            "harms": 67,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 49
+              },
+              {
+                "R": 82,
+                "D": 18
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.0021951675177481686,
+            "lower": -0.03923563998190848,
+            "repairs": 88,
+            "harms": 67,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 49
+              },
+              {
+                "R": 82,
+                "D": 18
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.0021951675177481686,
+            "lower": -0.03923563998190848,
+            "repairs": 88,
+            "harms": 67,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 49
+              },
+              {
+                "R": 82,
+                "D": 18
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 345,
+          "cells": 8,
+          "oracle": 0.5552216963507286,
+          "restricted": 0.5552216963507286,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 354,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "cal": 365,
+      "cls": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150308
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568756
+        },
+        {
+          "name": "SUM-FIRST",
+          "ba": 0.5190574878356468,
+          "absoluteLower": 0.48226939706942096,
+          "vsLAST": {
+            "delta": -0.037258965579383664,
+            "lower": -0.09304629796433084,
+            "repairs": 103,
+            "harms": 116,
+            "flips": 219,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 49
+              },
+              {
+                "R": 45,
+                "D": 67
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.00558659217877094,
+            "lower": -0.04552005765073273,
+            "repairs": 92,
+            "harms": 90,
+            "flips": 182,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 42
+              },
+              {
+                "R": 50,
+                "D": 48
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.018982399231092708,
+            "lower": -0.02345864661654155,
+            "repairs": 103,
+            "harms": 95,
+            "flips": 198,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 33
+              },
+              {
+                "R": 38,
+                "D": 62
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5563164534150298,
+          "restricted": 0.5563164534150298,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-LAST",
+          "ba": 0.5190574878356468,
+          "absoluteLower": 0.48226939706942096,
+          "vsLAST": {
+            "delta": -0.037258965579383664,
+            "lower": -0.09304629796433084,
+            "repairs": 103,
+            "harms": 116,
+            "flips": 219,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 49
+              },
+              {
+                "R": 45,
+                "D": 67
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.00558659217877094,
+            "lower": -0.04552005765073273,
+            "repairs": 92,
+            "harms": 90,
+            "flips": 182,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 42
+              },
+              {
+                "R": 50,
+                "D": 48
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.018982399231092708,
+            "lower": -0.02345864661654155,
+            "repairs": 103,
+            "harms": 95,
+            "flips": 198,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 33
+              },
+              {
+                "R": 38,
+                "D": 62
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5563164534150298,
+          "restricted": 0.5563164534150298,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.5190574878356468,
+          "absoluteLower": 0.48226939706942096,
+          "vsLAST": {
+            "delta": -0.037258965579383664,
+            "lower": -0.09304629796433084,
+            "repairs": 103,
+            "harms": 116,
+            "flips": 219,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 49
+              },
+              {
+                "R": 45,
+                "D": 67
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.00558659217877094,
+            "lower": -0.04552005765073273,
+            "repairs": 92,
+            "harms": 90,
+            "flips": 182,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 42
+              },
+              {
+                "R": 50,
+                "D": 48
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.0023727999038865902,
+            "lower": -0.06575391821293465,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.018982399231092708,
+            "lower": -0.02345864661654155,
+            "repairs": 103,
+            "harms": 95,
+            "flips": 198,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 33
+              },
+              {
+                "R": 38,
+                "D": 62
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5563164534150298,
+          "restricted": 0.5563164534150298,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-FIRST",
+          "ba": 0.5214302877395334,
+          "absoluteLower": 0.4733521600672959,
+          "vsLAST": {
+            "delta": -0.034886165675497086,
+            "lower": -0.0639650198341147,
+            "repairs": 44,
+            "harms": 56,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 17
+              },
+              {
+                "R": 14,
+                "D": 39
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.007959392082657533,
+            "lower": -0.04133597883597888,
+            "repairs": 63,
+            "harms": 60,
+            "flips": 123,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 29
+              },
+              {
+                "R": 30,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.02135519913497929,
+            "lower": -0.040855271066233996,
+            "repairs": 79,
+            "harms": 70,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 54,
+                "D": 18
+              },
+              {
+                "R": 25,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.560641557037304,
+          "restricted": 0.560641557037304,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 200,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-LAST",
+          "ba": 0.5214302877395334,
+          "absoluteLower": 0.4733521600672959,
+          "vsLAST": {
+            "delta": -0.034886165675497086,
+            "lower": -0.0639650198341147,
+            "repairs": 44,
+            "harms": 56,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 17
+              },
+              {
+                "R": 14,
+                "D": 39
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.007959392082657533,
+            "lower": -0.04133597883597888,
+            "repairs": 63,
+            "harms": 60,
+            "flips": 123,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 29
+              },
+              {
+                "R": 30,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.02135519913497929,
+            "lower": -0.040855271066233996,
+            "repairs": 79,
+            "harms": 70,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 54,
+                "D": 18
+              },
+              {
+                "R": 25,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.560641557037304,
+          "restricted": 0.560641557037304,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 200,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.5214302877395334,
+          "absoluteLower": 0.4733521600672959,
+          "vsLAST": {
+            "delta": -0.034886165675497086,
+            "lower": -0.0639650198341147,
+            "repairs": 44,
+            "harms": 56,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 17
+              },
+              {
+                "R": 14,
+                "D": 39
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.007959392082657533,
+            "lower": -0.04133597883597888,
+            "repairs": 63,
+            "harms": 60,
+            "flips": 123,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 29
+              },
+              {
+                "R": 30,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.0023727999038865902,
+            "lower": -0.05255639097744358,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.02135519913497929,
+            "lower": -0.040855271066233996,
+            "repairs": 79,
+            "harms": 70,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 54,
+                "D": 18
+              },
+              {
+                "R": 25,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.560641557037304,
+          "restricted": 0.560641557037304,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 200,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5184868144410407,
+          "absoluteLower": 0.48168051541425827,
+          "vsLAST": {
+            "delta": -0.03782963897398929,
+            "lower": -0.07615814456528255,
+            "repairs": 72,
+            "harms": 84,
+            "flips": 156,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 17
+              },
+              {
+                "R": 14,
+                "D": 67
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.005015918784165324,
+            "lower": -0.04030222916541475,
+            "repairs": 72,
+            "harms": 69,
+            "flips": 141,
+            "byClass": [
+              {
+                "R": 50,
+                "D": 18
+              },
+              {
+                "R": 22,
+                "D": 51
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.0005706733946056258,
+            "lower": -0.0318752628732801,
+            "repairs": 32,
+            "harms": 31,
+            "flips": 63,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.0005706733946056258,
+            "lower": -0.0318752628732801,
+            "repairs": 32,
+            "harms": 31,
+            "flips": 63,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 31
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.0005706733946056258,
+            "lower": -0.0318752628732801,
+            "repairs": 32,
+            "harms": 31,
+            "flips": 63,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 31
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.0029434732984922178,
+            "lower": -0.03911411411411412,
+            "repairs": 28,
+            "harms": 28,
+            "flips": 56,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 28
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.0029434732984922178,
+            "lower": -0.03911411411411412,
+            "repairs": 28,
+            "harms": 28,
+            "flips": 56,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 28
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.0029434732984922178,
+            "lower": -0.03911411411411412,
+            "repairs": 28,
+            "harms": 28,
+            "flips": 56,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 28
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.018411725836487078,
+            "lower": -0.0287698412698412,
+            "repairs": 97,
+            "harms": 88,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 76,
+                "D": 12
+              },
+              {
+                "R": 21,
+                "D": 76
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 8,
+          "oracle": 0.5612122304319096,
+          "restricted": 0.5612122304319096,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 296,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "LAG7",
+          "ba": 0.5000750886045544,
+          "absoluteLower": 0.46902095375722636,
+          "vsLAST": {
+            "delta": -0.05624136481047635,
+            "lower": -0.10037537537537539,
+            "repairs": 46,
+            "harms": 67,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 41
+              },
+              {
+                "R": 28,
+                "D": 26
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.01339580705232175,
+            "lower": -0.04942052483036087,
+            "repairs": 69,
+            "harms": 75,
+            "flips": 144,
+            "byClass": [
+              {
+                "R": 22,
+                "D": 54
+              },
+              {
+                "R": 47,
+                "D": 21
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": -0.018982399231092708,
+            "lower": -0.06009427730739204,
+            "repairs": 95,
+            "harms": 103,
+            "flips": 198,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 65
+              },
+              {
+                "R": 62,
+                "D": 38
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": -0.018982399231092708,
+            "lower": -0.06009427730739204,
+            "repairs": 95,
+            "harms": 103,
+            "flips": 198,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 65
+              },
+              {
+                "R": 62,
+                "D": 38
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": -0.018982399231092708,
+            "lower": -0.06009427730739204,
+            "repairs": 95,
+            "harms": 103,
+            "flips": 198,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 65
+              },
+              {
+                "R": 62,
+                "D": 38
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.02135519913497929,
+            "lower": -0.0803190530553385,
+            "repairs": 70,
+            "harms": 79,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 54
+              },
+              {
+                "R": 52,
+                "D": 25
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.02135519913497929,
+            "lower": -0.0803190530553385,
+            "repairs": 70,
+            "harms": 79,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 54
+              },
+              {
+                "R": 52,
+                "D": 25
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.02135519913497929,
+            "lower": -0.0803190530553385,
+            "repairs": 70,
+            "harms": 79,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 54
+              },
+              {
+                "R": 52,
+                "D": 25
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 8,
+          "oracle": 0.5680753288880879,
+          "restricted": 0.5680753288880879,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 319,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130433
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679392
+        },
+        {
+          "name": "SUM-FIRST",
+          "ba": 0.4951015747084975,
+          "absoluteLower": 0.45412787849093555,
+          "vsLAST": {
+            "delta": 0.005153864647193137,
+            "lower": -0.04386228444391035,
+            "repairs": 79,
+            "harms": 77,
+            "flips": 156,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 40
+              },
+              {
+                "R": 40,
+                "D": 37
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.00728753455944223,
+            "lower": -0.052392962229027694,
+            "repairs": 67,
+            "harms": 68,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 47
+              },
+              {
+                "R": 48,
+                "D": 21
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.06597848299074405,
+            "lower": -0.11554407258306804,
+            "repairs": 73,
+            "harms": 97,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 45
+              },
+              {
+                "R": 41,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5183766077653563,
+          "restricted": 0.5183766077653563,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-LAST",
+          "ba": 0.4951015747084975,
+          "absoluteLower": 0.45412787849093555,
+          "vsLAST": {
+            "delta": 0.005153864647193137,
+            "lower": -0.04386228444391035,
+            "repairs": 79,
+            "harms": 77,
+            "flips": 156,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 40
+              },
+              {
+                "R": 40,
+                "D": 37
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.00728753455944223,
+            "lower": -0.052392962229027694,
+            "repairs": 67,
+            "harms": 68,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 47
+              },
+              {
+                "R": 48,
+                "D": 21
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.06597848299074405,
+            "lower": -0.11554407258306804,
+            "repairs": 73,
+            "harms": 97,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 45
+              },
+              {
+                "R": 41,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5183766077653563,
+          "restricted": 0.5183766077653563,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.4951015747084975,
+          "absoluteLower": 0.45412787849093555,
+          "vsLAST": {
+            "delta": 0.005153864647193137,
+            "lower": -0.04386228444391035,
+            "repairs": 79,
+            "harms": 77,
+            "flips": 156,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 40
+              },
+              {
+                "R": 40,
+                "D": 37
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.00728753455944223,
+            "lower": -0.052392962229027694,
+            "repairs": 67,
+            "harms": 68,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 47
+              },
+              {
+                "R": 48,
+                "D": 21
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.04482209400168291,
+            "lower": -0.08573322086998429,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 62
+              },
+              {
+                "R": 49,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.06597848299074405,
+            "lower": -0.11554407258306804,
+            "repairs": 73,
+            "harms": 97,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 45
+              },
+              {
+                "R": 41,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 4,
+          "oracle": 0.5183766077653563,
+          "restricted": 0.5183766077653563,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-FIRST",
+          "ba": 0.5399236687101799,
+          "absoluteLower": 0.5093685986263414,
+          "vsLAST": {
+            "delta": 0.049975958648876134,
+            "lower": -0.0024812030075190943,
+            "repairs": 90,
+            "harms": 75,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 73,
+                "D": 12
+              },
+              {
+                "R": 17,
+                "D": 63
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03753455944224065,
+            "lower": 0.001306149411481921,
+            "repairs": 59,
+            "harms": 47,
+            "flips": 106,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 11
+              },
+              {
+                "R": 14,
+                "D": 36
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.021156388989061047,
+            "lower": -0.06755154168947299,
+            "repairs": 84,
+            "harms": 95,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 16
+              },
+              {
+                "R": 19,
+                "D": 79
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5532365668950595,
+          "restricted": 0.5532365668950595,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 208,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-LAST",
+          "ba": 0.5399236687101799,
+          "absoluteLower": 0.5093685986263414,
+          "vsLAST": {
+            "delta": 0.049975958648876134,
+            "lower": -0.0024812030075190943,
+            "repairs": 90,
+            "harms": 75,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 73,
+                "D": 12
+              },
+              {
+                "R": 17,
+                "D": 63
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03753455944224065,
+            "lower": 0.001306149411481921,
+            "repairs": 59,
+            "harms": 47,
+            "flips": 106,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 11
+              },
+              {
+                "R": 14,
+                "D": 36
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.021156388989061047,
+            "lower": -0.06755154168947299,
+            "repairs": 84,
+            "harms": 95,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 16
+              },
+              {
+                "R": 19,
+                "D": 79
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5532365668950595,
+          "restricted": 0.5532365668950595,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 208,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.5399236687101799,
+          "absoluteLower": 0.5093685986263414,
+          "vsLAST": {
+            "delta": 0.049975958648876134,
+            "lower": -0.0024812030075190943,
+            "repairs": 90,
+            "harms": 75,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 73,
+                "D": 12
+              },
+              {
+                "R": 17,
+                "D": 63
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03753455944224065,
+            "lower": 0.001306149411481921,
+            "repairs": 59,
+            "harms": 47,
+            "flips": 106,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 11
+              },
+              {
+                "R": 14,
+                "D": 36
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.04482209400168291,
+            "lower": 0.010356541606541536,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 49
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.021156388989061047,
+            "lower": -0.06755154168947299,
+            "repairs": 84,
+            "harms": 95,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 16
+              },
+              {
+                "R": 19,
+                "D": 79
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 6,
+          "oracle": 0.5532365668950595,
+          "restricted": 0.5532365668950595,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 208,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5219978362783976,
+          "absoluteLower": 0.4841353383458655,
+          "vsLAST": {
+            "delta": 0.0320501262170934,
+            "lower": -0.031338388397424144,
+            "repairs": 113,
+            "harms": 103,
+            "flips": 216,
+            "byClass": [
+              {
+                "R": 73,
+                "D": 40
+              },
+              {
+                "R": 40,
+                "D": 63
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.019608727010457988,
+            "lower": -0.011432926829268279,
+            "repairs": 51,
+            "harms": 44,
+            "flips": 95,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 19
+              },
+              {
+                "R": 26,
+                "D": 25
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.026896261569900222,
+            "lower": -0.0037533029065577803,
+            "repairs": 34,
+            "harms": 26,
+            "flips": 60,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 26
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.026896261569900222,
+            "lower": -0.0037533029065577803,
+            "repairs": 34,
+            "harms": 26,
+            "flips": 60,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 26
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.026896261569900222,
+            "lower": -0.0037533029065577803,
+            "repairs": 34,
+            "harms": 26,
+            "flips": 60,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 26
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.017925832431782664,
+            "lower": -0.04679521835766205,
+            "repairs": 23,
+            "harms": 28,
+            "flips": 51,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 28
+              },
+              {
+                "R": 23,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.017925832431782664,
+            "lower": -0.04679521835766205,
+            "repairs": 23,
+            "harms": 28,
+            "flips": 51,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 28
+              },
+              {
+                "R": 23,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.017925832431782664,
+            "lower": -0.04679521835766205,
+            "repairs": 23,
+            "harms": 28,
+            "flips": 51,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 28
+              },
+              {
+                "R": 23,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.039082221420843784,
+            "lower": -0.0807627424990964,
+            "repairs": 81,
+            "harms": 97,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 53,
+                "D": 32
+              },
+              {
+                "R": 28,
+                "D": 65
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 8,
+          "oracle": 0.5565873302079577,
+          "restricted": 0.5565873302079577,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 327,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "LAG7",
+          "ba": 0.5610800576992423,
+          "absoluteLower": 0.5233345369200211,
+          "vsLAST": {
+            "delta": 0.07113234763793724,
+            "lower": 0.011935967047369322,
+            "repairs": 93,
+            "harms": 67,
+            "flips": 160,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 32
+              },
+              {
+                "R": 49,
+                "D": 35
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05869094843130176,
+            "lower": 0.019583486688750085,
+            "repairs": 99,
+            "harms": 76,
+            "flips": 175,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 49
+              },
+              {
+                "R": 65,
+                "D": 27
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.06597848299074405,
+            "lower": 0.014781297134237939,
+            "repairs": 97,
+            "harms": 73,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 32
+              },
+              {
+                "R": 52,
+                "D": 41
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.06597848299074405,
+            "lower": 0.014781297134237939,
+            "repairs": 97,
+            "harms": 73,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 32
+              },
+              {
+                "R": 52,
+                "D": 41
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.06597848299074405,
+            "lower": 0.014781297134237939,
+            "repairs": 97,
+            "harms": 73,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 32
+              },
+              {
+                "R": 52,
+                "D": 41
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0.021156388989061047,
+            "lower": -0.02699849170437397,
+            "repairs": 95,
+            "harms": 84,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 65
+              },
+              {
+                "R": 79,
+                "D": 19
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0.021156388989061047,
+            "lower": -0.02699849170437397,
+            "repairs": 95,
+            "harms": 84,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 65
+              },
+              {
+                "R": 79,
+                "D": 19
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0.021156388989061047,
+            "lower": -0.02699849170437397,
+            "repairs": 95,
+            "harms": 84,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 65
+              },
+              {
+                "R": 79,
+                "D": 19
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "covered": 365,
+          "coveredDual": 365,
+          "cells": 8,
+          "oracle": 0.5776986416636614,
+          "restricted": 0.5776986416636614,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 347,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "cal": 365,
+      "cls": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5736188449756288
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585683
+        },
+        {
+          "name": "SUM-FIRST",
+          "ba": 0.483374077595183,
+          "absoluteLower": 0.4550285965018468,
+          "vsLAST": {
+            "delta": -0.09024476738044587,
+            "lower": -0.13361677661441634,
+            "repairs": 188,
+            "harms": 245,
+            "flips": 433,
+            "byClass": [
+              {
+                "R": 61,
+                "D": 137
+              },
+              {
+                "R": 127,
+                "D": 108
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0465503191633846,
+            "lower": -0.08286658536218122,
+            "repairs": 163,
+            "harms": 186,
+            "flips": 349,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 115
+              },
+              {
+                "R": 120,
+                "D": 71
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.05439358956946903,
+            "lower": -0.09968534611926871,
+            "repairs": 172,
+            "harms": 203,
+            "flips": 375,
+            "byClass": [
+              {
+                "R": 53,
+                "D": 116
+              },
+              {
+                "R": 119,
+                "D": 87
+              }
+            ]
+          },
+          "covered": 731,
+          "coveredDual": 731,
+          "cells": 4,
+          "oracle": 0.5736188449756289,
+          "restricted": 0.5736188449756289,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-LAST",
+          "ba": 0.483374077595183,
+          "absoluteLower": 0.4550285965018468,
+          "vsLAST": {
+            "delta": -0.09024476738044587,
+            "lower": -0.13361677661441634,
+            "repairs": 188,
+            "harms": 245,
+            "flips": 433,
+            "byClass": [
+              {
+                "R": 61,
+                "D": 137
+              },
+              {
+                "R": 127,
+                "D": 108
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0465503191633846,
+            "lower": -0.08286658536218122,
+            "repairs": 163,
+            "harms": 186,
+            "flips": 349,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 115
+              },
+              {
+                "R": 120,
+                "D": 71
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.05439358956946903,
+            "lower": -0.09968534611926871,
+            "repairs": 172,
+            "harms": 203,
+            "flips": 375,
+            "byClass": [
+              {
+                "R": 53,
+                "D": 116
+              },
+              {
+                "R": 119,
+                "D": 87
+              }
+            ]
+          },
+          "covered": 731,
+          "coveredDual": 731,
+          "cells": 4,
+          "oracle": 0.5736188449756289,
+          "restricted": 0.5736188449756289,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.483374077595183,
+          "absoluteLower": 0.4550285965018468,
+          "vsLAST": {
+            "delta": -0.09024476738044587,
+            "lower": -0.13361677661441634,
+            "repairs": 188,
+            "harms": 245,
+            "flips": 433,
+            "byClass": [
+              {
+                "R": 61,
+                "D": 137
+              },
+              {
+                "R": 127,
+                "D": 108
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0465503191633846,
+            "lower": -0.08286658536218122,
+            "repairs": 163,
+            "harms": 186,
+            "flips": 349,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 115
+              },
+              {
+                "R": 120,
+                "D": 71
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.06585102690630329,
+            "lower": -0.09953927492447134,
+            "repairs": 106,
+            "harms": 151,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 74
+              },
+              {
+                "R": 70,
+                "D": 77
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.05439358956946903,
+            "lower": -0.09968534611926871,
+            "repairs": 172,
+            "harms": 203,
+            "flips": 375,
+            "byClass": [
+              {
+                "R": 53,
+                "D": 116
+              },
+              {
+                "R": 119,
+                "D": 87
+              }
+            ]
+          },
+          "covered": 731,
+          "coveredDual": 731,
+          "cells": 4,
+          "oracle": 0.5736188449756289,
+          "restricted": 0.5736188449756289,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 0,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-FIRST",
+          "ba": 0.549225104501486,
+          "absoluteLower": 0.5139089813140452,
+          "vsLAST": {
+            "delta": -0.02439374047414249,
+            "lower": -0.05668324291742013,
+            "repairs": 82,
+            "harms": 94,
+            "flips": 176,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 63
+              },
+              {
+                "R": 57,
+                "D": 31
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.019300707742918755,
+            "lower": -0.012088747055694809,
+            "repairs": 133,
+            "harms": 111,
+            "flips": 244,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 73
+              },
+              {
+                "R": 94,
+                "D": 38
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0114574373368343,
+            "lower": -0.02696735590396122,
+            "repairs": 142,
+            "harms": 128,
+            "flips": 270,
+            "byClass": [
+              {
+                "R": 51,
+                "D": 76
+              },
+              {
+                "R": 91,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 731,
+          "coveredDual": 731,
+          "cells": 6,
+          "oracle": 0.5736188449756289,
+          "restricted": 0.5736188449756289,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 451,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-LAST",
+          "ba": 0.549225104501486,
+          "absoluteLower": 0.5139089813140452,
+          "vsLAST": {
+            "delta": -0.02439374047414249,
+            "lower": -0.05668324291742013,
+            "repairs": 82,
+            "harms": 94,
+            "flips": 176,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 63
+              },
+              {
+                "R": 57,
+                "D": 31
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.019300707742918755,
+            "lower": -0.012088747055694809,
+            "repairs": 133,
+            "harms": 111,
+            "flips": 244,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 73
+              },
+              {
+                "R": 94,
+                "D": 38
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0114574373368343,
+            "lower": -0.02696735590396122,
+            "repairs": 142,
+            "harms": 128,
+            "flips": 270,
+            "byClass": [
+              {
+                "R": 51,
+                "D": 76
+              },
+              {
+                "R": 91,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 731,
+          "coveredDual": 731,
+          "cells": 6,
+          "oracle": 0.5736188449756289,
+          "restricted": 0.5736188449756289,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 451,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.549225104501486,
+          "absoluteLower": 0.5139089813140452,
+          "vsLAST": {
+            "delta": -0.02439374047414249,
+            "lower": -0.05668324291742013,
+            "repairs": 82,
+            "harms": 94,
+            "flips": 176,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 63
+              },
+              {
+                "R": 57,
+                "D": 31
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.019300707742918755,
+            "lower": -0.012088747055694809,
+            "repairs": 133,
+            "harms": 111,
+            "flips": 244,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 73
+              },
+              {
+                "R": 94,
+                "D": 38
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.06585102690630329,
+            "lower": 0.03211009174311917,
+            "repairs": 151,
+            "harms": 106,
+            "flips": 257,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 36
+              },
+              {
+                "R": 77,
+                "D": 70
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0114574373368343,
+            "lower": -0.02696735590396122,
+            "repairs": 142,
+            "harms": 128,
+            "flips": 270,
+            "byClass": [
+              {
+                "R": 51,
+                "D": 76
+              },
+              {
+                "R": 91,
+                "D": 52
+              }
+            ]
+          },
+          "covered": 731,
+          "coveredDual": 731,
+          "cells": 6,
+          "oracle": 0.5736188449756289,
+          "restricted": 0.5736188449756289,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 451,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5065454902138328,
+          "absoluteLower": 0.4742339413641563,
+          "vsLAST": {
+            "delta": -0.06707335476179699,
+            "lower": -0.10300511508951407,
+            "repairs": 118,
+            "harms": 171,
+            "flips": 289,
+            "byClass": [
+              {
+                "R": 61,
+                "D": 63
+              },
+              {
+                "R": 57,
+                "D": 108
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.023378906544735657,
+            "lower": -0.05556559314633314,
+            "repairs": 125,
+            "harms": 144,
+            "flips": 269,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 57
+              },
+              {
+                "R": 66,
+                "D": 87
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.023171412618648815,
+            "lower": -0.0015937166387067622,
+            "repairs": 74,
+            "harms": 70,
+            "flips": 144,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 70
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.023171412618648815,
+            "lower": -0.0015937166387067622,
+            "repairs": 74,
+            "harms": 70,
+            "flips": 144,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 70
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.023171412618648815,
+            "lower": -0.0015937166387067622,
+            "repairs": 74,
+            "harms": 70,
+            "flips": 144,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 70
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.0426796142876544,
+            "lower": -0.06211620749193009,
+            "repairs": 36,
+            "harms": 77,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 77
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.0426796142876544,
+            "lower": -0.06211620749193009,
+            "repairs": 36,
+            "harms": 77,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 77
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.0426796142876544,
+            "lower": -0.06211620749193009,
+            "repairs": 36,
+            "harms": 77,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 77
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.031222176950820132,
+            "lower": -0.07089988751406104,
+            "repairs": 143,
+            "harms": 170,
+            "flips": 313,
+            "byClass": [
+              {
+                "R": 72,
+                "D": 61
+              },
+              {
+                "R": 71,
+                "D": 109
+              }
+            ]
+          },
+          "covered": 731,
+          "coveredDual": 731,
+          "cells": 8,
+          "oracle": 0.5736188449756289,
+          "restricted": 0.5736188449756289,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 675,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        },
+        {
+          "name": "LAG7",
+          "ba": 0.537767667164652,
+          "absoluteLower": 0.5074673751778854,
+          "vsLAST": {
+            "delta": -0.0358511778109768,
+            "lower": -0.06461824532875622,
+            "repairs": 91,
+            "harms": 117,
+            "flips": 208,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 52
+              },
+              {
+                "R": 52,
+                "D": 65
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.007843270406084478,
+            "lower": -0.022313797313797366,
+            "repairs": 155,
+            "harms": 147,
+            "flips": 302,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 68
+              },
+              {
+                "R": 96,
+                "D": 79
+              }
+            ]
+          },
+          "vsSUMFIRST": {
+            "delta": 0.05439358956946903,
+            "lower": 0.01239896294036951,
+            "repairs": 203,
+            "harms": 172,
+            "flips": 375,
+            "byClass": [
+              {
+                "R": 116,
+                "D": 53
+              },
+              {
+                "R": 87,
+                "D": 119
+              }
+            ]
+          },
+          "vsSUMLAST": {
+            "delta": 0.05439358956946903,
+            "lower": 0.01239896294036951,
+            "repairs": 203,
+            "harms": 172,
+            "flips": 375,
+            "byClass": [
+              {
+                "R": 116,
+                "D": 53
+              },
+              {
+                "R": 87,
+                "D": 119
+              }
+            ]
+          },
+          "vsSUMCERT": {
+            "delta": 0.05439358956946903,
+            "lower": 0.01239896294036951,
+            "repairs": 203,
+            "harms": 172,
+            "flips": 375,
+            "byClass": [
+              {
+                "R": 116,
+                "D": 53
+              },
+              {
+                "R": 87,
+                "D": 119
+              }
+            ]
+          },
+          "vsRUNFIRST": {
+            "delta": -0.0114574373368343,
+            "lower": -0.051097826904278554,
+            "repairs": 128,
+            "harms": 142,
+            "flips": 270,
+            "byClass": [
+              {
+                "R": 76,
+                "D": 51
+              },
+              {
+                "R": 52,
+                "D": 91
+              }
+            ]
+          },
+          "vsRUNLAST": {
+            "delta": -0.0114574373368343,
+            "lower": -0.051097826904278554,
+            "repairs": 128,
+            "harms": 142,
+            "flips": 270,
+            "byClass": [
+              {
+                "R": 76,
+                "D": 51
+              },
+              {
+                "R": 52,
+                "D": 91
+              }
+            ]
+          },
+          "vsRUNCERT": {
+            "delta": -0.0114574373368343,
+            "lower": -0.051097826904278554,
+            "repairs": 128,
+            "harms": 142,
+            "flips": 270,
+            "byClass": [
+              {
+                "R": 76,
+                "D": 51
+              },
+              {
+                "R": 52,
+                "D": 91
+              }
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "covered": 731,
+          "coveredDual": 731,
+          "cells": 8,
+          "oracle": 0.5805415968732552,
+          "restricted": 0.5805415968732552,
+          "unseen": 0,
+          "codeDiffSUMFIRST": 711,
+          "ambiguousSum": 0,
+          "ambiguousRun": 0
+        }
+      ]
+    }
+  ]
+}
