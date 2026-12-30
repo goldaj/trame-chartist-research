@@ -6176,3 +6176,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Blocs de désaccord prix-volume GRAM
 
 - [180 scores/rejeux](../results/experiments/20261230_gram_d1_causal_disagreement_blocks/REPORT.md),144/144 BA parent,36 nouveaux,65 536 fixtures binaires +6 561 ternaires/116 préfixes/deux reprises. MAX récent53,598 vsLAST57,362,131R135D (cl0 1R134D/cl1 130R1D),b−6,406 LAST/−2,269 COUNT,702/731 double appui. LATE53,731 vsROT48,944,b−0,564 contre rotation. Max BA54,710 BAL-ROT2018, max cap59,054 LATE-ROT récent réel48,944. 3/36 b positives LAST,0 COUNT,0 deux ou BA/cap≥60,0 alias. **769 lots,89 607 évaluations/rejeux (247 H1,522 autres),6 081 historiques relus,2 293 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Chocs bornés de volume WORLD
+
+- [232 scores/rejeux](../results/experiments/20261230_world_bounded_volume_shock/REPORT.md),184/184 BA parent,48 nouveaux,16 SHA/6 561 fixtures nouvelles/188 préfixes/deux reprises. BTC trois bras réels LAST exact57,362,545–584 codes nouveaux,620–720 appui ; HALF contre rotation52,822 b+1,762 mais rotation dégradée. ENERGY-ROT57,427,59Rcl0/70Dcl1,b−2,376 LAST. Max BA58,100 XRP alias LAST, cap58,742 ETH-ROT2019 réel45,558.18/48 alias,0 bornes positives LAST/COUNT ou BA/cap≥60. **770 lots,89 839 évaluations/rejeux (247 H1,523 autres),6 081 historiques relus,2 293 restant.** Réserve fermée.
