@@ -5984,3 +5984,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Écart signé entre extrêmes opposés J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_extreme_pair_lag/REPORT.md),12/12 BA LAST/COUNT parent,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. LAGPAIR récent50,211 vs LAST57,362,153R215D,b−11,800, ROT55,140 ; quatre mots sans deux signes ; OLD aucun code différent sur TEST,REV alias exact. 6/60 positifs LAST dont3 alias,0 LAST+COUNT et0≥60. Plafond dual maximum58,505 ; LAGPAIR16 récent57,871 contre BA51,944. **735 lots,74 015 évaluations/rejeux (240 H1,495 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Phase des niveaux décimaux J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_decimal_level_phase/REPORT.md),12/12 BA parent,60 nouveaux,5 025 fixtures/116 préfixes/deux reprises. PHASE/DEMI/QUART = décisions exactes6/6 ; récent54,457. CROSS51,402,104R145D,b−10,891 LAST ; décalage demi185/731 codes,55,569 et b+1,183 vsCROSS, mais−4,386 LAST/−0,228 COUNT, totalement asymétrique par classe. CROSS2018 56,465 b−2,042 LAST.0/60 posLAST+COUNT/≥60, max cap dual58,152. **736 lots,74 087 évaluations/rejeux (240 H1,496 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
