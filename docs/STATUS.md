@@ -6156,3 +6156,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Franchissements des rangs transversaux WORLD
 
 - [184 scores/rejeux](../results/experiments/20261230_world_cross_section_rank_crossings/REPORT.md),136/136 BA parent,48 nouveaux,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC SWING récent52,100 vsLAST57,362,145R166D (cl0 24R131D/cl1 121R35D),b−8,893 LAST/−8,202 COUNT,ROT57,944 b−0,997 LAST. ENTER réel LAST exact, cap soutenu60,282/728 sur731, ancien cap51,932 ; près de90,3 % de la marge idéale nécessaires pour60. 12/48 alias,0 bornes positives LAST/COUNT,0 BA≥60,1 plafond≥60 non causal. **765 lots,89 091 évaluations/rejeux (246 H1,519 autres),6 061 historiques relus,2 313 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Franchissements des médianes causales GRAM
+
+- [144 scores/rejeux](../results/experiments/20261230_gram_d1_causal_rank_crossings/REPORT.md),108/108 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. HIST-CROSS récent48,948 vsLAST57,362,161R227D (cl0 82R87D/cl1 79R140D),b−12,237 LAST/−7,187 COUNT,470 nouveaux codes,666/731 double appui,cap LAST. Trois rotations supérieures aux bras réels récents. Max BA56,480 HIST-ENTER 2018, b+1,466 COUNT mais−1,934 LAST ; max plafond dual58,662 HIST-CROSS-ROT 2018.5/36 b positives LAST,1 COUNT,0 deux ou BA/cap≥60,0 alias. **766 lots,89 235 évaluations/rejeux (246 H1,520 autres),6 061 historiques relus,2 313 restant.** Réserve fermée.
