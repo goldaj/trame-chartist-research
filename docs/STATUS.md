@@ -5764,3 +5764,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 177
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_177.md),20/20 SHA et tailles. Ratio Kraken synthétique57,964/56,914 mais bornes négatives et train récent non transféré ; 714 rangs véto local/plat identiques ; M2 accélération intra édition +.062 vs raccord−.183pp,5 épisodes par test. Mark/index deux émissions sans erreur, plafond exact TWIN ; facteur ETH explique67,46% variance mais résidu51,215 ; fréquences séparées60,064 sur148 dates→56,304 semestre avec repli. Excursions, refrain et piles ne résistent pas aux témoins. **694 lots,57 103 évaluations/rejeux inchangés,5 561 historiques relus,2 813 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Stabilité des décisions d'excursions J1
+
+- [168 scores/rejeux](../results/experiments/20261230_d1_excursion_order_stability/REPORT.md),72/72 BA parent,96 nouveaux,6561 fixtures/116 préfixes/deux reprises. ORDER ALL2019 56,010 % (100R73D,b+2,480/+0,915 LAST/COUNT), puis récent55,395 (53R79D,b−4,370/−1,212). Cellule6 récente filtrée (−4,613pp), cellule2 stable demeure nuisible (−1,967pp). JOINT ALL55,723→53,522. 8/96 bornes positives LAST+COUNT exclusivement2019 dont2 retards,0/96 également témoins/≥60,12 alias. **695 lots,57 271 évaluations/rejeux (230 H1,465 autres),5 561 historiques relus,2 813 restant.** Réserve fermée.
