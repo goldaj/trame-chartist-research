@@ -5952,3 +5952,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 des amplitudes frontales natives
 
 - [36 scores/rejeux](../results/experiments/20261230_h1_native_boundary_amplitude_contrast/REPORT.md),20/20 BA parent,16 neufs,16 SHA/19 683 fixtures/364 préfixes/deux runs. 596/574 codes END/rang différents,779/818 END/MID ; pourtant **16/16 exact LAST54,954/57,019**, soutien double complet1 335/1 335,0R0D. Plafond max FLUX-AMPMAG56,656/57,740. REV relabel exact2/2,0 posLAST/COUNT/≥60. **730 lots,60 403 évaluations/rejeux (239 H1,491 autres),5 761 historiques relus,2 613 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 188
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_188.md),20/20 SHA et tailles (26 788 o). Oracle lexical IID83,81 vs causal49,93 : taille vocabulaire seule peut dépasser60. Refrain TRAIN504 classes scindées contre505 mélangé. Joint synthétique73,83→26,15 sous convention capteur inversée. Deux tris concordants 1 090 configurations encore ambiguës ; flot entier pour tokens partageant paquet. FIFO/LIFO filtre sans inversion à même front ; minplus alias cumul avec veto. **730 lots,60 403 évaluations/rejeux inchangés,5 781 historiques relus,2 593 restant.** Réserve fermée.
