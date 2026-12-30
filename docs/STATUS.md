@@ -5860,3 +5860,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Récurrence des demi-motifs ordinaux J1
 
 - [60 scores/rejeux](../results/experiments/20261230_d1_ordinal_half_motif_recurrence/REPORT.md),12/12 BA parent,48 nouveaux,6561 fixtures/116 préfixes/deux reprises. AGREE récent51,377 vsLAST57,362,731 dual/0 inédit,144R169D(cl0 23R139D/cl1 121R30D),b−9,712 ; plafond égal LAST. JOINT688 codes distincts,610 dual,48,176,188R258D,b−13,696,plafond57,941. Max libre58,931 JOINT2019,dual58,505 ROT2015. REV exact AGREE6/6 ; TIE exact LAST6/6.4/48 positifs LAST uniquement2015 et sousCOUNT8,2 COUNT alias,0 les deux/≥60. **712 lots,58 611 évaluations/rejeux (234 H1,478 autres),5 661 historiques relus,2 713 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 des demi-motifs ordinaux
+
+- [20 scores/rejeux](../results/experiments/20261230_h1_native_half_motif_recurrence/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/6561 fixtures/364 préfixes/deux reprises. 14/16 alias LAST54,954/57,019 ; tous supports1335/1335. JOINT1261/1252 codes différents,33/33 modifications (15R18D et11R22D),BA54,739/56,202,b−.966/−1,422 LAST,plafond55,694/57,243. 0/16 positifs LAST/COUNT/≥60. **713 lots,58 631 évaluations/rejeux (235 H1,478 autres),5 661 historiques relus,2 713 restant.** Réserve fermée.
