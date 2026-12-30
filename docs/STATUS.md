@@ -5856,3 +5856,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 182
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_182.md),20/20 SHA et tailles. Marge±2 points poids erreurs21,10 vs22,20 placebo, oracle masque65,327 vs menu60,572 ; volume fixe53,545 sous TWIN55,698 ; les courbes certifiées plafonnent56,039. Triangle court exact directions, VWAP boosting Brier améliore BA baisse ; horloges FX/WEI/Cboe montrent groupes de publication et faux supports ; zéro/absence/fermeture/réévaluation distincts sur fixtures. **711 lots,58 551 évaluations/rejeux inchangés,5 661 historiques relus,2 713 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Récurrence des demi-motifs ordinaux J1
+
+- [60 scores/rejeux](../results/experiments/20261230_d1_ordinal_half_motif_recurrence/REPORT.md),12/12 BA parent,48 nouveaux,6561 fixtures/116 préfixes/deux reprises. AGREE récent51,377 vsLAST57,362,731 dual/0 inédit,144R169D(cl0 23R139D/cl1 121R30D),b−9,712 ; plafond égal LAST. JOINT688 codes distincts,610 dual,48,176,188R258D,b−13,696,plafond57,941. Max libre58,931 JOINT2019,dual58,505 ROT2015. REV exact AGREE6/6 ; TIE exact LAST6/6.4/48 positifs LAST uniquement2015 et sousCOUNT8,2 COUNT alias,0 les deux/≥60. **712 lots,58 611 évaluations/rejeux (234 H1,478 autres),5 661 historiques relus,2 713 restant.** Réserve fermée.
