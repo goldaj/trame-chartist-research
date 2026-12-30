@@ -6278,3 +6278,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 210
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_210.md),20/20 SHA et tailles (29163 octets). J1 S2 TWIN55,738 : budget pondéré 10% nécessite71,31% réparations (5% :92,62%). Cascade H1 zéro décision J1 différente, or AUROC sans gain ; 236/210 spécialistes seulement7 changements horaires et zéro quotidien vs uniforme. Corde oracle64,096 mais apport sous placebo médian ; monde silencieux32R49D,57,6% témoins stricts≥. Trois motifs de désaccord tous dégradants H et J. Disponibilité simultanée et époque non identifiée : ne pas inventer l'ordre. **788 lots,93 647 évaluations/rejeux inchangés,6 221 historiques relus,2 153 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Décalage orienté mèches-corps J1
+
+- [360 scores/rejeux](../results/experiments/20261230_d1_tail_body_crosslag/REPORT.md),324/324 BA parent,36 nouveaux,20 bougies/6 561 mots/116 préfixes/deux reprises. TAIL-LEADS-BODY récent42,516 vsLAST57,362,183R292D (cl0 86R133D/cl1 97R159D),b−20,091 LAST/−14,597 COUNT/−12,260 rotation50,976,731/731 double. BODY-LEADS53,029 vs rotation53,002, NET45,525 cap59,813. Max réel 55,157, cap59,813 ; 8/36 b positives LAST,1 COUNT,0 deux,0 BA/cap≥60,0 alias. **789 lots,94 007 évaluations/rejeux (252 H1,537 autres),6 221 historiques relus,2 153 restant.** Réserve fermée.
