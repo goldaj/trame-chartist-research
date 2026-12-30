@@ -5798,3 +5798,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 des barycentres signés
 
 - [24 scores/rejeux](../results/experiments/20261230_h1_native_signed_mass_centers/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/19683 fixtures/364 préfixes/deux reprises. JOINT1209/1195 codes distincts de CENTRE,1333/1335 puis1335/1335 dual,0 décisions. COUNT-CENTRE54,726/56,140 vsLAST54,954/57,019,21R0/22D1 et16R0/27D1,b−.923/−1,672 LAST.18/20 alias,0/20 b positives LAST/COUNT/≥60,plafond max libre/dual57,245. **701 lots,57 691 évaluations/rejeux (232 H1,469 autres),5 581 historiques relus,2 793 restant.** Réserve fermée.
+
+
+### 30 décembre 2026 · Relecture historique 179
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_179.md),20/20 SHA et tailles. Rang volatilité bas47→193 mais aucune bascule expert ; routeur28j57,925 vs fixe58,791,27 décisions malgré199 usages ; course volume oracle96,416 mais53,799 sousTWIN55,698, couverture/horloge confondues ; ordre ABA modifie cadence ; boucle365 tokens/6 décisions ; persistance masquée alias dernier signe ; flux stablecoin calme battu par témoin hasard. **701 lots,57 691 évaluations/rejeux inchangés,5 601 historiques relus,2 773 restant.** Réserve fermée.

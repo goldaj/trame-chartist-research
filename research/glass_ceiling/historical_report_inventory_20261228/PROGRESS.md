@@ -338,3 +338,6 @@
 30 décembre 09 h 15 : [lot 177](batch_177.md), 3 540/6 353 relus, 2 813 restant ; 20/20 SHA et tailles. Total 5 561 rapports historiques. Pas de nouvelle simulation.
 
 30 décembre 09 h 43 : [lot 178](batch_178.md), 3 560/6 353 relus, 2 793 restant ; 20/20 SHA et tailles. Total 5 581 rapports historiques. Pas de nouvelle simulation.
+
+
+30 décembre 10 h 12 : [lot 179](batch_179.md), 3 580/6 353 relus, 2 773 restant ; 20/20 SHA et tailles. Total 5 601 rapports historiques. Pas de nouvelle simulation.
