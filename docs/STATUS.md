@@ -6120,3 +6120,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Décomposition Kendall en demi-fenêtres J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_kendall_half_contrast/REPORT.md),24/24 BA parent,48 nouveaux,6 561 fixtures/116 préfixes/deux reprises. HALF-DIFF récent50,805 vs LAST57,362,104R156D,b−9,545 LAST/−6,827 ROT malgré600 codes distincts/appui731. CROSS meilleur54,374, b+0,350 parent signé mais −5,960 LAST/−1,705 COUNT/−2,829 ROT,118R125D. Plafond dual max59,797 ABS2015 réel51,189.4/48 b posLAST,1 COUNT,0 deux ou BA/plafond dual≥60. **758 lots,88 323 évaluations/rejeux (245 H1,513 autres),6 021 historiques relus,2 353 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Variation de concordance volume propre/tiers WORLD
+
+- [88 scores/rejeux](../results/experiments/20261230_world_peer_volume_half_contrast/REPORT.md),40/40 BA parent,48 nouveaux,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC HALF-RES-PEER2019 56,437 vsLAST51,005/COUNT51,651,b+1,060/+0,801,66R48D puis récent53,373 vsLAST57,362,71R109D,b−7,155/−6,932 (classe0 +32 net, classe1 −70). HALF-PEER54,366 sous rotation54,488. Max cap soutenu58,703 XRP2019 (cap libre60,694, réel56,463).1/48 b posLAST,2 COUNT,1 les deux,0 BA/plafond soutenu≥60. **759 lots,88 411 évaluations/rejeux (245 H1,514 autres),6 021 historiques relus,2 353 restant.** Réserve fermée.
