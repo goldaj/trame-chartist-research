@@ -6064,3 +6064,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Diversité des triplets ordinaux GRAM J1
 
 - [72 scores/rejeux](../results/experiments/20261230_gram_d1_ordinal_triplet_diversity/REPORT.md),12/12 BA parent,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. ORD-DIVERSE récent50,564 vsLAST57,362,107R classe0/182D classe1,b−10,007 LAST. Ord-Change57,334,5R6D,b−.926 LAST/+1,208 COUNT,378 codes distincts,cap égal LAST. Maximum dual57,653 témoin REPEAT-LAG7 réel54,775. 10/60 b posLAST,2 COUNT,0 deux ou BA≥60. **749 lots,87 743 évaluations/rejeux (243 H1,506 autres),5 921 historiques relus,2 453 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rang de longueur minimale compatible avec OHLC J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_ohlc_minimum_path_rank/REPORT.md),12/12 BA parent,60 nouveaux,505 fixtures/116 préfixes/deux reprises. MIN4 récent52,058 vsLAST57,362 (161R196D, classe0 62R99D/classe1 99R97D), b−9,785 LAST/−2,085 RANGE ; MIN/RANGE 229 codes distincts, tous appuyés. AMB/RATIO alias exact sur6 fenêtres,54,684 récent b−5,078 LAST. Meilleure BA55,593 retard2019 puis51,552. Plafond dual max59,685 retard2018 réel51,515.6/60 b posLAST,1 COUNT,0 deux ou BA≥60. **750 lots,87 815 évaluations/rejeux (243 H1,507 autres),5 921 historiques relus,2 453 restant.** Réserve fermée.
