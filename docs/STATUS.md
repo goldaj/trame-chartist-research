@@ -6144,3 +6144,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Déplacement ordinal rendement-étendue J1
 
 - [108 scores/rejeux](../results/experiments/20261230_d1_range_rank_displacement/REPORT.md),72/72 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. RANGE-L2 récent54,340 vsLAST57,362,136R138D (classe0 11R124D/classe1 125R14D),b−6,599 LAST/−1,683 COUNT,498 codes distincts/690 double appui. L1 49,530 vsROT51,730 ; ABS-L1 53,091 vsROT53,621. Max cap dual57,362, tous récents = LAST.2/36 b positives LAST,0 COUNT,0 deux ou BA/cap≥60,0 alias exact. **763 lots,88 871 évaluations/rejeux (245 H1,518 autres),6 041 historiques relus,2 333 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Déplacement ordinal prix-volume H1
+
+- [36 scores/rejeux](../results/experiments/20261230_h1_volume_rank_displacement/REPORT.md),20/20 BA parent,16 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. RANGE-L2 54,626 puis56,297 vsLAST54,954/57,019,13R16D puis14R23D (R classe0/D classe1),b−1,108/−1,425 LAST,−1,479/−1,437 COUNT ; 1329/1322 double appui. 14/16 LAST exact ; maximum plafond double appui récent57,335 RANGE-L1 réel57,019. 0/16 bornes positives LAST ou COUNT,0 BA/plafond≥60. **764 lots,88 907 évaluations/rejeux (246 H1,518 autres),6 041 historiques relus,2 333 restant.** Réserve fermée.
