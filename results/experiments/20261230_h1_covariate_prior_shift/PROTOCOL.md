@@ -1,0 +1,5 @@
+# Préenregistrement · Prior causal H+1 sans labels de test
+
+Transfert sans retuning (90/180 **origines horaires**, non jours civils) du J1. Mêmes 16 SHA Bitstamp natifs, 4215 TRAIN, 4416 CAL, deux fenêtres MONITOR 2019 de 1335 chacune. COUNT et COMPACT identiques aux tests de retour. Posterior P(Y|cellule) lissé masse4 vers prior TRAIN, support ≥5 chacun TRAIN/CAL. STATIC seuil prior TRAIN, CAL90 fixe, ONLINE90/180 estimé par moyenne des probabilités des états précédents (sans leurs labels), LAG7-90 retard d'observations. Réinitialisation par CAL pour chaque MONITOR, sans transférer l'autre MONITOR ; état non supporté LAST. Pas de labels MONITOR employés dans les caractéristiques ou seuil, prévalence vraie utilisée seulement pour le diagnostic final et l'évaluation. Aucun tuning.
+
+166 BA précédentes rejouées et 4 STATIC comparées à CELL, 20 scores nouveaux ; 896 fixtures et 50 préfixes décisionnels par fenêtre, 2 reprises exactes. Bootstrap 24h, 1000 reprises appariées, comparaisons LAST/COUNT/STATIC. Réserve fermée. Aucune prévision individuelle ni prix publiés.
