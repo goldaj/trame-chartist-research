@@ -6242,3 +6242,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Forme cyclique du pont des désaccords J1
 
 - [288 scores/rejeux](../results/experiments/20261230_gram_d1_cycle_bridge_shape/REPORT.md),252/252 BA parent,36 nouveaux dont ROUGH-WEAVE redondant,6 561 ternaires/8 rotations/116 préfixes/deux reprises. TURN récent57,119 vsLAST57,362 (65R class1/56D class0 : neuf erreurs brutes corrigées mais BA−.243),b−2,953 LAST,+.651 COUNT52,992,+6,086 WEAVE46,000,cap exact LAST et724/731 support. 2019 TURN52,415 b−3,304 WEAVE ; 2018 44,696 cap58,620 max. SPAN52,363 b+.322 WEAVE mais b négatives bases. ROUGH=WEAVE 6/6 exacts.9/36 b positives LAST,2 COUNT,0 deux ou BA/cap≥60,0 alias LAST. **782 lots,92 123 évaluations/rejeux (250 H1,532 autres),6 161 historiques relus,2 213 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Écart d'ouverture et corps H1
+
+- [100 scores/rejeux](../results/experiments/20261230_h1_open_gap_body_contrast/REPORT.md),88/88 BA parent,12 nouveaux,16 SHA/125 géométries/6 561 mots/364 préfixes/deux reprises. GAP et CONFLICT exact LAST deux fenêtres,8/12 alias, tous double1 335/1 335. BODY récent56,395 vsLAST57,019,15R classe1/24D classe0,b−1,301 LAST/−1,321 COUNT/−1,648 rotation. BODY-ROT57,076 mais b−.811 LAST. Cap double max57,947 GAP réel57,019.0/12 bornes positives LAST ou COUNT,0 BA/cap≥60. **783 lots,92 223 évaluations/rejeux (251 H1,532 autres),6 161 historiques relus,2 213 restant.** Réserve fermée.
