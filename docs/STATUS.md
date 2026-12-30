@@ -5928,3 +5928,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 du flux de rang frontal
 
 - [20 scores/rejeux](../results/experiments/20261230_h1_native_rank_boundary_flux/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/19 683 fixtures/364 préfixes/deux runs. 940/932 discordances codes ABS/SIGNED sur1335, zéro bascule ; 12/16 alias LAST54,954/57,019. ABS-PAIR50/54 modifications,24R26D/27R27D (opposées par classe), BA54,627/56,950. SIGNED-PAIR10/13,3R7D/7R6D, BA54,689/57,111, b−.715/−.364 LAST. JOINT cap55,738 premier ; max ABS-PAIR cap57,685 second. REV exact relabel2/2,0/16 positifs LAST/COUNT/≥60. **726 lots,59 807 évaluations/rejeux (238 H1,488 autres),5 721 historiques relus,2 653 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 186
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_186.md),20/20 SHA et tailles (24 097 o). Retirer plus gros volume certifie640 faux ; vote dominant = dernier signe sauf égalités. Double parité retarde8 800 émissions mais128 inversions strictes ; disponibilité 77,78 % anticipée si frontière=réception. Borne future structurelle, télescopage d'une observation commune, époque/version explicites, certification de trou ne garantit pas contenu. Retour niveau+aire longueur multiple4 ; coupure de graphe et ponts plutôt que chemins partagés ; deux tris manquent70 cas de premier passage. **726 lots,59 807 évaluations/rejeux inchangés,5 741 historiques relus,2 633 restant.** Réserve fermée.
