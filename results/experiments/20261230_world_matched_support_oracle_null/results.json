@@ -1,0 +1,1541 @@
+{
+  "fixtures": 6561,
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "npVersion": "2.3.5",
+  "prefix": 188,
+  "python": "3.12.16",
+  "train": 148,
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "scores": [
+        {
+          "ba": 0.5100522899386946,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5165134030532516,
+          "name": "COUNT"
+        },
+        {
+          "ba": 0.5100522899386946,
+          "name": "RES-Q",
+          "oracleSupported": 0.5441309051568698,
+          "support": 365
+        },
+        {
+          "ba": 0.5100522899386946,
+          "name": "OWN-FLUX",
+          "oracleSupported": 0.5443262411347518,
+          "support": 214
+        },
+        {
+          "ba": 0.4952668589974757,
+          "name": "PEER-FLUX",
+          "oracleSupported": 0.5439806467123453,
+          "support": 256
+        },
+        {
+          "ba": 0.5290299314821493,
+          "name": "DIFF-FLUX",
+          "oracleSupported": 0.5595774732539969,
+          "support": 321
+        },
+        {
+          "ba": 0.4736596946748407,
+          "name": "RES-FLUX",
+          "oracleSupported": 0.533642865729054,
+          "support": 293
+        },
+        {
+          "ba": 0.5009316023560524,
+          "name": "JOINT",
+          "oracleSupported": 0.5100522899386946,
+          "support": 144
+        },
+        {
+          "ba": 0.518166245943022,
+          "name": "SIGNED-DIFF",
+          "oracleSupported": 0.5678717393917538,
+          "support": 350
+        },
+        {
+          "ba": 0.5283387426373363,
+          "name": "DIFF-ROT",
+          "oracleSupported": 0.5332972713066475,
+          "support": 306
+        },
+        {
+          "ba": 0.4998948190888328,
+          "name": "DIFF-LAG7",
+          "oracleSupported": 0.5223734823897103,
+          "support": 224
+        },
+        {
+          "ba": 0.5082491886043996,
+          "name": "OWN-AMP",
+          "oracleSupported": 0.5643857434787835,
+          "support": 365
+        },
+        {
+          "ba": 0.5374894819088832,
+          "name": "PEER-AMP",
+          "oracleSupported": 0.5374894819088832,
+          "support": 309
+        },
+        {
+          "ba": 0.4572364466883039,
+          "matchedOracleNull": {
+            "actual": 0.5135382858516648,
+            "ge60": 0,
+            "geActual": 92,
+            "max": 0.5389319629763193,
+            "median": 0.5125165284288977,
+            "n": 199,
+            "q95": 0.5289698281043395,
+            "strataSizes": [
+              38,
+              150,
+              30,
+              147
+            ]
+          },
+          "name": "DIFF-AMP",
+          "oracleSupported": 0.5135382858516648,
+          "support": 297
+        },
+        {
+          "ba": 0.5165735064310615,
+          "matchedOracleNull": {
+            "actual": 0.557909604519774,
+            "ge60": 0,
+            "geActual": 22,
+            "max": 0.584174780622671,
+            "median": 0.5376247145089554,
+            "n": 199,
+            "q95": 0.5643857434787836,
+            "strataSizes": [
+              80,
+              108,
+              0,
+              177
+            ]
+          },
+          "name": "RES-AMP",
+          "oracleSupported": 0.557909604519774,
+          "support": 285
+        },
+        {
+          "ba": 0.529841327082582,
+          "matchedOracleNull": {
+            "actual": 0.5615909364106263,
+            "ge60": 0,
+            "geActual": 11,
+            "max": 0.5792012261089072,
+            "median": 0.5451376367351844,
+            "n": 199,
+            "q95": 0.5615909364106262,
+            "strataSizes": [
+              112,
+              76,
+              102,
+              75
+            ]
+          },
+          "name": "FLUX-AMPMAG",
+          "oracleSupported": 0.5615909364106263,
+          "support": 151
+        },
+        {
+          "ba": 0.5104129102055536,
+          "matchedOracleNull": {
+            "actual": 0.5482930640702007,
+            "ge60": 0,
+            "geActual": 11,
+            "max": 0.5642204591898065,
+            "median": 0.5314791441279,
+            "n": 199,
+            "q95": 0.5484282966702729,
+            "strataSizes": [
+              56,
+              132,
+              17,
+              160
+            ]
+          },
+          "name": "JOINT-AMP",
+          "oracleSupported": 0.5482930640702007,
+          "support": 292
+        },
+        {
+          "ba": 0.5004357494891213,
+          "name": "AMP-ROT",
+          "oracleSupported": 0.5166786873422287,
+          "support": 316
+        },
+        {
+          "ba": 0.5039217454020917,
+          "name": "AMP-LAG7",
+          "oracleSupported": 0.5326361341507393,
+          "support": 317
+        }
+      ]
+    },
+    {
+      "asset": "BTC",
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "scores": [
+        {
+          "ba": 0.573618844975629,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5736527985271704,
+          "name": "COUNT"
+        },
+        {
+          "ba": 0.573618844975629,
+          "name": "RES-Q",
+          "oracleSupported": 0.573618844975629,
+          "support": 731
+        },
+        {
+          "ba": 0.573618844975629,
+          "name": "OWN-FLUX",
+          "oracleSupported": 0.5736188449756289,
+          "support": 447
+        },
+        {
+          "ba": 0.5357757254742179,
+          "name": "PEER-FLUX",
+          "oracleSupported": 0.5736188449756289,
+          "support": 516
+        },
+        {
+          "ba": 0.5519489338584816,
+          "name": "DIFF-FLUX",
+          "oracleSupported": 0.5736188449756289,
+          "support": 641
+        },
+        {
+          "ba": 0.530565741621018,
+          "name": "RES-FLUX",
+          "oracleSupported": 0.573618844975629,
+          "support": 587
+        },
+        {
+          "ba": 0.5470181236512894,
+          "name": "JOINT",
+          "oracleSupported": 0.573618844975629,
+          "support": 240
+        },
+        {
+          "ba": 0.543441682888919,
+          "name": "SIGNED-DIFF",
+          "oracleSupported": 0.5736188449756289,
+          "support": 702
+        },
+        {
+          "ba": 0.5551707486380852,
+          "name": "DIFF-ROT",
+          "oracleSupported": 0.5736188449756289,
+          "support": 580
+        },
+        {
+          "ba": 0.5480065492628307,
+          "name": "DIFF-LAG7",
+          "oracleSupported": 0.5765011242398177,
+          "support": 435
+        },
+        {
+          "ba": 0.5544011348031449,
+          "name": "OWN-AMP",
+          "oracleSupported": 0.573618844975629,
+          "support": 731
+        },
+        {
+          "ba": 0.5288793818944573,
+          "name": "PEER-AMP",
+          "oracleSupported": 0.5743507326421898,
+          "support": 601
+        },
+        {
+          "ba": 0.5542162765780856,
+          "matchedOracleNull": {
+            "actual": 0.5736188449756289,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5790363227549158,
+            "median": 0.5736188449756289,
+            "n": 199,
+            "q95": 0.574346960025352,
+            "strataSizes": [
+              77,
+              321,
+              58,
+              275
+            ]
+          },
+          "name": "DIFF-AMP",
+          "oracleSupported": 0.5736188449756289,
+          "support": 596
+        },
+        {
+          "ba": 0.5322143751791993,
+          "matchedOracleNull": {
+            "actual": 0.5736188449756289,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5912067846741214,
+            "median": 0.573618844975629,
+            "n": 199,
+            "q95": 0.5813074380913578,
+            "strataSizes": [
+              164,
+              234,
+              0,
+              333
+            ]
+          },
+          "name": "RES-AMP",
+          "oracleSupported": 0.5736188449756289,
+          "support": 567
+        },
+        {
+          "ba": 0.5607466763245658,
+          "matchedOracleNull": {
+            "actual": 0.573618844975629,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.589494016629695,
+            "median": 0.5747544026438499,
+            "n": 199,
+            "q95": 0.582016690056891,
+            "strataSizes": [
+              232,
+              166,
+              182,
+              151
+            ]
+          },
+          "name": "FLUX-AMPMAG",
+          "oracleSupported": 0.573618844975629,
+          "support": 317
+        },
+        {
+          "ba": 0.5529599951710504,
+          "matchedOracleNull": {
+            "actual": 0.573618844975629,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5840086317473252,
+            "median": 0.5736188449756289,
+            "n": 199,
+            "q95": 0.5784930659302518,
+            "strataSizes": [
+              109,
+              289,
+              35,
+              298
+            ]
+          },
+          "name": "JOINT-AMP",
+          "oracleSupported": 0.573618844975629,
+          "support": 587
+        },
+        {
+          "ba": 0.5598563387508111,
+          "name": "AMP-ROT",
+          "oracleSupported": 0.573618844975629,
+          "support": 618
+        },
+        {
+          "ba": 0.5693256070140493,
+          "name": "AMP-LAG7",
+          "oracleSupported": 0.5757051020870116,
+          "support": 647
+        }
+      ]
+    },
+    {
+      "asset": "ETH",
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "scores": [
+        {
+          "ba": 0.5651004088504088,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5265151515151515,
+          "name": "COUNT"
+        },
+        {
+          "ba": 0.5381794131794132,
+          "name": "RES-Q",
+          "oracleSupported": 0.5651004088504089,
+          "support": 365
+        },
+        {
+          "ba": 0.5569684944684945,
+          "name": "OWN-FLUX",
+          "oracleSupported": 0.5910594035594036,
+          "support": 328
+        },
+        {
+          "ba": 0.5721651034151034,
+          "name": "PEER-FLUX",
+          "oracleSupported": 0.5866702741702741,
+          "support": 238
+        },
+        {
+          "ba": 0.5601851851851851,
+          "name": "DIFF-FLUX",
+          "oracleSupported": 0.5651004088504089,
+          "support": 345
+        },
+        {
+          "ba": 0.5450186387686388,
+          "name": "RES-FLUX",
+          "oracleSupported": 0.5938101250601251,
+          "support": 151
+        },
+        {
+          "ba": 0.5836038961038961,
+          "name": "JOINT",
+          "oracleSupported": 0.6135010822510822,
+          "support": 219
+        },
+        {
+          "ba": 0.4999549062049062,
+          "name": "SIGNED-DIFF",
+          "oracleSupported": 0.5711580086580086,
+          "support": 362
+        },
+        {
+          "ba": 0.4901545214045214,
+          "name": "DIFF-ROT",
+          "oracleSupported": 0.5814544252044253,
+          "support": 283
+        },
+        {
+          "ba": 0.5204274891774892,
+          "name": "DIFF-LAG7",
+          "oracleSupported": 0.5706770081770082,
+          "support": 287
+        },
+        {
+          "ba": 0.523824555074555,
+          "name": "OWN-AMP",
+          "oracleSupported": 0.5651004088504089,
+          "support": 272
+        },
+        {
+          "ba": 0.5870460557960557,
+          "name": "PEER-AMP",
+          "oracleSupported": 0.5870460557960557,
+          "support": 310
+        },
+        {
+          "ba": 0.5160383597883598,
+          "matchedOracleNull": {
+            "actual": 0.568061568061568,
+            "ge60": 1,
+            "geActual": 83,
+            "max": 0.6040915103415104,
+            "median": 0.5651004088504089,
+            "n": 199,
+            "q95": 0.5824464886964886,
+            "strataSizes": [
+              26,
+              150,
+              26,
+              163
+            ]
+          },
+          "name": "DIFF-AMP",
+          "oracleSupported": 0.568061568061568,
+          "support": 313
+        },
+        {
+          "ba": 0.5663780663780664,
+          "matchedOracleNull": {
+            "actual": 0.5857834295334295,
+            "ge60": 5,
+            "geActual": 32,
+            "max": 0.6075186387686388,
+            "median": 0.5719696969696969,
+            "n": 199,
+            "q95": 0.5965458152958153,
+            "strataSizes": [
+              35,
+              141,
+              0,
+              189
+            ]
+          },
+          "name": "RES-AMP",
+          "oracleSupported": 0.5857834295334295,
+          "support": 330
+        },
+        {
+          "ba": 0.541576479076479,
+          "matchedOracleNull": {
+            "actual": 0.5795905483405484,
+            "ge60": 0,
+            "geActual": 71,
+            "max": 0.5963504088504088,
+            "median": 0.5761634199134198,
+            "n": 199,
+            "q95": 0.5926226551226551,
+            "strataSizes": [
+              111,
+              65,
+              130,
+              59
+            ]
+          },
+          "name": "FLUX-AMPMAG",
+          "oracleSupported": 0.5795905483405484,
+          "support": 124
+        },
+        {
+          "ba": 0.565671596921597,
+          "matchedOracleNull": {
+            "actual": 0.5836189273689274,
+            "ge60": 3,
+            "geActual": 25,
+            "max": 0.6089917027417027,
+            "median": 0.5711580086580086,
+            "n": 199,
+            "q95": 0.5915554353054353,
+            "strataSizes": [
+              42,
+              134,
+              48,
+              141
+            ]
+          },
+          "name": "JOINT-AMP",
+          "oracleSupported": 0.5836189273689274,
+          "support": 275
+        },
+        {
+          "ba": 0.5350980038480039,
+          "name": "AMP-ROT",
+          "oracleSupported": 0.5803872053872055,
+          "support": 321
+        },
+        {
+          "ba": 0.5046596921596922,
+          "name": "AMP-LAG7",
+          "oracleSupported": 0.574690355940356,
+          "support": 289
+        }
+      ]
+    },
+    {
+      "asset": "ETH",
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "scores": [
+        {
+          "ba": 0.5527075866866277,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5735569871009694,
+          "name": "COUNT"
+        },
+        {
+          "ba": 0.5254578172964963,
+          "name": "RES-Q",
+          "oracleSupported": 0.5544919778009647,
+          "support": 731
+        },
+        {
+          "ba": 0.5288111116151764,
+          "name": "OWN-FLUX",
+          "oracleSupported": 0.5560117346398705,
+          "support": 627
+        },
+        {
+          "ba": 0.5560117346398705,
+          "name": "PEER-FLUX",
+          "oracleSupported": 0.5601740537434409,
+          "support": 491
+        },
+        {
+          "ba": 0.5487229505965613,
+          "name": "DIFF-FLUX",
+          "oracleSupported": 0.5527075866866277,
+          "support": 643
+        },
+        {
+          "ba": 0.5489838043823436,
+          "name": "RES-FLUX",
+          "oracleSupported": 0.5683323504060245,
+          "support": 309
+        },
+        {
+          "ba": 0.5379409941175581,
+          "name": "JOINT",
+          "oracleSupported": 0.5527075866866276,
+          "support": 369
+        },
+        {
+          "ba": 0.4953613392006533,
+          "name": "SIGNED-DIFF",
+          "oracleSupported": 0.5571610034931724,
+          "support": 707
+        },
+        {
+          "ba": 0.4970285351358708,
+          "name": "DIFF-ROT",
+          "oracleSupported": 0.5558983199504,
+          "support": 555
+        },
+        {
+          "ba": 0.5238322067474179,
+          "name": "DIFF-LAG7",
+          "oracleSupported": 0.5527075866866277,
+          "support": 532
+        },
+        {
+          "ba": 0.5162750079390283,
+          "name": "OWN-AMP",
+          "oracleSupported": 0.5554597831511138,
+          "support": 492
+        },
+        {
+          "ba": 0.5274236719139863,
+          "name": "PEER-AMP",
+          "oracleSupported": 0.5527075866866277,
+          "support": 586
+        },
+        {
+          "ba": 0.5341680654478368,
+          "matchedOracleNull": {
+            "actual": 0.5527075866866276,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5700940585824676,
+            "median": 0.5527075866866277,
+            "n": 199,
+            "q95": 0.5573008816101861,
+            "strataSizes": [
+              82,
+              320,
+              45,
+              284
+            ]
+          },
+          "name": "DIFF-AMP",
+          "oracleSupported": 0.5527075866866276,
+          "support": 604
+        },
+        {
+          "ba": 0.5470444131923967,
+          "matchedOracleNull": {
+            "actual": 0.5527075866866277,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5860363834323822,
+            "median": 0.5595124680548624,
+            "n": 199,
+            "q95": 0.576048329779673,
+            "strataSizes": [
+              72,
+              330,
+              0,
+              329
+            ]
+          },
+          "name": "RES-AMP",
+          "oracleSupported": 0.5527075866866277,
+          "support": 659
+        },
+        {
+          "ba": 0.5194203753270124,
+          "matchedOracleNull": {
+            "actual": 0.5565674666182764,
+            "ge60": 0,
+            "geActual": 52,
+            "max": 0.5715041812215518,
+            "median": 0.5538039286848433,
+            "n": 199,
+            "q95": 0.5648580804185759,
+            "strataSizes": [
+              303,
+              99,
+              253,
+              76
+            ]
+          },
+          "name": "FLUX-AMPMAG",
+          "oracleSupported": 0.5565674666182764,
+          "support": 175
+        },
+        {
+          "ba": 0.5320056253685977,
+          "matchedOracleNull": {
+            "actual": 0.5527075866866276,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5700071073205402,
+            "median": 0.5527075866866277,
+            "n": 199,
+            "q95": 0.5561894176533745,
+            "strataSizes": [
+              127,
+              275,
+              83,
+              246
+            ]
+          },
+          "name": "JOINT-AMP",
+          "oracleSupported": 0.5527075866866276,
+          "support": 521
+        },
+        {
+          "ba": 0.5256619637375433,
+          "name": "AMP-ROT",
+          "oracleSupported": 0.5602912489225604,
+          "support": 642
+        },
+        {
+          "ba": 0.47905608734443283,
+          "name": "AMP-LAG7",
+          "oracleSupported": 0.559603199806439,
+          "support": 589
+        }
+      ]
+    },
+    {
+      "asset": "XRP",
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "scores": [
+        {
+          "ba": 0.5809954751131221,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5626696832579186,
+          "name": "COUNT"
+        },
+        {
+          "ba": 0.5055806938159879,
+          "name": "RES-Q",
+          "oracleSupported": 0.5809954751131221,
+          "support": 365
+        },
+        {
+          "ba": 0.5194570135746607,
+          "name": "OWN-FLUX",
+          "oracleSupported": 0.5822775263951734,
+          "support": 267
+        },
+        {
+          "ba": 0.5419306184012067,
+          "name": "PEER-FLUX",
+          "oracleSupported": 0.5895173453996984,
+          "support": 299
+        },
+        {
+          "ba": 0.5515837104072399,
+          "name": "DIFF-FLUX",
+          "oracleSupported": 0.5809954751131221,
+          "support": 314
+        },
+        {
+          "ba": 0.532051282051282,
+          "name": "RES-FLUX",
+          "oracleSupported": 0.6026395173453998,
+          "support": 215
+        },
+        {
+          "ba": 0.5244343891402714,
+          "name": "JOINT",
+          "oracleSupported": 0.5829562594268476,
+          "support": 188
+        },
+        {
+          "ba": 0.5336349924585219,
+          "name": "SIGNED-DIFF",
+          "oracleSupported": 0.5901960784313727,
+          "support": 354
+        },
+        {
+          "ba": 0.5501508295625943,
+          "name": "DIFF-ROT",
+          "oracleSupported": 0.5809954751131221,
+          "support": 263
+        },
+        {
+          "ba": 0.5562594268476622,
+          "name": "DIFF-LAG7",
+          "oracleSupported": 0.5809954751131222,
+          "support": 309
+        },
+        {
+          "ba": 0.5086726998491704,
+          "name": "OWN-AMP",
+          "oracleSupported": 0.5809954751131221,
+          "support": 309
+        },
+        {
+          "ba": 0.5816742081447963,
+          "name": "PEER-AMP",
+          "oracleSupported": 0.5855957767722473,
+          "support": 343
+        },
+        {
+          "ba": 0.5629713423831071,
+          "matchedOracleNull": {
+            "actual": 0.5809954751131221,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5816742081447963,
+            "median": 0.5809954751131222,
+            "n": 199,
+            "q95": 0.5809954751131222,
+            "strataSizes": [
+              42,
+              127,
+              33,
+              163
+            ]
+          },
+          "name": "DIFF-AMP",
+          "oracleSupported": 0.5809954751131221,
+          "support": 290
+        },
+        {
+          "ba": 0.5608597285067873,
+          "matchedOracleNull": {
+            "actual": 0.603393665158371,
+            "ge60": 23,
+            "geActual": 22,
+            "max": 0.6203619909502263,
+            "median": 0.5885369532428356,
+            "n": 199,
+            "q95": 0.6093514328808446,
+            "strataSizes": [
+              65,
+              104,
+              29,
+              167
+            ]
+          },
+          "name": "RES-AMP",
+          "oracleSupported": 0.603393665158371,
+          "support": 271
+        },
+        {
+          "ba": 0.5809954751131221,
+          "matchedOracleNull": {
+            "actual": 0.5811463046757164,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5868778280542987,
+            "median": 0.5811463046757164,
+            "n": 199,
+            "q95": 0.5813725490196079,
+            "strataSizes": [
+              139,
+              30,
+              97,
+              99
+            ]
+          },
+          "name": "FLUX-AMPMAG",
+          "oracleSupported": 0.5811463046757164,
+          "support": 129
+        },
+        {
+          "ba": 0.5710407239819004,
+          "matchedOracleNull": {
+            "actual": 0.5850678733031675,
+            "ge60": 0,
+            "geActual": 7,
+            "max": 0.5923076923076923,
+            "median": 0.5809954751131221,
+            "n": 199,
+            "q95": 0.582051282051282,
+            "strataSizes": [
+              45,
+              124,
+              52,
+              144
+            ]
+          },
+          "name": "JOINT-AMP",
+          "oracleSupported": 0.5850678733031675,
+          "support": 268
+        },
+        {
+          "ba": 0.5340120663650075,
+          "name": "AMP-ROT",
+          "oracleSupported": 0.5809954751131221,
+          "support": 279
+        },
+        {
+          "ba": 0.5234539969834088,
+          "name": "AMP-LAG7",
+          "oracleSupported": 0.5809954751131222,
+          "support": 239
+        }
+      ]
+    },
+    {
+      "asset": "XRP",
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "scores": [
+        {
+          "ba": 0.566839378238342,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5599797251633251,
+          "name": "COUNT"
+        },
+        {
+          "ba": 0.49311781932867765,
+          "name": "RES-Q",
+          "oracleSupported": 0.566839378238342,
+          "support": 731
+        },
+        {
+          "ba": 0.5137155515506495,
+          "name": "OWN-FLUX",
+          "oracleSupported": 0.5757002327851618,
+          "support": 511
+        },
+        {
+          "ba": 0.5308139971465045,
+          "name": "PEER-FLUX",
+          "oracleSupported": 0.566839378238342,
+          "support": 573
+        },
+        {
+          "ba": 0.5452053765863183,
+          "name": "DIFF-FLUX",
+          "oracleSupported": 0.5719043328076894,
+          "support": 628
+        },
+        {
+          "ba": 0.5710445295486972,
+          "name": "RES-FLUX",
+          "oracleSupported": 0.5765863182398439,
+          "support": 436
+        },
+        {
+          "ba": 0.5207066156041151,
+          "name": "JOINT",
+          "oracleSupported": 0.5668393782383419,
+          "support": 348
+        },
+        {
+          "ba": 0.5456671923105805,
+          "name": "SIGNED-DIFF",
+          "oracleSupported": 0.566839378238342,
+          "support": 680
+        },
+        {
+          "ba": 0.5245025155815874,
+          "name": "DIFF-ROT",
+          "oracleSupported": 0.566839378238342,
+          "support": 478
+        },
+        {
+          "ba": 0.5158819553953593,
+          "name": "DIFF-LAG7",
+          "oracleSupported": 0.566839378238342,
+          "support": 622
+        },
+        {
+          "ba": 0.5121649020049561,
+          "name": "OWN-AMP",
+          "oracleSupported": 0.5686979049335437,
+          "support": 599
+        },
+        {
+          "ba": 0.5477660133663738,
+          "name": "PEER-AMP",
+          "oracleSupported": 0.566839378238342,
+          "support": 657
+        },
+        {
+          "ba": 0.5540887587294436,
+          "matchedOracleNull": {
+            "actual": 0.566839378238342,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5690733648719681,
+            "median": 0.566839378238342,
+            "n": 199,
+            "q95": 0.5668393782383421,
+            "strataSizes": [
+              90,
+              297,
+              65,
+              279
+            ]
+          },
+          "name": "DIFF-AMP",
+          "oracleSupported": 0.566839378238342,
+          "support": 576
+        },
+        {
+          "ba": 0.5412930840279342,
+          "matchedOracleNull": {
+            "actual": 0.566839378238342,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5772546369302396,
+            "median": 0.566839378238342,
+            "n": 199,
+            "q95": 0.5717654126304723,
+            "strataSizes": [
+              135,
+              252,
+              61,
+              283
+            ]
+          },
+          "name": "RES-AMP",
+          "oracleSupported": 0.566839378238342,
+          "support": 535
+        },
+        {
+          "ba": 0.566839378238342,
+          "matchedOracleNull": {
+            "actual": 0.567725463693024,
+            "ge60": 0,
+            "geActual": 36,
+            "max": 0.5759593001426748,
+            "median": 0.566839378238342,
+            "n": 199,
+            "q95": 0.5725989336937749,
+            "strataSizes": [
+              324,
+              63,
+              153,
+              191
+            ]
+          },
+          "name": "FLUX-AMPMAG",
+          "oracleSupported": 0.567725463693024,
+          "support": 254
+        },
+        {
+          "ba": 0.5500488097919952,
+          "matchedOracleNull": {
+            "actual": 0.566839378238342,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5747503191409477,
+            "median": 0.566839378238342,
+            "n": 199,
+            "q95": 0.5668393782383421,
+            "strataSizes": [
+              118,
+              269,
+              92,
+              252
+            ]
+          },
+          "name": "JOINT-AMP",
+          "oracleSupported": 0.566839378238342,
+          "support": 521
+        },
+        {
+          "ba": 0.5207066156041151,
+          "name": "AMP-ROT",
+          "oracleSupported": 0.5676841630997973,
+          "support": 552
+        },
+        {
+          "ba": 0.48297664639182997,
+          "name": "AMP-LAG7",
+          "oracleSupported": 0.566839378238342,
+          "support": 442
+        }
+      ]
+    },
+    {
+      "asset": "LTC",
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "scores": [
+        {
+          "ba": 0.5370870870870871,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5455705705705706,
+          "name": "COUNT"
+        },
+        {
+          "ba": 0.534984984984985,
+          "name": "RES-Q",
+          "oracleSupported": 0.5403153153153153,
+          "support": 365
+        },
+        {
+          "ba": 0.5584084084084084,
+          "name": "OWN-FLUX",
+          "oracleSupported": 0.5828828828828829,
+          "support": 259
+        },
+        {
+          "ba": 0.5578078078078078,
+          "name": "PEER-FLUX",
+          "oracleSupported": 0.5647147147147147,
+          "support": 322
+        },
+        {
+          "ba": 0.527027027027027,
+          "name": "DIFF-FLUX",
+          "oracleSupported": 0.55,
+          "support": 307
+        },
+        {
+          "ba": 0.5299549549549549,
+          "name": "RES-FLUX",
+          "oracleSupported": 0.5623123123123123,
+          "support": 252
+        },
+        {
+          "ba": 0.549924924924925,
+          "name": "JOINT",
+          "oracleSupported": 0.549924924924925,
+          "support": 191
+        },
+        {
+          "ba": 0.5370870870870871,
+          "name": "SIGNED-DIFF",
+          "oracleSupported": 0.5370870870870871,
+          "support": 348
+        },
+        {
+          "ba": 0.5194444444444444,
+          "name": "DIFF-ROT",
+          "oracleSupported": 0.5531531531531532,
+          "support": 275
+        },
+        {
+          "ba": 0.47702702702702704,
+          "name": "DIFF-LAG7",
+          "oracleSupported": 0.5573573573573574,
+          "support": 262
+        },
+        {
+          "ba": 0.5082582582582583,
+          "name": "OWN-AMP",
+          "oracleSupported": 0.5621621621621622,
+          "support": 310
+        },
+        {
+          "ba": 0.5217717717717718,
+          "name": "PEER-AMP",
+          "oracleSupported": 0.5516516516516516,
+          "support": 310
+        },
+        {
+          "ba": 0.5153903903903905,
+          "matchedOracleNull": {
+            "actual": 0.5370870870870872,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5696696696696697,
+            "median": 0.5373123123123122,
+            "n": 199,
+            "q95": 0.5565315315315316,
+            "strataSizes": [
+              41,
+              139,
+              32,
+              153
+            ]
+          },
+          "name": "DIFF-AMP",
+          "oracleSupported": 0.5370870870870872,
+          "support": 292
+        },
+        {
+          "ba": 0.5465465465465466,
+          "matchedOracleNull": {
+            "actual": 0.5720720720720721,
+            "ge60": 2,
+            "geActual": 55,
+            "max": 0.6156156156156155,
+            "median": 0.5631381381381382,
+            "n": 199,
+            "q95": 0.5878378378378379,
+            "strataSizes": [
+              31,
+              149,
+              39,
+              146
+            ]
+          },
+          "name": "RES-AMP",
+          "oracleSupported": 0.5720720720720721,
+          "support": 295
+        },
+        {
+          "ba": 0.509009009009009,
+          "matchedOracleNull": {
+            "actual": 0.5387387387387388,
+            "ge60": 0,
+            "geActual": 119,
+            "max": 0.5780780780780781,
+            "median": 0.5387387387387388,
+            "n": 199,
+            "q95": 0.5561561561561561,
+            "strataSizes": [
+              125,
+              55,
+              97,
+              88
+            ]
+          },
+          "name": "FLUX-AMPMAG",
+          "oracleSupported": 0.5387387387387388,
+          "support": 143
+        },
+        {
+          "ba": 0.5342342342342342,
+          "matchedOracleNull": {
+            "actual": 0.5482732732732732,
+            "ge60": 0,
+            "geActual": 35,
+            "max": 0.5753753753753753,
+            "median": 0.5373123123123122,
+            "n": 199,
+            "q95": 0.5589339339339339,
+            "strataSizes": [
+              47,
+              133,
+              46,
+              139
+            ]
+          },
+          "name": "JOINT-AMP",
+          "oracleSupported": 0.5482732732732732,
+          "support": 272
+        },
+        {
+          "ba": 0.5011261261261262,
+          "name": "AMP-ROT",
+          "oracleSupported": 0.5382132132132131,
+          "support": 263
+        },
+        {
+          "ba": 0.5310810810810811,
+          "name": "AMP-LAG7",
+          "oracleSupported": 0.5664414414414416,
+          "support": 332
+        }
+      ]
+    },
+    {
+      "asset": "LTC",
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "scores": [
+        {
+          "ba": 0.5324547570774198,
+          "name": "LAST"
+        },
+        {
+          "ba": 0.5137193061500338,
+          "name": "COUNT"
+        },
+        {
+          "ba": 0.5273522565142299,
+          "name": "RES-Q",
+          "oracleSupported": 0.5397762258766989,
+          "support": 731
+        },
+        {
+          "ba": 0.49059097394308027,
+          "name": "OWN-FLUX",
+          "oracleSupported": 0.5409326424870466,
+          "support": 509
+        },
+        {
+          "ba": 0.5168731696328002,
+          "name": "PEER-FLUX",
+          "oracleSupported": 0.5600548171510099,
+          "support": 659
+        },
+        {
+          "ba": 0.5156266426372306,
+          "name": "DIFF-FLUX",
+          "oracleSupported": 0.551269054591875,
+          "support": 654
+        },
+        {
+          "ba": 0.535559810768191,
+          "name": "RES-FLUX",
+          "oracleSupported": 0.5535293234211909,
+          "support": 499
+        },
+        {
+          "ba": 0.5255275212134864,
+          "name": "JOINT",
+          "oracleSupported": 0.5324547570774198,
+          "support": 373
+        },
+        {
+          "ba": 0.5324547570774198,
+          "name": "SIGNED-DIFF",
+          "oracleSupported": 0.5465983329578734,
+          "support": 711
+        },
+        {
+          "ba": 0.5429826537508448,
+          "name": "DIFF-ROT",
+          "oracleSupported": 0.5429826537508449,
+          "support": 559
+        },
+        {
+          "ba": 0.5264774348577007,
+          "name": "DIFF-LAG7",
+          "oracleSupported": 0.5351881054291507,
+          "support": 542
+        },
+        {
+          "ba": 0.5497033866486446,
+          "name": "OWN-AMP",
+          "oracleSupported": 0.5497033866486446,
+          "support": 597
+        },
+        {
+          "ba": 0.5217316212360141,
+          "name": "PEER-AMP",
+          "oracleSupported": 0.5330554929788991,
+          "support": 584
+        },
+        {
+          "ba": 0.5090072839228055,
+          "matchedOracleNull": {
+            "actual": 0.5324547570774198,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5438462116092213,
+            "median": 0.5324547570774198,
+            "n": 199,
+            "q95": 0.5393519561462792,
+            "strataSizes": [
+              64,
+              322,
+              50,
+              295
+            ]
+          },
+          "name": "DIFF-AMP",
+          "oracleSupported": 0.5324547570774198,
+          "support": 617
+        },
+        {
+          "ba": 0.5122024479987985,
+          "matchedOracleNull": {
+            "actual": 0.5378688893895022,
+            "ge60": 0,
+            "geActual": 52,
+            "max": 0.5620297364271232,
+            "median": 0.5341593451978673,
+            "n": 199,
+            "q95": 0.546470676578809,
+            "strataSizes": [
+              63,
+              323,
+              85,
+              260
+            ]
+          },
+          "name": "RES-AMP",
+          "oracleSupported": 0.5378688893895022,
+          "support": 583
+        },
+        {
+          "ba": 0.5114064729293385,
+          "matchedOracleNull": {
+            "actual": 0.5476421115866937,
+            "ge60": 0,
+            "geActual": 144,
+            "max": 0.5662123601411729,
+            "median": 0.5503867237365774,
+            "n": 199,
+            "q95": 0.5613651723361117,
+            "strataSizes": [
+              273,
+              113,
+              167,
+              178
+            ]
+          },
+          "name": "FLUX-AMPMAG",
+          "oracleSupported": 0.5476421115866937,
+          "support": 291
+        },
+        {
+          "ba": 0.5216790568446347,
+          "matchedOracleNull": {
+            "actual": 0.5324547570774198,
+            "ge60": 0,
+            "geActual": 199,
+            "max": 0.5491251783434707,
+            "median": 0.5324547570774198,
+            "n": 199,
+            "q95": 0.5391905083727566,
+            "strataSizes": [
+              95,
+              291,
+              78,
+              267
+            ]
+          },
+          "name": "JOINT-AMP",
+          "oracleSupported": 0.5324547570774198,
+          "support": 558
+        },
+        {
+          "ba": 0.5439588495907486,
+          "name": "AMP-ROT",
+          "oracleSupported": 0.5537057895922505,
+          "support": 539
+        },
+        {
+          "ba": 0.5301081324622663,
+          "name": "AMP-LAG7",
+          "oracleSupported": 0.5421228504918525,
+          "support": 651
+        }
+      ]
+    }
+  ]
+}

@@ -5956,3 +5956,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 188
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_188.md),20/20 SHA et tailles (26 788 o). Oracle lexical IID83,81 vs causal49,93 : taille vocabulaire seule peut dépasser60. Refrain TRAIN504 classes scindées contre505 mélangé. Joint synthétique73,83→26,15 sous convention capteur inversée. Deux tris concordants 1 090 configurations encore ambiguës ; flot entier pour tokens partageant paquet. FIFO/LIFO filtre sans inversion à même front ; minplus alias cumul avec veto. **730 lots,60 403 évaluations/rejeux inchangés,5 781 historiques relus,2 593 restant.** Réserve fermée.
+
+
+### 30 décembre 2026 · Null d'oracle à marges LAST et soutien constants
+
+- [6 552 diagnostics/rejeux](../results/experiments/20261230_world_matched_support_oracle_null/REPORT.md), 152/152 BA/plafonds/soutiens parent, 32 plafonds réels,6 368 rotations, 16 SHA/6 561 fixtures/188 préfixes/deux runs. BTC récent quatre plafonds = LAST57,362 ; 796/796 rotations ≥ réel ; zéro BTC≥60 parmi1 592 nulls, max59,121. XRP2019 RES-AMP plafond60,339 mais BA56,086,22/199 nulls≥réel et23≥60. JOINT-AMP58,507 seul strictement >Q95 null (7/199), non transporté. 34/6 368 nulls≥60 ; zéro nouvelle stratégie. **731 lots,66 955 évaluations/rejeux (239 H1,492 autres),5 781 historiques relus,2 593 restant.** Réserve fermée.
