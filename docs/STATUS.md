@@ -5772,3 +5772,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Excursions contiguës sur résidu inter-actifs J1
 
 - [96 scores/rejeux](../results/experiments/20261230_world_residual_contiguous_excursions/REPORT.md),24/24 BA parent,72 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC récent RES-EXC55,428 vsNAT49,622 b+1,977 mais vsLAST57,362 b−3,621 (36R classe1/43D classe0), support731. RES-ORDER392 codes différents/726 support,0 décisions ; JOINT425 support/plafond57,969,réel57,362. XRP2019 plafond max libre59,638/soutenu58,658,réel54,668 b−7,217 LAST. 34/72 alias,0/72 b positives LAST/≥60,4 positives COUNT toutes alias. **696 lots,57 367 évaluations/rejeux (230 H1,466 autres),5 561 historiques relus,2 813 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 des excursions contiguës
+
+- [24 scores/rejeux](../results/experiments/20261230_h1_native_contiguous_excursions/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/6561 fixtures/364 préfixes/deux reprises. ORDER878/893 codes distincts d'EXC,1333/1335 puis1335/1335 dual,0 décisions. JOINT54,425/57,592 vsLAST54,954/57,019 (64R71D/74R67D,b−1,945/−.606 LAST), récent R31/D46 classe0 et R43/D21 classe1. 18/20 alias,0/20 b positives LAST/COUNT/≥60,plafond max libre/dual58,213. **697 lots,57 391 évaluations/rejeux (231 H1,466 autres),5 561 historiques relus,2 813 restant.** Réserve fermée.
