@@ -5572,3 +5572,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 166
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_166.md),20/20 SHA et tailles. CFNAI 51/85 intrants, clôture 4–7 jours avant embargo ; changement imputation et révision distincts. COT standard/micro inverse deux signes avec unités brutes, micro 61,325% des contrats contre3,074% de l'exposition ; Juneteenth 72H1/3J1 prématurés. Essence EIA inverse signe au changement d'échantillon ; deux dates parasites 2016 sur PDF 2021. Swaps service intégral non surprise, €STR/SOFR horloges 5–6 h distinctes ; Deribit non qualifié. **660 lots,47 445 évaluations/rejeux inchangés,5 341 rapports historiques relus,3 033 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Routeur des marges dissidentes J1
+
+- [312 scores/rejeux](../results/experiments/20261230_d1_dissent_margin_router/REPORT.md),270/270 BA parent,42 nouveaux ;250 fixtures nouvelles/116 préfixes/588 routeur/deux reprises. 34 signatures continues. Récent MAX49,049 (149R214D,b−12,660 LAST), MEAN52,082 (132R167D,b−8,706), COUNT exact LAST57,362. Codes MAX/MEAN différents 360/367 contre retard ; CAL count 353/365 dans deux cellules majorité LAST, marges produisent cellules réellement actives sans gain. MAX-SHIFT729 changements,315R414D. 2015 MEAN b+1,308 LAST mais−10,634 COUNT.7/42 b positives LAST,0 LAST+COUNT,0≥60. **661 lots,47 757 évaluations/rejeux (222 H1,439 autres),5 341 rapports historiques relus,3 033 restant.** Réserve fermée.
