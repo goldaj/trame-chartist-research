@@ -5980,3 +5980,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 189
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_189.md), 20/20 SHA et tailles (25 868 o). Sommes de paires : 5 852 fausses clôtures ; signe de l'écart restaure les gestes. Départage symétrique 2 680 divergences TRAIN ; numéraire commun nécessaire au rang ; aire non invariante. Échec précoce certifiable mais disponibilité distincte. Allocation adaptative de deux lectures 21,07 % contre 16,56 % fixe sur fixture. Écho ordinal support null 40,754 %, proche marché H1 ; deux fenêtres disjointes ne garantissent pas accord strict/indépendance. **734 lots,73 943 évaluations/rejeux inchangés,5 801 historiques relus,2 573 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Écart signé entre extrêmes opposés J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_extreme_pair_lag/REPORT.md),12/12 BA LAST/COUNT parent,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. LAGPAIR récent50,211 vs LAST57,362,153R215D,b−11,800, ROT55,140 ; quatre mots sans deux signes ; OLD aucun code différent sur TEST,REV alias exact. 6/60 positifs LAST dont3 alias,0 LAST+COUNT et0≥60. Plafond dual maximum58,505 ; LAGPAIR16 récent57,871 contre BA51,944. **735 lots,74 015 évaluations/rejeux (240 H1,495 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
