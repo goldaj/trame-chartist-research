@@ -6286,3 +6286,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Paires miroir des désaccords J1
 
 - [360 scores/rejeux](../results/experiments/20261230_gram_d1_mirror_disagreement/REPORT.md),324/324 BA parent,36 nouveaux,6 561 mots/3 240–3 240–1 944 distinctions/116 préfixes/deux reprises. SAME récent52,300 vsLAST57,362,191R227D (cl0 81R103D/cl1 110R124D),b−9,549 LAST/−4,354 COUNT/−.819 permutation49,741. OPP47,424 vs51,968 permuté,220R287D. SILENCE52,649 vs50,924, b−1,075 permutation. Max56,076 MIRROR-NONZERO-SAME-PERM 2019, cap58,601 MIRROR-SILENCE 2015, aucun transport. 6/36 b positives LAST,2 COUNT,1 deux (témoin),0 BA/cap≥60,0 alias. **790 lots,94 367 évaluations/rejeux (252 H1,538 autres),6 221 historiques relus,2 153 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Variation relative de part du corps WORLD
+
+- [424 scores/rejeux](../results/experiments/20261230_world_body_share_drift/REPORT.md),376/376 BA parent,48 nouveaux,16 SHA/25 bougies/6 561 mots/188 préfixes/deux reprises. BTC DRIFT récent57,892 vsLAST57,362 COUNT57,365,58R cl1/45D cl0,b−1,556/−2,391, +1,055 rotation53,890; cap réel57,892 support480/731, 2019 réel50,825. ALIGN56,801 et HALF56,286 sous témoins ; XRP DRIFT/ROT exact LAST aux deux fenêtres. Max58,100 %, cap62,722 XRP BODY-SHARE-HALF-ROT (réel55,000). 0/48 b positives LAST,1 COUNT,0 deux,0 BA≥60,10 alias. **791 lots,94 791 évaluations/rejeux (252 H1,539 autres),6 221 historiques relus,2 153 restant.** Réserve fermée.
