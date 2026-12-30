@@ -6298,3 +6298,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Décalage orienté mèches-corps H1
 
 - [124 scores/rejeux](../results/experiments/20261230_h1_tail_body_crosslag/REPORT.md),112/112 BA parent,12 nouveaux,16 SHA/105 bougies/6 561 mots/364 préfixes/deux reprises. 12/12 alias LAST (54,954 puis57,019), zéro R/D, b négatives COUNT8 ; support double1328–1335/1335 récent, tous caps réels exactement LAST, cap maximum témoin57,238. 0/12 b positives LAST ou COUNT,0 BA/cap≥60. **792 lots,94 915 évaluations/rejeux (253 H1,539 autres),6 241 historiques relus,2 133 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Cellules conjointes de contexte des mèches J1
+
+- [396 évaluations/rejeux](../results/experiments/20261230_d1_joint_tail_context/REPORT.md),360/360 BA parent,36 nouveaux,6 561 tests/116 préfixes/deux reprises. JOINT-TAIL-REUSE2019 54,479 97R77D b+0,0015 LAST/+0,2083 COUNT mais −2,232 rotation ; récent49,391 vsLAST57,362,142R191D (cl0 40R114D/cl1 102R77D),b−11,655/−6,546/+2,161 rotation. Support double264/731 vs731 marginal, cap59,819. 3/36 b positives LAST,2 COUNT,1 deux isolé,0 BA/cap≥60,0 alias. **793 lots,95 311 évaluations/rejeux (253 H1,540 autres),6 241 historiques relus,2 133 restant.** Réserve fermée.
