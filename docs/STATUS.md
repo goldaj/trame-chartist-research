@@ -6210,3 +6210,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport de HALF-RES-PEER, diagnostic WORLD
 
 - [48 scores/rejeux](../results/experiments/20261230_world_half_res_transport_decomposition/REPORT.md),24/24 BA parent,24 sous-scores annuels, zéro nouveau modèle,16 SHA/512 fixtures/188 préfixes/deux reprises. BTC vsLAST ΔBA +5,432→−3,989 pp, recul −9,421 partagé couverture −3,030 et qualité −6,391 (67,8 %). VsCOUNT −8,778 dont −8,387 qualité (95,5 %). 2020 53,994 et2021 52,937 tous deux sous témoins ; aucun transport ni promotion. **776 lots,90 699 évaluations/rejeux (249 H1,527 autres),6 121 rapports historiques relus,2 253 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Pont centré des désaccords (grammaire J1)
+
+- [252 scores/rejeux](../results/experiments/20261230_gram_d1_centered_disagreement_bridge/REPORT.md),216/216 BA parent,36 nouveaux,6 561 nouvelles fixtures/116 préfixes/deux reprises. DWELL récent56,804 vsLAST57,362 (159R149D, cl0 42R116D/cl1 117R33D,b−4,248), COUNT52,992 b+.639, rotation47,817 b+5,301. Les 3 vrais bras récents b positives vs rotation conjointe à contenu apparié (+4,870/+3,395/+5,301) mais sous LAST ; DWELL2019 47,265 sous rotation53,466. Max cap60,965 récent, cap HEIGHT2016 60,760 (réel54,286).10/36 b positives LAST,1 COUNT,0 deux ou BA≥60,2 cap≥60,0 alias. **777 lots,90 951 évaluations/rejeux (249 H1,528 autres),6 121 historiques relus,2 253 restant.** Réserve fermée.
