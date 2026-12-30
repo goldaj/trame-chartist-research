@@ -6152,3 +6152,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 202
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_202.md),20/20 SHA et tailles (25019 octets). Budget-volume 8 410 dates/signes modifiés, 1 473 signes opposés, oracle 98,163 % mais réel53,761 vsCUT53,807 ; bande ±1 pb conserve161/457, 343 ambiguïtés invisibles aux bouts. Relais hors émission par centrage, garde stricte 10R7D puis2R8D ; écho long39R57D puis66R69D, peg AUC0,477. **764 lots,88 907 évaluations/rejeux inchangés,6 061 historiques relus,2 313 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Franchissements des rangs transversaux WORLD
+
+- [184 scores/rejeux](../results/experiments/20261230_world_cross_section_rank_crossings/REPORT.md),136/136 BA parent,48 nouveaux,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC SWING récent52,100 vsLAST57,362,145R166D (cl0 24R131D/cl1 121R35D),b−8,893 LAST/−8,202 COUNT,ROT57,944 b−0,997 LAST. ENTER réel LAST exact, cap soutenu60,282/728 sur731, ancien cap51,932 ; près de90,3 % de la marge idéale nécessaires pour60. 12/48 alias,0 bornes positives LAST/COUNT,0 BA≥60,1 plafond≥60 non causal. **765 lots,89 091 évaluations/rejeux (246 H1,519 autres),6 061 historiques relus,2 313 restant.** Réserve fermée.
