@@ -6020,3 +6020,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 191
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_191.md),20/20 SHA et tailles (23 635 o). Contrastes de quadruples réduits à un axe + bords, 401/441 contextes croisements admettent signes opposés. Quorum disjoint 2 298 contradictions/35 100 ; aire de retour alias à 88 %. Support discret non contigu (860/6 561) ; 24 inversions de vote par duplication d'édition. Tertiles TRAIN 76,65 % vs bande73,47 pour reconstruction passée, pas prévision ; redimensionnement dynamique efface gain. **742 lots,74 503 évaluations/rejeux inchangés,5 841 historiques relus,2 533 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Null conditionnel de visibilité WORLD
+
+- [12 888 diagnostics/rejeux](../results/experiments/20261230_world_visibility_matched_null/REPORT.md),88/88 BA/soutiens/caps parent,64 caps+12 736 rotations,16 SHA/6 561 fixtures/188 préfixes/deux runs. **XRP2019 RES-VIS61,161 cap et BA ; 3/199 caps≥réel,2/199 scores gelés≥réel,15/199 caps et8/199 gelés≥60 ; XRP récent53,088 BA,110/199≥réel.** 3/64 caps et5/64 BA >Q95 descriptif,98/12 736 caps et17 scores gelés nulls≥60 ; BTC2 caps/0 gelés (max cap60,763), récent0. BTC récent RES56,731,Q95 gelé57,834,cap58,076<Q9558,223. Diagnostic postérieur, zéro stratégie. **743 lots,87 391 évaluations/rejeux (241 H1,502 autres),5 841 historiques relus,2 533 restant.** Réserve fermée.
