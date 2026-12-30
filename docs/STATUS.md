@@ -6116,3 +6116,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 200
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_200.md), 20/20 SHA et tailles (24528 octets). H.4.1 plafond calendrier T1 55,997 %, transfert cumulé 56,533 %, témoins similaires. Reset386/406 reprises →9/12 bascules, placebos égalent. Horloges décalées ±1 h renversent90,8 % signes, venue BTC change680/289 verdicts, pas de transport. Pondération séance24 h = poids heure, doublons non indépendants. Natif Kraken b+0,012 en2020,−0,217 en2021. **757 lots,88 251 évaluations/rejeux inchangés,6 021 historiques relus,2 353 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Décomposition Kendall en demi-fenêtres J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_kendall_half_contrast/REPORT.md),24/24 BA parent,48 nouveaux,6 561 fixtures/116 préfixes/deux reprises. HALF-DIFF récent50,805 vs LAST57,362,104R156D,b−9,545 LAST/−6,827 ROT malgré600 codes distincts/appui731. CROSS meilleur54,374, b+0,350 parent signé mais −5,960 LAST/−1,705 COUNT/−2,829 ROT,118R125D. Plafond dual max59,797 ABS2015 réel51,189.4/48 b posLAST,1 COUNT,0 deux ou BA/plafond dual≥60. **758 lots,88 323 évaluations/rejeux (245 H1,513 autres),6 021 historiques relus,2 353 restant.** Réserve fermée.
