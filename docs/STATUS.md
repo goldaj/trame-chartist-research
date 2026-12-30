@@ -6088,3 +6088,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Dispersion inter/intra OHLC WORLD
 
 - [88 scores/rejeux](../results/experiments/20261230_world_ohlc_temporal_variance/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/400 fixtures/188 préfixes/deux reprises. BTC récent OWN56,519 vsLAST57,362,22R classe0/33D classe1,b−2,550 LAST. GAP7 51,319 116R152D b−9,877 ; PEER-BODY54,016 b−5,892. PEER/DIFF/JOINT/retards=LAST,116/731 codes OWN/PEER distincts ; plafonds soutenus BTC récent=LAST. Max cap soutenu58,538 ETH GAP7 2019 réel55,903.46/64 alias LAST,0 posLAST,4 COUNT alias,0 BA≥60. **753 lots,87 999 évaluations/rejeux (244 H1,509 autres),5 961 historiques relus,2 413 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Concordance ordinale rendement/étendue J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_return_range_kendall/REPORT.md),12/12 BA parent,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. TAU-SIGNED récent49,912 vsLAST57,362,181R228D,b−12,161 LAST/−7,194 ROT; appui731/731. ABS51,315,2R182D classe0/167R0D classe1,b−9,208 LAST. LOC exact LAST malgré583 codes vsSIGNED. Seul cap dual≥60 CHANGE2017 61,251 réel50,687 b−7,530 LAST; récent cap LAST,réel51,144.10/60 b posLAST,2 COUNT,0 deux ou BA≥60. **754 lots,88 071 évaluations/rejeux (244 H1,510 autres),5 961 historiques relus,2 413 restant.** Réserve fermée.
