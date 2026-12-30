@@ -6226,3 +6226,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport horaire des fourchettes successives
 
 - [88 scores/rejeux](../results/experiments/20261230_h1_prior_range_event_transport/REPORT.md),76/76 BA parent,12 nouveaux,16 SHA/6 561 ternaires/525 géométries/364 préfixes/deux reprises. 6/6 réels = LAST exact54,954/57,019 ; 10/12 alias, tous double1 335/1 335,1049–1117 codes distincts SIGNED. REJECT-ROT seul change30 puis41 décisions (15R15D,13R28D), réel b+.465 face à rotation récente car dégradation témoin. Max cap58,213 REJECT récent, réel57,019.0/12 b positives LAST/COUNT ou BA/cap≥60. **779 lots,91 255 évaluations/rejeux (250 H1,529 autres),6 141 historiques relus,2 233 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 207
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_207.md), 20/20 SHA et tailles (26193 octets). Volume marginal H1 59 réparations inédites contre placebo141–171 malgré cap62,322 ; BTC/PAXG 328 strictes→40 robustes. Séjour central élimine3 sans changer frontière commune ; passage causal à début/fin fixes seulement35/916 H1 et5/141 J1 signes distincts. Aire seule6/211 vs témoin temporel, synthétique Brier .20979→.19498 et0 décision modifiée. Cap horloge58,477 sous médianes rotations58,563/58,515 ; seuil2018 sans gain transporté. **779 lots,91 255 évaluations/rejeux inchangés,6 161 historiques relus,2 213 restant.** Réserve fermée.
