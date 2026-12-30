@@ -5640,3 +5640,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Composantes connexes d'intervalles J1
 
 - [486 scores/rejeux](../results/experiments/20261230_d1_interval_component_grammar/REPORT.md),420/420 BA parent,66 nouveaux,1296 quadruplets/fenêtre/924 préfixes/deux reprises. Tous ranges complets une composante sur MONITOR (2 clés LAST). COMP-JOINT récent47,830%,133R212D,b−13,539 LAST/−8,044 COUNT,690/731 supportées,10 cellules,oracle libre57,555/support57,362. COMP-JOINT-REV exactement mêmes décisions dans six fenêtres. Max oracle libre59,270 (retard),support59,068. 11/66 bornes LAST positives,0 LAST+COUNT et≥60. **671 lots,51 379 évaluations/rejeux (224 H1,447 autres),5 401 rapports historiques relus,2 973 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Budget de changements par cellule J1
+
+- [612 évaluations diagnostiques/rejeux](../results/experiments/20261230_d1_cell_switch_budget_oracle/REPORT.md),12/12 BA parent,600 plafonds/rotations distincts,442 fixtures exhaustives,2 replays. BTC récent COUNT8 support687/731, libre57,362→60,478 (4)→62,644 (8), ancré CAL49,484→57,251→60,322. COMPACT support608/731 et8 cellules, libre58,039→60,036 (2)→63,459 (8), ancré51,800→59,332 (4)→62,470 (8). 39/48 rotations ancrées à8 dépassent 60%,20 ≥ vrais labels ; 2019 quatre rotations COMPACT supérieures. Plafond a posteriori, pas stratégie ; prochain déclencheur causal sans dates oracle. **672 lots,51 991 évaluations/rejeux (224 H1,448 autres),5 401 rapports historiques relus,2 973 restant.** Réserve fermée.
