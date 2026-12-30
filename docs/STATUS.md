@@ -5744,3 +5744,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 176
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_176.md),20/20 SHA et tailles. H.4.1 oracle43 erreurs56,851 ; TRAIN demi-journées+151% sans gain ; records même budget ancien reste sous2016 ; certificat5/7 bascules hors support ; CUT365 tokens non nuls zéro décisions ; premiers passages inversés et renouvellement joint non dominés ; ETH juin2019 27/30 valides contre28 par simple présence, aucune qualif inter-route. **690 lots,56 889 évaluations/rejeux inchangés,5 541 historiques relus,2 833 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 natif de semi-variation signée
+
+- [24 scores/rejeux](../results/experiments/20261230_h1_native_signed_semivariance/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/1875 fixtures/364 préfixes/deux reprises.14/20 exact LAST. Q-COUNT55,525/56,601 (20R14D/9R15D,b−.119/−.874 LAST),Q-HALF55,375/56,235 (60R56D/52R63D,b−.775/−2,154 LAST). Max réel B57,119,plafond libre/dual max Q-HALF58,597,0/20 b positives LAST/≥60. **691 lots,56 913 évaluations/rejeux (229 H1,462 autres),5 541 historiques relus,2 833 restant.** Réserve fermée.
