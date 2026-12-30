@@ -5920,3 +5920,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport WORLD du flux de rang frontal
 
 - [88 scores/rejeux](../results/experiments/20261230_world_rank_boundary_flux/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC OWN-FLUX récent exact LAST57,362 sur447 support, DIFF-FLUX55,195,b−4,651 LAST,70R73D entièrement opposés par classe,641 support, cap soutenu LAST. JOINT54,702,240 support, cap LAST ; DIFF-LAG7 cap57,650, réel54,801. ETH2019 JOINT cap libre62,810/soutenu61,350 (219/365), réel58,360 ; XRP2019 RES-FLUX cap60,264/BA53,205. 4/64 alias,0 positifs LAST/≥60,3 COUNT,0 les deux. **724 lots,59 571 évaluations/rejeux (237 H1,487 autres),5 721 historiques relus,2 653 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Retour causal du label sur flux de rang J1
+
+- [216 scores/rejeux](../results/experiments/20261230_d1_rank_boundary_online_feedback/REPORT.md),72/72 BA parent,144 modes,19 683 fixtures/116 préfixes/120 coupes+perturbations/deux reprises. JOINT ROLL180 récent56,038 vs gel50,645,b+1,050 propre,191R151D,473/731 support ; vs LAST57,362 b−4,150 et COUNT b−.607 ; retard55,661,b+.957 propre gel. ABS-PAIR EXPAND2019 54,345,b+.197/+.038 LAST/COUNT mais−1,180 propre gel. 13/108 actualisés positifs gel,1/108 positifs LAST+COUNT,0/108 trois,0/144≥60. **725 lots,59 787 évaluations/rejeux (237 H1,488 autres),5 721 historiques relus,2 653 restant.** Réserve fermée.
