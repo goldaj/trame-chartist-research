@@ -6148,3 +6148,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Déplacement ordinal prix-volume H1
 
 - [36 scores/rejeux](../results/experiments/20261230_h1_volume_rank_displacement/REPORT.md),20/20 BA parent,16 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. RANGE-L2 54,626 puis56,297 vsLAST54,954/57,019,13R16D puis14R23D (R classe0/D classe1),b−1,108/−1,425 LAST,−1,479/−1,437 COUNT ; 1329/1322 double appui. 14/16 LAST exact ; maximum plafond double appui récent57,335 RANGE-L1 réel57,019. 0/16 bornes positives LAST ou COUNT,0 BA/plafond≥60. **764 lots,88 907 évaluations/rejeux (246 H1,518 autres),6 041 historiques relus,2 333 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 202
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_202.md),20/20 SHA et tailles (25019 octets). Budget-volume 8 410 dates/signes modifiés, 1 473 signes opposés, oracle 98,163 % mais réel53,761 vsCUT53,807 ; bande ±1 pb conserve161/457, 343 ambiguïtés invisibles aux bouts. Relais hors émission par centrage, garde stricte 10R7D puis2R8D ; écho long39R57D puis66R69D, peg AUC0,477. **764 lots,88 907 évaluations/rejeux inchangés,6 061 historiques relus,2 313 restant.** Réserve fermée.
