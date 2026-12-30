@@ -5540,3 +5540,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Amplitude relative des pairs WORLD
 
 - [840 scores/rejeux](../results/experiments/20261230_world_peer_relative_span/REPORT.md),776/776 BA parent,64 nouveaux ;16 SHA/6 666 fixtures/188 préfixes/deux reprises identiques. BTC récent SPAN-RANK57,368 vsLAST57,362,b−2,296 ; rotation57,920. XRP SPAN-RANK58,219 abs55,206,b+.797 COUNT/+1,863 BODY/+.588 VOL/+.396 WICK/+.196 rotation/+1,734 retard mais−.518 LAST ; 2019 57,572 b−3,257 LAST. 0/64 b positives LAST,0/64 LAST+COUNT,0≥60. **655 lots,46 259 évaluations/rejeux (220 H1,435 autres),5 301 rapports historiques relus,3 073 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transfert étendue-volume H1
+
+- [148 scores/rejeux](../results/experiments/20261230_h1_native_relative_range_volume/REPORT.md),132/132 BA parent,16 nouveaux ;16 SHA/19 842 nouvelles fixtures/364 préfixes/deux reprises identiques. **16/16 vecteurs exactement LAST**, 54,954% et57,019%, zéro décision sur2 670 heures par bras, malgré921/1 335 codes diff retard dans chacun des deux lots ; zéro cellule MONITOR inédite. J1 DIFF avait136 bascules ; aucune ici. 0/16 b positives LAST,0≥60. **656 lots,46 407 évaluations/rejeux (221 H1,435 autres),5 301 rapports historiques relus,3 073 restant.** Réserve fermée.
