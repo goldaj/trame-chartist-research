@@ -5592,3 +5592,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Couverture de Hamming des signatures J1
 
 - [366 scores/rejeux](../results/experiments/20261230_d1_hamming_signature_cover/REPORT.md),312/312 BA parent,54 nouveaux ;72 fixtures/756 préfixes/deux reprises. HAM16 récent57,867%,b−1,544 LAST,+1,650 COUNT,+4,407 retard,+5,936 shift (59R46D, tout0→1). 635/731 couvertes,1 inconnue CAL,728 origines mixtes. **Score = plafond oracle restreint57,867%; libre59,028% <60**. HAM4/8 plafonds libres57,564/57,362 ; 2019 HAM16 52,733,b−2,187 LAST. 7/54 b positives LAST,0/54 LAST+COUNT,0/54≥60. **663 lots,48 489 évaluations/rejeux (222 H1,441 autres),5 341 rapports historiques relus,3 033 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 167
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_167.md),20/20 SHA et tailles. €STR/SOFR : Pâques SOFR18h avant, octobre €STR30h avant ; Juneteenth Board fermé mais NY Fed ouverte. SEP détails risques +21j, FR2004 même24 déclarants mais1 changé, dernière semaine 2021 publication2022 exclue. Swaps part courte+23,59 points malgré stock−0,446%, FIMA reverse repo non usage ; COMEX niveaux raccordés. KCFSI contributions opposées/net proche zéro, Kp archive révisée possible. Kraken 4/6 minutes de tokens différentes,0/1 sur23 mots H1 sans dépassement cutoff ; PostTrade20/20 champs égaux ≠ latence nulle. **663 lots,48 489 évaluations/rejeux inchangés,5 361 rapports historiques relus,3 013 restant.** Réserve fermée.
