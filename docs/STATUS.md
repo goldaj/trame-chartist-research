@@ -6104,3 +6104,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Concordance ordinale volume relatif WORLD
 
 - [88 scores/rejeux](../results/experiments/20261230_world_peer_volume_kendall/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC récent OWN55,465 vsLAST57,362,20R classe0/39D classe1,b−3,122 ; PEER/ABS-PEER/MARKET=LAST,371/731 codes OWN/PEER distincts. RES51,855,b−8,855,DELTA52,159,44R classe1/94D classe0,b−7,646. Cap soutenu BTC récent=LAST; max XRP ABS2019 59,110 réel54,940.16/64 alias LAST,0 posLAST,1 COUNT alias,0 BA≥60. **756 lots,88 231 évaluations/rejeux (244 H1,512 autres),5 981 historiques relus,2 393 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 199
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_199.md),20/20 SHA et tailles. Arbre 2 438 désaccords fortes marges/1 155R1 283D ; rang168h dérive8,58→0,32 pp mais Jaccard37–41 %, 6/8 bascules. Premier passage2021 b+0,030 mais2019 b−0,460 ; factorisation73 décisions, sous CUT. Grille fragile cap59,065 et erreurs sous null médian. Taux réels960 heures/40 éditions, H4.1 faux jeudi120 heures prématurées,59 erreurs inadmissibles. **756 lots,88 231 évaluations/rejeux inchangés,6 001 historiques relus,2 373 restant.** Réserve fermée.
