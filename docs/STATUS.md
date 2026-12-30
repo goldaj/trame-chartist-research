@@ -5880,3 +5880,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Flèche binaire d'ordre quatre, J1
 
 - [60 scores/rejeux](../results/experiments/20261230_d1_tetragram_boundary_arrow/REPORT.md),12/12 BA parent,48 nouveaux,4096 fixtures/116 préfixes/deux reprises. 816 mots synthétiques non nuls malgré bords nuls ; ARROW4 récent55,689 vsBOUND3 51,269,b+1,098 mais−4,301 LAST/−.955 COUNT,89R99D,731 dual,cap57,441. B4 56,390 b+1,465 BOUND3 mais−3,784 LAST/−.092 COUNT. JOINT721 codes distincts,673 dual,54,077,b−6,093 LAST,cap58,425. Max libre59,247 JOINT2015/dual59,181 ROT2015. REV alias6/6,6/48 positifs LAST sousCOUNT,0 COUNT/≥60. **716 lots,58 959 évaluations/rejeux (235 H1,481 autres),5 681 historiques relus,2 693 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 de la flèche binaire d'ordre quatre
+
+- [20 scores/rejeux](../results/experiments/20261230_h1_native_tetragram_boundary_arrow/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/4096 fixtures/364 préfixes/deux reprises. 16/16 alias LAST54,954/57,019, tous supports dual1335/1335. ARROW4 761/733 codes distincts BOUND3 ; JOINT1316/1317, zéro décision. Plafond JOINT55,373/57,619 ; BOUND3 exactement LAST.0/16 positifs LAST/COUNT/≥60. **717 lots,58 979 évaluations/rejeux (236 H1,481 autres),5 681 historiques relus,2 693 restant.** Réserve fermée.
