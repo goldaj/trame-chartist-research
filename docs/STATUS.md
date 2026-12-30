@@ -6060,3 +6060,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 du rang ordinal inter-moitiés
 
 - [24 scores/rejeux](../results/experiments/20261230_h1_cross_half_ordinal/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. CROSS-SIGNED54,115/56,371 vsLAST54,954/57,019,33R48D puis34R44D (classe1 réparations/classe0 dégâts),b−1,895/−1,683 LAST. 18/20 alias LAST,LOC809/838 codes distincts mais zéro bascule. Plafond dual55,947/57,404 ;0/20 bornes positives LAST/COUNT/BA≥60. **748 lots,87 671 évaluations/rejeux (243 H1,505 autres),5 921 historiques relus,2 453 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Diversité des triplets ordinaux GRAM J1
+
+- [72 scores/rejeux](../results/experiments/20261230_gram_d1_ordinal_triplet_diversity/REPORT.md),12/12 BA parent,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. ORD-DIVERSE récent50,564 vsLAST57,362,107R classe0/182D classe1,b−10,007 LAST. Ord-Change57,334,5R6D,b−.926 LAST/+1,208 COUNT,378 codes distincts,cap égal LAST. Maximum dual57,653 témoin REPEAT-LAG7 réel54,775. 10/60 b posLAST,2 COUNT,0 deux ou BA≥60. **749 lots,87 743 évaluations/rejeux (243 H1,506 autres),5 921 historiques relus,2 453 restant.** Réserve fermée.
