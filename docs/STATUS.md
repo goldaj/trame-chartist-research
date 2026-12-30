@@ -5900,3 +5900,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Renouvellement causal des trois amplitudes extrêmes J1
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_extreme_basket_turnover/REPORT.md),24/24 BA parent,48 nouveaux,19683 fixtures/9 rotations distinctes/116 préfixes/deux reprises. 14 616/19 683 départages PAIR diffèrent synthétiquement,0/2557 marché. 422/731 renouvellements récents ; PAIR55,780 b−4,130 LAST/−0,075 COUNT8,64R68D (classe0 9R53D/classe1 55R15D),678 dual,cap LAST57,362. JOINT52,355 cap dual57,497 ; MODE2019 55,221 positif deux témoins mais récent54,356 sousLAST. 2/48 posLAST,3 COUNT,1 les deux,0≥60 ; max BA56,199 ROT2017, cap dual59,815 JOINT2019, libre60,844. **720 lots,59 199 évaluations/rejeux (236 H1,484 autres),5 701 historiques relus,2 673 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 du renouvellement du panier top3
+
+- [20 scores/rejeux](../results/experiments/20261230_h1_native_extreme_basket_turnover/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/19683 fixtures+9 rotations/364 préfixes/deux reprises. 788/804 renouvellements sur1335, 0/2670 diff PAIR/OLD, 16/16 alias LAST54,954/57,019 ; tous dual1335/1335. Plafond JOINT55,330/57,829,0 décision modifiée. 0/16 positifs LAST/COUNT/≥60. **721 lots,59 219 évaluations/rejeux (237 H1,484 autres),5 701 historiques relus,2 673 restant.** Réserve fermée.
