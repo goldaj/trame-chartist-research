@@ -227,9 +227,9 @@ def scores(q,t,s,h,z,zz,i,g):
     extra=[5*l+shockbin(j,v) for j in range(3) for v in (sr[j],st[j])]
     ol=list(zz[g,i-7:i+1,3]);orr=list(zz[g,i-7:i+1,4]);pl=[med(zz[:,:,3],j) for j in range(i-7,i+1)];pr=[med(zz[:,:,4],j) for j in range(i-7,i+1)]
     real=locstats(ol,orr,pl,pr);rot=locstats(ol,orr,pl[1:]+pl[:1],pr[1:]+pr[:1]);new=[local(x) for j in range(3) for x in (real[j],rot[j])]
-    own=[zz[g,k,3]-zz[g,k-1,3] for k in range(i-7,i+1)]
-    peer=[sorted(zz[j,k,3]-zz[j,k-1,3] for j in ps)[1] for k in range(i-7,i+1)]
-    dr=drift(own,peer);dt=drift(own,peer[1:]+peer[:1]);drnew=[local(x) for j in range(3) for x in (dr[j],dt[j])]
+    ownlocdrift=[zz[g,k,3]-zz[g,k-1,3] for k in range(i-7,i+1)]
+    peerlocdrift=[sorted(zz[j,k,3]-zz[j,k-1,3] for j in ps)[1] for k in range(i-7,i+1)]
+    dr=drift(ownlocdrift,peerlocdrift);dt=drift(ownlocdrift,peerlocdrift[1:]+peerlocdrift[:1]);drnew=[local(x) for j in range(3) for x in (dr[j],dt[j])]
     return [l,4*l+sum(q[k,i]>0 for k in ps),4*l+bucket(*mass(r,2)),c(tau(v,a)),c(tau(v,b)),f(v,b),f(v,a),f(v,b[1:]+b[:1]),f(v,b7),f(r,b),c(tau(v,b)-tau(v[:4],b[:4])-tau(v[4:],b[4:])),c(tau(x,y)),c(tau(x,yrot)),c(tau(x,ylag)),local(adj(x,y)),local(adj(x,yrot)),c(tau(v,own)),*(local(z) for z in [swing(x,y)[0],swing(x,yrot)[0],swing(x,y)[1],swing(x,yrot)[1],swing(x,y)[2],swing(x,yrot)[2]]),*extra,*new,*drnew]
 def turn_fixtures():
     n=0
