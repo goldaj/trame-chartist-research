@@ -6028,3 +6028,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 192
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_192.md), 20/20 SHA et tailles (24 551 o). 8 332 émissions d'aire perdent le seuil terminal ; fusion compressée exacte mais date ambiguë dans 54/149 groupes ; 8 238 clôtures changent avec véto local. Les deux signes et le net favorisent des cibles distinctes. À deux lectures, DP n'améliore pas la certification des traversées ; 60,27 % de certification globale à ±6 mais zéro vraie traversée. Trois lectures adaptatives donnent seulement 49 retours vrais supplémentaires devant l'alternance fixe. **743 lots,87 391 évaluations/rejeux inchangés,5 861 historiques relus,2 513 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rang de localisation de clôture H1 à horloge appariée
+
+- [24 scores/rejeux](../results/experiments/20261230_h1_clock_close_location/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/81 fixtures/364 préfixes/deux reprises. Tous exact LAST54,954/57,019, double support1335/1335 partout. LOC24/LOC1 707/701 codes distincts mais zéro bascule. Plafond dual max56,354 LOC25 puis57,868 LOC24,0/20 bornes positives LAST/COUNT/BA≥60. **744 lots,87 415 évaluations/rejeux (242 H1,502 autres),5 861 historiques relus,2 513 restant.** Réserve fermée.
