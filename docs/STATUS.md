@@ -6040,3 +6040,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport J1 du rang de localisation à jour apparié
 
 - [72 scores/rejeux](../results/experiments/20261230_d1_weekday_close_location/REPORT.md),12/12 BA parent,60 nouveaux,81 fixtures/116 préfixes/deux runs. LOC7 récent54,441 vsLAST57,362,81R90D (classe0 9R82D/classe1 72R8D),b−5,736 LAST/−2,097 COUNT. WICK7 56,127 b−4,829 LAST/−0,324 COUNT. LOC6 placebo2019 57,169 b+2,359/+2,081 LAST/COUNT puis52,980. **LOC7-LAG7 2019 plafond61,444, réel47,584** ; cap récent max58,296.6/60 b posLAST,1 deux (placebo),0 BA≥60. **745 lots,87 487 évaluations/rejeux (242 H1,503 autres),5 881 historiques relus,2 493 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rang ordinal traversant les deux moitiés GRAM J1
+
+- [72 scores/rejeux](../results/experiments/20261230_gram_d1_cross_half_ordinal/REPORT.md),12/12 BA parent,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. CROSS-SIGNED récent53,023 vsLAST57,362,138R162D (classe0 46R100D/classe1 92R62D),b−7,725 LAST/−3,424 COUNT. REV permutation bijective des étiquettes,623/731 codes différents mais 0 décision changée dans les six fenêtres. LAG7 seul deux bornes positives en2019 (57,618,b+2,076/+3,134) puis51,681. INTERLEAVED 2015 cap60,314 réel44,296,365/365 dual. 0/60 BA≥60. **746 lots,87 559 évaluations/rejeux (242 H1,504 autres),5 881 historiques relus,2 493 restant.** Réserve fermée.
