@@ -6128,3 +6128,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rythme local de concordance prix-volume GRAM
 
 - [108 scores/rejeux](../results/experiments/20261230_gram_d1_adjacent_volume_rhythm/REPORT.md),72/72 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. RUN récent55,872 vsLAST57,362,71R77D (classe0 21R51D/classe1 50R26D),b−4,037 LAST/−0,438 COUNT,692/731 double appui. ADJ51,874 vsROT53,483 ; REPEAT50,440 vsROT53,348. Maximum BA et plafond dual RUN-ROT2018 57,461/58,984 %, récent cap58,177 REPEAT réel50,440.3/36 bornes positives LAST,1 COUNT,0 deux ou BA/plafond≥60. **760 lots,88 519 évaluations/rejeux (245 H1,515 autres),6 021 historiques relus,2 353 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rang transversal variations de volume WORLD
+
+- [136 scores/rejeux](../results/experiments/20261230_world_cross_section_volume_rank/REPORT.md),88/88 BA parent,48 nouveaux,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC XSEC récent55,581 vsLAST57,362,42R classe1/47D classe0,b−3,990 LAST/−4,515 COUNT,613/731 appui,cap58,943. ADJ55,674 vsROT56,418,49R classe0/72D classe1. OWN-CHANGE ancien53,662 puis54,203. XRP2019 OWN-CHANGE cap60,513 mais réel49,917,b−11,431 LAST. Max BA58,100 XRP ROT alias LAST.6/48 alias,0 b posLAST,1 COUNT alias,0 deux ou BA≥60. **761 lots,88 655 évaluations/rejeux (245 H1,516 autres),6 021 historiques relus,2 353 restant.** Réserve fermée.
