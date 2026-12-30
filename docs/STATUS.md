@@ -5852,3 +5852,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Projection du marché de pairs antérieure au token WORLD
 
 - [88 scores/rejeux](../results/experiments/20261230_world_antecedent_market_projection/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC BETA-Q récent246 codes différents/731 support,52,444 vsLAST57,362,143R172D,b−8,670 ; AFF-Q52,088,b−9,604. BETA-CAT489 codes différents,657 support,alias LAST. JOINT700 codes,657 support,53,243,b−7,757,cap libre58,110/soutenu57,362. Tous plafonds soutenus BTC récent égaux LAST. Max cap58,635 XRP ROT2019,alias LAST.18/64 alias,0 positifs LAST/≥60,1 COUNT alias. **711 lots,58 551 évaluations/rejeux (234 H1,477 autres),5 641 historiques relus,2 733 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 182
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_182.md),20/20 SHA et tailles. Marge±2 points poids erreurs21,10 vs22,20 placebo, oracle masque65,327 vs menu60,572 ; volume fixe53,545 sous TWIN55,698 ; les courbes certifiées plafonnent56,039. Triangle court exact directions, VWAP boosting Brier améliore BA baisse ; horloges FX/WEI/Cboe montrent groupes de publication et faux supports ; zéro/absence/fermeture/réévaluation distincts sur fixtures. **711 lots,58 551 évaluations/rejeux inchangés,5 661 historiques relus,2 713 restant.** Réserve fermée.
