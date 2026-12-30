@@ -5652,3 +5652,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 170
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_170.md),20/20 SHA et tailles. TIC signe prose/table écart121,8 Md$, révision juillet retard768h. BTS amplitude bascule1% sans changement signe ; WTI prix négatif inverse rendement. WASDE annulation59j et WEI stade d'édition distinct, TWIP dates par champ. J1 oracle catégorie amplitude future50,441/49,570% sous TWIN, experts1034 désaccords, 900/1826 activations vs25% CAL. Mi-activité aucune inversion sur365, triplets26 décisions distinctes sans gain. **673 lots,52 357 évaluations/rejeux inchangés,5 421 historiques relus,2 953 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Retour causal multi-actifs par date
+
+- [480 scores/rejeux](../results/experiments/20261230_world_rolling_date_feedback/REPORT.md), 96/96 BA parent, 384 nouveaux, 16 SHA,64 fixtures/4 608 préfixes décisionnels et deux reprises. BTC COUNT natif 56,182% (555/731), pool 53,967% (671/731) ; SPAN pool 2019 54,494% (38R26D,b+.758 LAST/−.364 COUNT) mais 2020–21 54,999%,36R55D,b−3.821 LAST. Maximum ONLINE XRP 2019 58,100%, zéro changement LAST ; maximum global ETH SHIFT59,088%. 14/384 positives LAST,2 LAST+COUNT (SHIFT et gelé),0 vrai ONLINE LAST+COUNT/≥60. **674 lots,52 837 évaluations/rejeux (225 H1,449 autres),5 421 historiques relus,2 953 restant.** Réserve fermée.
