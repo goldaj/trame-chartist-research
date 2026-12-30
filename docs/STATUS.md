@@ -6206,3 +6206,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 205
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_205.md),20/20 SHA et tailles (22679 octets). Q4 27 orientations précoces (0,154%) mais107→69 total ; quorum111 bascules61R50D b−.123, mémoire672h ne change20/31 des147/173 occasions, TIC3 éditions cap57,266 même avec1 612h. Triangle fin confirmé52,005 vs témoin52,757 ; routeur Brier améliore perte mais BA non transportée. Horloge déplacée51,316 contre vraie51,041 et CUT53,808. **775 lots,90 651 évaluations/rejeux inchangés,6 121 historiques relus,2 253 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport de HALF-RES-PEER, diagnostic WORLD
+
+- [48 scores/rejeux](../results/experiments/20261230_world_half_res_transport_decomposition/REPORT.md),24/24 BA parent,24 sous-scores annuels, zéro nouveau modèle,16 SHA/512 fixtures/188 préfixes/deux reprises. BTC vsLAST ΔBA +5,432→−3,989 pp, recul −9,421 partagé couverture −3,030 et qualité −6,391 (67,8 %). VsCOUNT −8,778 dont −8,387 qualité (95,5 %). 2020 53,994 et2021 52,937 tous deux sous témoins ; aucun transport ni promotion. **776 lots,90 699 évaluations/rejeux (249 H1,527 autres),6 121 rapports historiques relus,2 253 restant.** Réserve fermée.
