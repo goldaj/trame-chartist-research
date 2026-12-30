@@ -5716,3 +5716,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Prior causal en transport inter-actifs
 
 - [424 évaluations/rejeux](../results/experiments/20261230_world_covariate_prior_shift/REPORT.md),264/264 BA parents,32/32 STATIC,160 nouveaux,16 SHA/896 fixtures/640 préfixes,2 reprises. BTC COUNT-MATCH-ONLINE90 récent57,561% vs STATIC50,917,272 changements148R124D b+4,058 STATIC ; mais3R2D b−.244 LAST,−1,769 COUNT. 2019 51,636 b−.263 LAST. Prior estimé48,489 vs réel54,446. SPAN-MATCH retrouve LAST, max58,100 XRP2019 alias LAST.0/160 positives LAST/≥60. **686 lots,56 381 évaluations/rejeux (228 H1,458 autres),5 481 historiques relus,2 893 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 174
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_174.md), 20/20 SHA et tailles. Ajout de juillet fait 60,064→57,595 % à modèle et anciennes sorties gelés ; taux de réparations du témoin somme 72,06→33,33 % même composition ; vote dominant réduit au signe du second ; ancre mobile 57 émissions propres mais zéro changement de décision. Demi-journées marginalisées +1,567 pp face au modèle binaire, sous TWIN ; premier passage +1,305 pp 2020–21, non transféré en 2019. **686 lots,56 381 évaluations/rejeux inchangés,5 501 historiques relus,2 873 restant.** Réserve fermée.
