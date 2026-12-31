@@ -6830,3 +6830,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 256
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_256.md) : **oracle compact H1 76,50 % → porte oracle58,05 → causal53,27, seulement374/1992 réparations couvertes ; précision brute47,34≈47,38 menu.** CENSOR cible50% bonnes, tolère12,31% mauvaises récent. Brier J1 stable positif, bascules peuvent dégrader (ordinal2021 15R35D). OI, calendrier, dépendance temporelle. **872 lots,107 955 évaluations/rejeux (275 H1,597 autres),7 141 historiques relus,1 233 restant.** Réserve fermée, aucun nouveau backtest.
+
+
+### 31 décembre 2026 · H+1 : mélange adaptatif amplitude
+
+- [16 scores](../results/experiments/20261231_h1_amplitude_adaptive_mixture/REPORT.md),8/8 parents,8 nouveaux. 8/8 mélanges Brier positifs vs FREQ,0/8 vs CTX,0/4 HEDGE vs MIX. Récent2160 MIX .155278 vs FREQ .159267 (−2,50%,b+.002312),CTX .156080 (b−.000777), conjoint17,603% vs17,079/16,629 sans borne exact. Direction fixe. **873 lots,107 971 évaluations/rejeux (276 H1,597 autres),7 141 historiques relus,1 233 restant.** Réserve fermée.
