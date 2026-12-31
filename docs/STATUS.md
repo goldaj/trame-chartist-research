@@ -6634,3 +6634,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 243
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_243.md) : routeur synthétique utile blocs32 mais pas2, délai d'adaptation et témoin stationnaire ; seuil incluant cible59,08→74,68% invalide ; récence43,16% nul vs43,12% H1, masque exact et coûts joints, dates extrêmes vs signatures, budget erreur par classe. **843 lots,104 147 évaluations/rejeux (266 H1,577 autres),6 881 historiques relus,1 493 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · H+1 : budget du décodeur des relations
+
+- [22 évaluations/rejeux](../results/experiments/20261231_h1_interval_decoder_budget/REPORT.md),8/8 témoins exacts,14 autres. JOINT=PERM-JOINT sur2670 décisions,16/25 mots chaque lot,1330/1335 support double,cap57,360→58,666 ; récent55,023 vsLAST57,019,93R122D,b−3,638. Les deux scalaires et LINEAR-LAST alias LAST ; CROSS56,890 vsRAW56,404,b−.190,17R11D,toujours sous LAST.0/14 b pos comparateurs,0 BA≥60. **844 lots,104 169 évaluations/rejeux (267 H1,577 autres),6 881 historiques relus,1 493 restant.** Réserve fermée.
