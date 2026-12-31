@@ -6424,3 +6424,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Audit probabiliste du bloc terminal H1
 
 - [20 rejeux diagnostiques](../research/glass_ceiling/20261231_h1_terminal_run_probability/REPORT.md),20/20 BA exactes et aucun nouveau classifieur. 12/12 scores alias LAST malgré toutes les probabilités changées,6/6 réelles sans désaccord direction CAL. Aucun gain de Brier/logloss borne positive vsLAST/COUNT ; seule rotation EXCESS gagne contre réel première fenêtre sans transport. SLOPE déplacement moyen3,479/3,512 points, Brier gain+.385/−.171 ×10⁻³,b−1.501/−1.745. 364 préfixes,deux reprises. **812 lots,101 639 évaluations/rejeux (259 H1,553 autres),6 481 historiques relus,1 893 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Apprentissage préquentiel, migration ordinale J1
+
+- [72 évaluations/rejeux](../results/experiments/20261231_d1_prequential_ordinal_migration/REPORT.md),24/24 statiques exactes,48 nouvelles politiques,0 nouvel alphabet ; 116 préfixes+48 tests label/préfixe,2 reprises. ORIGIN-OPEN récent47,951→54,877 EXPAND/55,208 ROLL,b+2,851/+2,847 vs propre gel mais−3,648/−3,917 LAST57,362. CLOSE-ROLL2019 57,022,62R40D vsLAST-ROLL,b+2,715/+1,650 vs témoins en ligne ; récent53,103,b−5,593/−2,054. 6/48 b positive vs propre statique,1 conjointe vs témoins online,0 vs statiques,0 BA≥60. Effet initial CAL non isolé. **813 lots,101 711 évaluations/rejeux (259 H1,554 autres),6 481 historiques relus,1 893 restant.** Réserve fermée.
