@@ -1,0 +1,9 @@
+# Monde J+1 — Transfert du routeur pondéré sur désaccord local / pairs
+
+Hypothèse : la porte de correction du [pilote BTC J1](../20261231_d1_disagreement_weighted_bound/PROTOCOL.md), qui n'a pas transporté son gain, pourrait se comporter autrement avec un candidat qui ajoute le signe des pairs contemporains. Test de transfert sans ajustement du routeur : les informations de COUNT sont différentes de COUNT8 local ; même méthode, pas la même grammaire.
+
+- BTC, ETH, XRP, LTC Bitstamp USD, 16 archives qualifiées 2018–2021, empreintes et contrôles exacts mêmes que le pilote multi-actifs de variance. Clôtures journalières UTC nominales seulement, aucune certitude d'heure de réception effective ; aucune réserve 2022–26.
+- TRAIN 148 jours avant juillet 2018 (après recul), CAL 184 jours juil–déc 2018, deux fenêtres DEV 2019 et 2020–21. LAST et COUNT (signe propre + nombre de trois pairs en hausse) fixés TRAIN, par actif. Les fenêtres repartent de CAL sans apprentissage de l'autre. 
+- Identiques au protocole J1 : poids de correction classe vraie estimé TRAIN puis normalisé, file de 32 désaccords résolus par décision LAST et file globale de 32. CAL initialise. 8 bras LAST, COUNT, CAL-PICK, SIDE32, GLOBAL32, SHRINK32 (8 pseudo-observations globales), BOUND32 (support≥5, marge sqrt(2 log(10)/n)), BOUND32-LAG (retard d'un événement par côté). Marge descriptive, non garantie sous dépendance.
+- 4 actifs × 2 fenêtres × 8 bras = 64 scores dont 16 témoins attendus exacts ; 48 nouveaux. BA appariée, blocs30 1000 tirages, graine NumPy 20261229+2*g+j, réparations/dommages, comparaisons aux témoins et routeurs. Contrôles de préfixe et mutation réponse, deux replays CPU mono-thread ≤60s chacun. Aucun score par date, prix ou poids diffusé.
+- Pas de promotion sur les fenêtres historiques examinées. Aucune réserve, pas de changement ultérieur de seuil ou sélection de sous-groupe. Comparer les actifs séparément, ne pas traiter comme indépendants.
