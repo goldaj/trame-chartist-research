@@ -49,3 +49,5 @@
 - Sur 36 nouveaux scores : 6 bornes positives LAST, 4 COUNT8, 1 simultanément (placebo), 6 alias LAST, aucun score ≥60 %, un cap double ≥60 %, aucun récent. Aucun gain transporté, aucune promotion. Distinction : appui TRAIN/CAL presque complet n'est pas preuve que les changements de direction soient fiables ; aucun coût d'exécution ou rendement financier déduit.
 
 Rejouer `node run.js FICHIER_D1_BORNE_2012_2021.csv` avec les 3654 lignes épinglées ; empreinte contrôlée à l'entrée. Aucun prix, vecteur individuel ni poids publié.
+
+**Contre-audit du support** — [Diagnostic de conflit ordinal](../../../research/glass_ceiling/20261231_prior_close_conflict_support/REPORT.md) : zéro conflit réel sur toutes les partitions, rotation crée 1 949 termes conflictuels (mots DEV recouvrants). Le placebo ne conserve donc pas le support du mécanisme. Alias LAST expliqué sans ajuster un seul paramètre. Les métriques précédentes restent inchangées.
