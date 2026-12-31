@@ -6626,3 +6626,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 242
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_242.md) : token exact35→45% sans direction BA (50%), PCA axes égaux, décodeur numérique détruit orientation ; inversion ridge alias, témoins18 sélections/1 score,24h glissant24× lignes variance÷1,42, couverture naïve35,3% vs bloc94%. Aucun nouveau score. **842 lots,104 093 évaluations/rejeux (266 H1,576 autres),6 861 historiques relus,1 513 restant.** Réserve fermée.
+
+### 31 décembre 2026 · J+1 : budget du décodeur des relations
+
+- [54 évaluations/rejeux](../results/experiments/20261231_d1_interval_decoder_budget/REPORT.md),12/12 témoins exacts,42 autres dont6 permutations catégorie exactes. Code numérique récent52,919→57,362 par réétiquetage (alias LAST,278 décisions,156R122D,b+.183 ; Brier se dégrade). JOINT49,907,725/731 support,cap58,296. À six coeff RAW54,408 CROSS53,954,b−3,126 RAW,99R103D ; 0/6 b pos,0/42 gain conjoint,0 BA≥60.225 géom,25 codes,116 préfixes,2 reprises. **843 lots,104 147 évaluations/rejeux (266 H1,577 autres),6 861 historiques relus,1 513 restant.** Réserve fermée.
