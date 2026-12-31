@@ -6442,3 +6442,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Null conditionnel des barrières neutres GRAM
 
 - [66 évaluations/rejeux](../results/experiments/20261231_gram_barrier_conditional_null/REPORT.md),48/48 parent exactes,18 témoins nouveaux,0 alphabet ;6 561 fixtures/684–326–556 distinctions/116 préfixes/deux reprises. LAST récent55,345 vs ancien50,704 et conditionnel54,889,b+2,189→−0,412 ; SURVIVORS53,973 vs48,528/54,099,b+1,821→−1,126. EXCESS49,603 vs47,142,b+.988 conditionnel,mais−11,533 LAST. 4/18 bornes positives ancien,1/18 conditionnel,0 conjointes LAST/COUNT,0 BA/cap≥60. **815 lots,101 873 évaluations/rejeux (259 H1,556 autres),6 501 historiques relus,1 873 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 225
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_225.md). Triangle H4 : 263/536 oppositions selon raccords,145 communes ; seuil5pb annule oppositions ETHBTC 2020/21. Marco/Laura quatre éditions pour huit pointeurs, NHC fenêtre absolue, KW/ACM révisions et modèle, NFCI cinq menus et52 dates sans valeurs, OeNB 10/10 valeurs révisées et1/9 signe de variation inversé, OFR stabilité limitée à migration2023. Aucun nouveau backtest. **815 lots,101 873 évaluations/rejeux (259 H1,556 autres),6 521 historiques relus,1 853 restant.** Réserve fermée.
