@@ -6558,3 +6558,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 234
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_234.md) : certificat conjoint10pb9/50 vs28 isolés ; H4/H12 corrélés63,2/78,5 sans gain ; NFCI cap60,691 vs61,181/61,336 placebo ; vote demi-journée signes égaux sur support commun ; certificat/marge587→285 activations sans changer direction. **834 lots,103 715 évaluations/rejeux (264 H1,570 autres),6 701 historiques relus,1 673 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · GRAM : toutes paires autour des neutres
+
+- [66 évaluations/rejeux](../results/experiments/20261231_gram_all_pair_neutral_gap/REPORT.md),12/12 parents exacts,54 autres,0 alphabet. SIDE récent53,317 vs parent52,808 LAST57,362 COUNT52,992 FIXED53,541,139R163D b−8,069/−3,747/−1,486 ; double soutien731/731,capLAST.7/54 b posLAST,0 COUNT,1/18 réel vs FIXED et1 vsPERM,0 conjoint,0≥60.6561 fixtures,116 préfixes,deux reprises. **835 lots,103 781 évaluations/rejeux (264 H1,571 autres),6 701 historiques relus,1 673 restant.** Réserve fermée.
