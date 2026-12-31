@@ -6706,3 +6706,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : feedback d'amplitude à état égal
 
 - [48 scores](../results/experiments/20261231_d1_amplitude_context_feedback/REPORT.md),116 préfixes,24 états initiaux identiques. 18/24 gains Brier feedback positifs en borne,0/6 contexte rolling pos fréquence rolling. Récent fréquence30 .206600→.188406,−8,81%,token conjoint11,081→14,364%; CTX .223166→.195071,−12,59%,mais sous fréquence,conjoint9,439→12,859. BA LAST57,362 inchangée. **855 lots,107 183 évaluations/rejeux (270 H1,585 autres),6 981 historiques relus,1 393 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 249
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_249.md) : transferts H1/D1 et ETH sans gain, concordance ETH/BTC83,58% TRAIN ; flux réel bat retard+.62pp mais CUT−.76, ordre dette601 décisions sans gain, horloges activité/volume et macro non robustes. **855 lots,107 183 évaluations/rejeux (270 H1,585 autres),7 001 historiques relus,1 373 restant.** Réserve fermée, aucun nouveau backtest.
