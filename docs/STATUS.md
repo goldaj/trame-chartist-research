@@ -6466,3 +6466,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 227
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_227.md). TIC contrôles d'identité tableau/prose et 12 mois/10 éditions TRAIN, montants Trésor bruts constants et nets différents. Triangle seuil d'activité fixe effondré à3,43%/0,09%, rang28j restaure couverture ; raccords non additifs. USDC près de parité 240/807 forts flux ; direction distincte de volume. UKMPD fenêtres de surprise, VIX âge/absence nouveauté et rupture. Aucun nouveau backtest. **818 lots,102 197 évaluations/rejeux (260 H1,558 autres),6 561 historiques relus,1 813 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Retour causal J1, horloges des extrêmes
+
+- [150 évaluations/rejeux](../results/experiments/20261231_d1_extrema_prequential_isolation/REPORT.md),30/30 parent exactes,120 autres politiques,0 alphabet. **HIGH récent58,244 TRAIN→48,625 gel étendu→56,393 online**,139R100D,b+4,681 contre même gel mais−3,099 LAST. ORDER-EXPAND2019 54,261→52,418→56,572,b+1,878 feedback/+0,050/+1,375 témoins online, seul conjoint puis 50,139 récent. 9/60 b positives à même init,36 gains,8 alias,0 ≥60. 116 préfixes+60 premiers labels/égalités/préfixes,deux reprises. **819 lots,102 347 évaluations/rejeux (260 H1,559 autres),6 561 historiques relus,1 813 restant.** Réserve fermée.
