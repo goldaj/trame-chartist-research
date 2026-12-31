@@ -6388,3 +6388,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Désaccord inter-actifs derrière la médiane
 
 - [616 évaluations/rejeux](../results/experiments/20261231_world_peer_disagreement/REPORT.md),568/568 parent exact,48 nouveaux,16 SHA/6561 fixtures/0–5474–3456 distinctions/188 préfixes/deux reprises. MEAN-CONFLICT invariant à rotation (anticipé), BTC48,263→53,807. SKEW-ALIGN53,681→56,271 vsLAST51,005/57,362 COUNT51,651/57,365,b−1,306/−2,799 puis−4,474/−4,486 ; contreROT+.092→−2,397. OUTSIDE BTC exact LAST, XRP récent57,596 b−.573/−.709. Max58,100 alias XRP/cap58,100. 12/48 alias,0 b posLAST,1 COUNT (alias),0 BA/cap≥60. **807 lots,100 983 évaluations/rejeux (257 H1,550 autres),6 441 historiques relus,1 933 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Réduction de mots avec barrières neutres J1
+
+- [504 évaluations/rejeux](../results/experiments/20261231_gram_d1_barrier_reduction/REPORT.md),468/468 parent exact,36 nouveaux,6561 fixtures dont2512 annulations bloquées/1584–704–2428 distinctions/116 préfixes/deux reprises. EXCESS2018 55,330 vsLAST55,632 COUNT51,347 perm51,084 b−4,332/−.534/+.188 puis49,603 récent. LAST récent55,345 vsLAST57,362 COUNT52,992 perm50,704,140R150D,b−5,749/−.551/+2,189. Tous caps récents = LAST, maximum57,641 SURVIVORS2017. 1/36 b posLAST,0 COUNT,0 conjointes,0 alias,0 BA/cap≥60. **808 lots,101 487 évaluations/rejeux (257 H1,551 autres),6 441 historiques relus,1 933 restant.** Réserve fermée.
