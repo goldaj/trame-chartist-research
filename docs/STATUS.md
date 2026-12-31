@@ -6760,3 +6760,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 252
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_252.md) : fréquence d'amplitude roulante90j top-1 conjoint +13,37/+8,55pp contre gel TRAIN sur anciennes cohortes, direction CUT inchangée ; gate d'amplitude aucune bascule ; horloges mobiles83/93% des frontières mais peu de décisions, oracle NFCI12h<60, 24h exige68,37% erreurs sans dégâts. **862 lots,107 537 évaluations/rejeux (272 H1,590 autres),7 061 historiques relus,1 313 restant.** Réserve fermée, aucun nouveau backtest.
+
+
+### 31 décembre 2026 · H+1 : transfert de la direction ancrée
+
+- [18 scores](../results/experiments/20261231_h1_direction_anchored_amplitude/REPORT.md),16SHA,364 préfixes,0/12 gain exact ni amplitude en borne. Six CONDITION inférieurs MARGINAL ; récent ONLINE16,854→16,330,b−2,097 ; roulant16,554→16,030 inverse17,528,b−.674. Direction LAST inchangée. **863 lots,107 555 évaluations/rejeux (273 H1,590 autres),7 061 historiques relus,1 313 restant.** Réserve fermée.

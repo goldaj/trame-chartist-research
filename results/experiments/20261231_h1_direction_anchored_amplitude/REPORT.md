@@ -1,0 +1,5 @@
+# H+1 — transfert du décodage direction ancrée
+
+[Protocole](PROTOCOL.md) 0c731813c3606de7a15645d36ddaeeeacc1377a3. 18 scores de décodage, 16 SHA,364 préfixes,18 troncatures et perturbations du label. Deux rejeux identiques 1,699/1,692s SHA256 c97ad8999ea6331e349ff072ff40062b1e2cd209f3a5c583ddd2f38ce0d69a67. Les trois décodeurs d'une politique reçoivent exactement la même table jointe; direction LAST fixée. Ties à 1e-12, bootstrap 1000 blocs24h descriptif.
+
+**0/12** borne positive du gain conjoint et 0/12 amplitude. Les six CONDITION perdent face à MARGINAL en exactitude du token. Août-septembre ONLINE 16,030→14,831%, borne−2,472pp, inverse15,880%. Novembre-décembre ONLINE16,854→16,330%, inverse16,255%, borne−2,097pp. Roulant récent MARGINAL16,554%, CONDITION16,030%, inverse17,528% (borne−.674pp) ; amplitude seule28,689→28,989/29,288%, bornes négatives. Le petit avantage ponctuel de l'inverse ne démontre ni l'orientation correcte ni son transport. BA direction inchangée 54,954/57,019%. Aucun 60%, réserve fermée, [agrégats](metrics.json), aucune sortie unitaire.
