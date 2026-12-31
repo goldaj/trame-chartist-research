@@ -6384,3 +6384,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 221
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_221.md). Identité benchmark, tarifs CPFF et EONIA, horloge BCE ; ETH intersection348/349, REST/ZIP prix égaux mais volumes différents ; dominance unité23/17507. Aucune nouvelle collecte ni simulation. **806 lots,100 367 évaluations/rejeux (257 H1,549 autres),6 441 historiques relus,1 933 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Désaccord inter-actifs derrière la médiane
+
+- [616 évaluations/rejeux](../results/experiments/20261231_world_peer_disagreement/REPORT.md),568/568 parent exact,48 nouveaux,16 SHA/6561 fixtures/0–5474–3456 distinctions/188 préfixes/deux reprises. MEAN-CONFLICT invariant à rotation (anticipé), BTC48,263→53,807. SKEW-ALIGN53,681→56,271 vsLAST51,005/57,362 COUNT51,651/57,365,b−1,306/−2,799 puis−4,474/−4,486 ; contreROT+.092→−2,397. OUTSIDE BTC exact LAST, XRP récent57,596 b−.573/−.709. Max58,100 alias XRP/cap58,100. 12/48 alias,0 b posLAST,1 COUNT (alias),0 BA/cap≥60. **807 lots,100 983 évaluations/rejeux (257 H1,550 autres),6 441 historiques relus,1 933 restant.** Réserve fermée.
