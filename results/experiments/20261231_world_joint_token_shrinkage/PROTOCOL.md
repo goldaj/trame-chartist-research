@@ -1,0 +1,3 @@
+# Préenregistrement — token quotidien conjoint multi-actifs
+
+Transfert de J1/H1, 4 actifs et 2 fenêtres du parent amplitude feedback, FREQ et LOCAL expansifs après réponse, quatre w fixes (0,.25,.5,1) à marginales rigoureusement identiques. Prior de Jeffreys amplitude du parent conservé via .25 par cellule 2×5 ; ce n'est pas le même prior direction que J1. Rejouer Brier marginal, classe amplitude et exactitude combinée au LAST fixe contre parent, puis mesurer token conjoint et logloss contre FACT même contexte. 64 scores, 48 comparaisons, bootstrap circulaire 1000 blocs30, préfixes et perturbation étiquette courante, 16 SHA, deux exécutions. Aucun ajustement DEV, réserve fermée, agrégats seulement.
