@@ -6380,3 +6380,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Volume conditionné par les retournements H1
 
 - [172 évaluations/rejeux](../results/experiments/20261231_h1_turn_volume_context/REPORT.md),160/160 agrégats parents exacts,12 nouveaux,16 SHA/6561 fixtures/3934–4222–3194 distinctions/364 préfixes/deux reprises. CONT/REV et rotations exact LAST ; GAP54,962→56,844 vsLAST54,954/57,019 COUNT55,268/57,022,10R/9D puis9R/11D,b−.452/−.635 LAST ; rotation exact LAST. Tous supports doubles1335,cap maximal57,147.10/12 alias,0 b posLAST ou COUNT,0 BA/cap≥60. **806 lots,100 367 évaluations/rejeux (257 H1,549 autres),6 421 historiques relus,1 953 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 221
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_221.md). Identité benchmark, tarifs CPFF et EONIA, horloge BCE ; ETH intersection348/349, REST/ZIP prix égaux mais volumes différents ; dominance unité23/17507. Aucune nouvelle collecte ni simulation. **806 lots,100 367 évaluations/rejeux (257 H1,549 autres),6 441 historiques relus,1 933 restant.** Réserve fermée.
