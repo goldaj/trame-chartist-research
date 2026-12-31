@@ -6490,3 +6490,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · GRAM : intervalles neutres encadrés
 
 - [66 évaluations/rejeux](../results/experiments/20261231_gram_d1_neutral_gap/REPORT.md),12/12 témoins exacts,54 autres (18 réels/36 nuls). 6561 fixtures,2208/1914/1714 distinctions nul apparié,116 préfixes,deux reprises. PERSIST récent53,559,b−6,718 LAST/−2,605 COUNT/−2,069 nul,92R117D ; IMPULSE49,799,b+.913 rotation naïve mais−3,222 nul apparié. 0/18 réelles b positive vs nul apparié,0 réelles conjointes LAST/COUNT ; seule conjointe placebo SIDE-FIXED2019 55,991. 0 BA/cap double≥60. **823 lots,102 877 évaluations/rejeux (261 H1,562 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
+
+### 31 décembre 2026 · GRAM : plus long hiatus neutre clos
+
+- [66 évaluations/rejeux](../results/experiments/20261231_gram_d1_long_neutral_gap/REPORT.md),12/12 témoins exacts,54 autres (18 réels/36 nuls). 6561 fixtures,450/1392/946 distinctions nul apparié,116 préfixes,deux reprises. LONG-TRANS récent57,000 vs LAST57,362,27R classe1/25D classe0,b−2,083 LAST/+.749 COUNT/+.752 nul apparié/+3,142 naïf, plafond57,500. 2019 50,467 b négatives. 2/18 réelles b positive vs les deux nuls,0/54 conjointes LAST/COUNT,0 BA/cap double≥60. **824 lots,102 943 évaluations/rejeux (261 H1,563 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
