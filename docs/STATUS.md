@@ -6590,3 +6590,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 238
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_238.md) : alphabet changé après cible renomme14,81% et transition7,41% ; expiration85,19% brut BA33,33% ; close24/24, extrêmes16/24, volume12/24 ; curseur192/192 stable ; ordre des extrêmes non universel, certificat perturbation conjointe. Deux études marché négatives,17 synthétiques/1 audit calendrier. **838 lots,103 913 évaluations/rejeux (265 H1,573 autres),6 781 historiques relus,1 593 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · GRAM : récence des contacts de niveaux médians
+
+- [48 évaluations/rejeux](../results/experiments/20261231_gram_midpoint_contact_recency/REPORT.md),12/12 parents exacts,36 autres. RECENT récent54,258 vsLAST57,362 COUNT52,992 ROT51,797 ;46R67D vsLAST,b−5,470/−2,433/−1,536 ROT,676/731 double capLAST,460 codes343 décisions vs nul. RUN77 codes mais240 décisions après deux fits;52,613,b−2,492 nul.2/18 réel b positive rotation,2/36 LAST,0 COUNT,0 conjoint,3 alias,0 BA/cap≥60.945 géom,6561 fixtures,116 préfixes,deux reprises. **839 lots,103 961 évaluations/rejeux (265 H1,574 autres),6 781 historiques relus,1 593 restant.** Réserve fermée.
