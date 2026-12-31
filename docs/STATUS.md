@@ -6550,3 +6550,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : transfert de concordance ordinale
 
 - [20 évaluations/rejeux](../results/experiments/20261231_h1_ordinal_rank_concordance/REPORT.md),8/8 parents exacts,12 nouvelles,10/12 alias LAST. CONCORD54,560→56,514 vs LAST54,954→57,019,5R/11D puis4R/11D,b−.843/−.982 ; COUNT−1,213/−.975 ; rotation alias LAST, b+.076 rotation récente vs réel. 1335 double support, cap55,404/57,433,0 gain confirmé,0≥60.16SHA,1225 géométries,6561 fixtures,364 préfixes,2 reprises. **833 lots,103 651 évaluations/rejeux (264 H1,569 autres),6 681 historiques relus,1 693 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Multi-actifs : rang de trajectoire relatif
+
+- [64 évaluations/rejeux](../results/experiments/20261231_world_ordinal_path_concordance/REPORT.md),16/16 parents exacts,48 autres. BTC TAIL récent56,492 vsLAST57,362 COUNT57,365 LAG54,438,48R52D,b−3,040/−3,698/+.027,438/731 support cap57,362. ETH TAIL récent alias LAST mais b+4,076 vs retard.0/48 b positive LAST,2 COUNT alias ETH2019,0 conjoint,4/24 vs retard,10 alias,0 ≥60.16SHA,1225 géom,6561 mots,188 préfixes,deux reprises. **834 lots,103 715 évaluations/rejeux (264 H1,570 autres),6 681 historiques relus,1 693 restant.** Réserve fermée.
