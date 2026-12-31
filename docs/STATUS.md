@@ -6718,3 +6718,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 250
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_250.md) : masque oracle65,210/60,864 mais choix deux experts58,825/55,525, seulement35/736 et25/617 corrections ; vocabulaire factorisé complet38/50 mots avant DEV sans gain ; correctif bootstrap mois UTC. **856 lots,107 247 évaluations/rejeux (270 H1,586 autres),7 021 historiques relus,1 353 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · H+1 : token conjoint contre produit des marginales
+
+- [12 scores](../results/experiments/20261231_h1_joint_amplitude_direction/REPORT.md),6 paires marginales exactes à 1e−12 ; correction tolérance égalité seuil sans modification du token ni logloss. 6/6 JOINT exactitude inférieure FACT, récent online15,730→14,682%,13R27D,b−1,798; logloss2.147607→2.148115. Direction marginale BA≤52,145/49,886 vsLAST54,954/57,019. **857 lots,107 259 évaluations/rejeux (271 H1,586 autres),7 021 historiques relus,1 353 restant.** Réserve fermée ; correction numérique non comptée comme nouvelle stratégie.
