@@ -1,0 +1,3 @@
+# Préenregistrement — contexte quartile de la dernière amplitude
+
+Même six fenêtres, seuils de cible et politique exponentielle de masse N=30/90 observations que J1 amplitude decay. Comparer FREQ et CTX compte sur3 mouvements avec LASTQ quartile de dernière amplitude connue, LAGQ quartile de l'avant-dernière ; trois seuils quartiles fit TRAIN seulement. Trois contextes non triviaux ont quatre cellules et même smoothing. 48 scores dont24 rejeux parent FREQ/CTX, 24 nouveaux LASTQ/LAGQ. Brier ordinal, logloss amplitude, exactitude du token à direction LAST fixe ; comparaison appariée vs FREQ et CTX même politique, retard. Bootstrap 1000 blocs30, préfixes et perturbation étiquette courante, 2 exécutions, aucune sélection DEV ni réserve. Départage à 1e-12.
