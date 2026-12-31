@@ -6502,3 +6502,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · GRAM : code conjoint de la masse neutre et du hiatus maximal
 
 - [84 évaluations/rejeux](../results/experiments/20261231_gram_d1_joint_neutral_gap/REPORT.md),48/48 parents,36 autres (18 réels/18 nuls). 6561 fixtures,2208/1956/2248 distinctions,116 préfixes,deux reprises. JOINT-SIDE récent57,104 vs GAP52,808 b+1,543/ LONG56,203 b−.863, LAST b−4,300/COUNT−.011,121R117D. Cap libre60,279→58,042 avec double480/731 (LONG731/731 cap58,719). 6/18 cap libre≥60 mais0 double ; seul double≥60 placebo2016 61,300/BA51,813. 0/18 réelles b positive vs deux parents ou LAST/COUNT,1/18 vs nul. **826 lots,103 107 évaluations/rejeux (262 H1,564 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
+
+### 31 décembre 2026 · J1 : mélange probabiliste des mémoires sur extrema
+
+- [150 évaluations/rejeux](../results/experiments/20261231_d1_extrema_memory_mixture/REPORT.md),60/60 parents,90 autres,0 alphabet. ORDER2019 .25 57,487,b+1,316 LAST/+1,259 COUNT ; Brier/logloss bornes positives vs deux témoins, 4 configurations toutes2019. Même règle récent54,993,b+2,388 expansion mais−4,769 LAST/−1,647 COUNT. 2/90 bornes positives vs deux mémoires (COUNT2015 et LOW2017),0 proper loss vs deux,0 ≥60. 116 préfixes,60 contrôles premier label et préfixes,deux reprises. **827 lots,103 257 évaluations/rejeux (262 H1,565 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
