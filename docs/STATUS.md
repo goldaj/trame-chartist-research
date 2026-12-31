@@ -6446,3 +6446,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 225
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_225.md). Triangle H4 : 263/536 oppositions selon raccords,145 communes ; seuil5pb annule oppositions ETHBTC 2020/21. Marco/Laura quatre éditions pour huit pointeurs, NHC fenêtre absolue, KW/ACM révisions et modèle, NFCI cinq menus et52 dates sans valeurs, OeNB 10/10 valeurs révisées et1/9 signe de variation inversé, OFR stabilité limitée à migration2023. Aucun nouveau backtest. **815 lots,101 873 évaluations/rejeux (259 H1,556 autres),6 521 historiques relus,1 853 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Retour causal J1 à état initial identique
+
+- [120 évaluations/rejeux](../results/experiments/20261231_d1_prequential_same_initial_state/REPORT.md),72/72 parent exactes,48 nouveaux gels témoins,0 alphabet. **OPEN récent47,951→54,310 gel étendu→54,877 online**, +6,359pp initialisation puis+.567,b−.540. ROLL365 gel54,304→55,208,b−.896 ; CLOSE-ROLL2019 54,064→57,022,b−.273, puis récent53,103,b−1,360. 4/48 bornes positives online vs même gel (2017–18 seulement),21 gains ponctuels,9 alias,7/48 nouveaux gels positifs vs TRAIN. Max57,934,0 ≥60. **816 lots,101 993 évaluations/rejeux (259 H1,557 autres),6 521 historiques relus,1 853 restant.** Réserve fermée.
