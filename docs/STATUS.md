@@ -6737,3 +6737,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : mélange de dépendance jointe
 
 - [12 nouveaux scores + 12 rejeux parents](../results/experiments/20261231_h1_joint_shrinkage/REPORT.md), parité 12/12, 0/12 gain exact ni logloss en borne ; récent ONLINE FACT15,730→SHR25 15,655→SHR50 15,506→JOINT14,682%, marginale inchangée. **859 lots,107 355 évaluations/rejeux (272 H1,587 autres),7 041 historiques relus,1 333 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Multi-actifs : token conjoint et égalités
+
+- [64 scores](../results/experiments/20261231_world_joint_token_shrinkage/REPORT.md),16SHA,188 préfixes ; 16/16 parité Brier/BA/exact LAST fixe après correction départage argmax à 1e−12. 0/48 borne positive exactitude ou logloss. BTC LOCAL récent14,501→15,869 SHR50,b−.137pp,logloss2.256555→2.260924. XRP LOCAL12,996→14,501 JOINT,b−.958pp,conjoint amplitude+LAST17,237. **860 lots,107 419 évaluations/rejeux (272 H1,588 autres),7 041 historiques relus,1 333 restant.** Réserve fermée ; correction numérique non comptée nouvelle stratégie.

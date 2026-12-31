@@ -1,0 +1,1203 @@
+{
+  "cal": 184,
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "prefix": 188,
+  "train": 148,
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "brier": 0.18996673049238363,
+          "context": "FREQ",
+          "directionBA": 0.4850192330808991,
+          "fixedLAST": 0.5100522899386946,
+          "fixedLASTJointExact": 0.2219178082191781,
+          "jointExact": 0.20273972602739726,
+          "jointLogloss": 2.167031230531581,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.18996673049238363,
+          "context": "FREQ",
+          "directionBA": 0.4850192330808991,
+          "fixedLAST": 0.5100522899386946,
+          "fixedLASTJointExact": 0.2219178082191781,
+          "jointExact": 0.2,
+          "jointLogloss": 2.1692845404592096,
+          "logGain": {
+            "gain": -0.00225330992762894,
+            "lower": -0.004496308348383696
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": -0.0027397260273972603,
+            "lower": -0.00821917808219178
+          }
+        },
+        {
+          "brier": 0.18996673049238363,
+          "context": "FREQ",
+          "directionBA": 0.4850192330808991,
+          "fixedLAST": 0.5100522899386946,
+          "fixedLASTJointExact": 0.2219178082191781,
+          "jointExact": 0.19452054794520549,
+          "jointLogloss": 2.172201270748042,
+          "logGain": {
+            "gain": -0.005170040216461382,
+            "lower": -0.009736808558631056
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": -0.00821917808219178,
+            "lower": -0.019178082191780823
+          }
+        },
+        {
+          "brier": 0.18996673049238363,
+          "context": "FREQ",
+          "directionBA": 0.4850192330808991,
+          "fixedLAST": 0.5100522899386946,
+          "fixedLASTJointExact": 0.2219178082191781,
+          "jointExact": 0.2054794520547945,
+          "jointLogloss": 2.1801243111439383,
+          "logGain": {
+            "gain": -0.013093080612357921,
+            "lower": -0.022525456439523275
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0.0027397260273972603,
+            "lower": -0.021917808219178082
+          }
+        },
+        {
+          "brier": 0.1846749506163823,
+          "context": "LOCAL",
+          "directionBA": 0.5105631686500781,
+          "fixedLAST": 0.5100522899386946,
+          "fixedLASTJointExact": 0.22465753424657534,
+          "jointExact": 0.20273972602739726,
+          "jointLogloss": 2.1516748453379395,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.1846749506163823,
+          "context": "LOCAL",
+          "directionBA": 0.5105631686500781,
+          "fixedLAST": 0.5100522899386946,
+          "fixedLASTJointExact": 0.22465753424657534,
+          "jointExact": 0.19726027397260273,
+          "jointLogloss": 2.154739178146343,
+          "logGain": {
+            "gain": -0.0030643328084031802,
+            "lower": -0.007907376115146504
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": -0.005479452054794521,
+            "lower": -0.0136986301369863
+          }
+        },
+        {
+          "brier": 0.1846749506163823,
+          "context": "LOCAL",
+          "directionBA": 0.5105631686500781,
+          "fixedLAST": 0.5100522899386946,
+          "fixedLASTJointExact": 0.22465753424657534,
+          "jointExact": 0.18904109589041096,
+          "jointLogloss": 2.160155379919786,
+          "logGain": {
+            "gain": -0.008480534581845958,
+            "lower": -0.01812697388726036
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": -0.0136986301369863,
+            "lower": -0.030136986301369864
+          }
+        },
+        {
+          "brier": 0.1846749506163823,
+          "context": "LOCAL",
+          "directionBA": 0.5105631686500781,
+          "fixedLAST": 0.5100522899386946,
+          "fixedLASTJointExact": 0.22465753424657534,
+          "jointExact": 0.19452054794520549,
+          "jointLogloss": 2.1806727729068762,
+          "logGain": {
+            "gain": -0.028997927568936526,
+            "lower": -0.048685952856228815
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": -0.00821917808219178,
+            "lower": -0.0273972602739726
+          }
+        }
+      ]
+    },
+    {
+      "asset": "BTC",
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "brier": 0.1966295189104886,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.573618844975629,
+          "fixedLASTJointExact": 0.18741450068399454,
+          "jointExact": 0.16142270861833105,
+          "jointLogloss": 2.240679334543761,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.1966295189104886,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.573618844975629,
+          "fixedLASTJointExact": 0.18741450068399454,
+          "jointExact": 0.16415868673050615,
+          "jointLogloss": 2.2409466099440283,
+          "logGain": {
+            "gain": -0.0002672754002675408,
+            "lower": -0.001651410678534518
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0.0027359781121751026,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.1966295189104886,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.573618844975629,
+          "fixedLASTJointExact": 0.18741450068399454,
+          "jointExact": 0.16415868673050615,
+          "jointLogloss": 2.241819175186228,
+          "logGain": {
+            "gain": -0.0011398406424677418,
+            "lower": -0.003923592458238687
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": 0.0027359781121751026,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.1966295189104886,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.573618844975629,
+          "fixedLASTJointExact": 0.18741450068399454,
+          "jointExact": 0.16279069767441862,
+          "jointLogloss": 2.2454416153393635,
+          "logGain": {
+            "gain": -0.004762280795602989,
+            "lower": -0.010530380119353006
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0.0013679890560875513,
+            "lower": -0.0013679890560875513
+          }
+        },
+        {
+          "brier": 0.19962347650869913,
+          "context": "LOCAL",
+          "directionBA": 0.4995472859794468,
+          "fixedLAST": 0.573618844975629,
+          "fixedLASTJointExact": 0.18057455540355677,
+          "jointExact": 0.14500683994528044,
+          "jointLogloss": 2.256554577552095,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.19962347650869913,
+          "context": "LOCAL",
+          "directionBA": 0.4995472859794468,
+          "fixedLAST": 0.573618844975629,
+          "fixedLASTJointExact": 0.18057455540355677,
+          "jointExact": 0.1545827633378933,
+          "jointLogloss": 2.2574841550363804,
+          "logGain": {
+            "gain": -0.0009295774842856633,
+            "lower": -0.004274294603473367
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0.009575923392612859,
+            "lower": -0.0013679890560875513
+          }
+        },
+        {
+          "brier": 0.19962347650869913,
+          "context": "LOCAL",
+          "directionBA": 0.4995472859794468,
+          "fixedLAST": 0.573618844975629,
+          "fixedLASTJointExact": 0.18057455540355677,
+          "jointExact": 0.15868673050615595,
+          "jointLogloss": 2.260924005792025,
+          "logGain": {
+            "gain": -0.00436942823993023,
+            "lower": -0.011228510372429655
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": 0.013679890560875513,
+            "lower": -0.0013679890560875513
+          }
+        },
+        {
+          "brier": 0.19962347650869913,
+          "context": "LOCAL",
+          "directionBA": 0.4995472859794468,
+          "fixedLAST": 0.573618844975629,
+          "fixedLASTJointExact": 0.18057455540355677,
+          "jointExact": 0.15595075239398085,
+          "jointLogloss": 2.27697953930866,
+          "logGain": {
+            "gain": -0.02042496175656512,
+            "lower": -0.03526286987366093
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0.01094391244870041,
+            "lower": -0.0027359781121751026
+          }
+        }
+      ]
+    },
+    {
+      "asset": "ETH",
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "brier": 0.1769556710132768,
+          "context": "FREQ",
+          "directionBA": 0.4802188552188552,
+          "fixedLAST": 0.5651004088504088,
+          "fixedLASTJointExact": 0.24383561643835616,
+          "jointExact": 0.2219178082191781,
+          "jointLogloss": 2.193947416140938,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.1769556710132768,
+          "context": "FREQ",
+          "directionBA": 0.4802188552188552,
+          "fixedLAST": 0.5651004088504088,
+          "fixedLASTJointExact": 0.24383561643835616,
+          "jointExact": 0.2219178082191781,
+          "jointLogloss": 2.1937880713437843,
+          "logGain": {
+            "gain": 0.00015934479715370842,
+            "lower": -0.0026929734437133256
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.1769556710132768,
+          "context": "FREQ",
+          "directionBA": 0.4802188552188552,
+          "fixedLAST": 0.5651004088504088,
+          "fixedLASTJointExact": 0.24383561643835616,
+          "jointExact": 0.2219178082191781,
+          "jointLogloss": 2.1941735315372584,
+          "logGain": {
+            "gain": -0.00022611539632017905,
+            "lower": -0.005909243731046192
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": 0,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.1769556710132768,
+          "context": "FREQ",
+          "directionBA": 0.4802188552188552,
+          "fixedLAST": 0.5651004088504088,
+          "fixedLASTJointExact": 0.24383561643835616,
+          "jointExact": 0.2219178082191781,
+          "jointLogloss": 2.196606788678742,
+          "logGain": {
+            "gain": -0.0026593725378036095,
+            "lower": -0.014104433555299828
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.1761579041000524,
+          "context": "LOCAL",
+          "directionBA": 0.5283940596440596,
+          "fixedLAST": 0.5651004088504088,
+          "fixedLASTJointExact": 0.22465753424657534,
+          "jointExact": 0.2054794520547945,
+          "jointLogloss": 2.2070820402522933,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.1761579041000524,
+          "context": "LOCAL",
+          "directionBA": 0.5283940596440596,
+          "fixedLAST": 0.5651004088504088,
+          "fixedLASTJointExact": 0.22465753424657534,
+          "jointExact": 0.21643835616438356,
+          "jointLogloss": 2.210168004841415,
+          "logGain": {
+            "gain": -0.0030859645891219752,
+            "lower": -0.006818123635207424
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0.010958904109589041,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.1761579041000524,
+          "context": "LOCAL",
+          "directionBA": 0.5283940596440596,
+          "fixedLAST": 0.5651004088504088,
+          "fixedLASTJointExact": 0.22465753424657534,
+          "jointExact": 0.2191780821917808,
+          "jointLogloss": 2.2145278739432896,
+          "logGain": {
+            "gain": -0.007445833690996682,
+            "lower": -0.014936807155584484
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": 0.0136986301369863,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.1761579041000524,
+          "context": "LOCAL",
+          "directionBA": 0.5283940596440596,
+          "fixedLAST": 0.5651004088504088,
+          "fixedLASTJointExact": 0.22465753424657534,
+          "jointExact": 0.21643835616438356,
+          "jointLogloss": 2.227527163097913,
+          "logGain": {
+            "gain": -0.02044512284561948,
+            "lower": -0.03614366524177443
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0.010958904109589041,
+            "lower": -0.0027397260273972603
+          }
+        }
+      ]
+    },
+    {
+      "asset": "ETH",
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "brier": 0.18699038234407608,
+          "context": "FREQ",
+          "directionBA": 0.49530085136626895,
+          "fixedLAST": 0.5527075866866277,
+          "fixedLASTJointExact": 0.19699042407660738,
+          "jointExact": 0.15868673050615595,
+          "jointLogloss": 2.2587665314945995,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.18699038234407608,
+          "context": "FREQ",
+          "directionBA": 0.49530085136626895,
+          "fixedLAST": 0.5527075866866277,
+          "fixedLASTJointExact": 0.19699042407660738,
+          "jointExact": 0.1600547195622435,
+          "jointLogloss": 2.258948327540977,
+          "logGain": {
+            "gain": -0.00018179604637761507,
+            "lower": -0.001115294960812058
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0.0013679890560875513,
+            "lower": -0.005471956224350205
+          }
+        },
+        {
+          "brier": 0.18699038234407608,
+          "context": "FREQ",
+          "directionBA": 0.49530085136626895,
+          "fixedLAST": 0.5527075866866277,
+          "fixedLASTJointExact": 0.19699042407660738,
+          "jointExact": 0.15321477428180574,
+          "jointLogloss": 2.2593775879372564,
+          "logGain": {
+            "gain": -0.0006110564426569071,
+            "lower": -0.002498562813257597
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": -0.005471956224350205,
+            "lower": -0.019151846785225718
+          }
+        },
+        {
+          "brier": 0.18699038234407608,
+          "context": "FREQ",
+          "directionBA": 0.49530085136626895,
+          "fixedLAST": 0.5527075866866277,
+          "fixedLASTJointExact": 0.19699042407660738,
+          "jointExact": 0.1600547195622435,
+          "jointLogloss": 2.2609855874087543,
+          "logGain": {
+            "gain": -0.0022190559141548904,
+            "lower": -0.006004230795935896
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0.0013679890560875513,
+            "lower": -0.02188782489740082
+          }
+        },
+        {
+          "brier": 0.18647170252628334,
+          "context": "LOCAL",
+          "directionBA": 0.5458270955254125,
+          "fixedLAST": 0.5527075866866277,
+          "fixedLASTJointExact": 0.19015047879616964,
+          "jointExact": 0.17373461012311903,
+          "jointLogloss": 2.2638002803192867,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.18647170252628334,
+          "context": "LOCAL",
+          "directionBA": 0.5458270955254125,
+          "fixedLAST": 0.5527075866866277,
+          "fixedLASTJointExact": 0.19015047879616964,
+          "jointExact": 0.16826265389876882,
+          "jointLogloss": 2.2626776329824847,
+          "logGain": {
+            "gain": 0.0011226473368019271,
+            "lower": -0.0018739583914898265
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": -0.005471956224350205,
+            "lower": -0.015047879616963064
+          }
+        },
+        {
+          "brier": 0.18647170252628334,
+          "context": "LOCAL",
+          "directionBA": 0.5458270955254125,
+          "fixedLAST": 0.5527075866866277,
+          "fixedLASTJointExact": 0.19015047879616964,
+          "jointExact": 0.17373461012311903,
+          "jointLogloss": 2.263662366967768,
+          "logGain": {
+            "gain": 0.00013791335151877883,
+            "lower": -0.005839917027654438
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": 0,
+            "lower": -0.015047879616963064
+          }
+        },
+        {
+          "brier": 0.18647170252628334,
+          "context": "LOCAL",
+          "directionBA": 0.5458270955254125,
+          "fixedLAST": 0.5527075866866277,
+          "fixedLASTJointExact": 0.19015047879616964,
+          "jointExact": 0.16279069767441862,
+          "jointLogloss": 2.2730523662317004,
+          "logGain": {
+            "gain": -0.009252085912413962,
+            "lower": -0.021026756341897625
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": -0.01094391244870041,
+            "lower": -0.028727770177838577
+          }
+        }
+      ]
+    },
+    {
+      "asset": "XRP",
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "brier": 0.17412134345039515,
+          "context": "FREQ",
+          "directionBA": 0.45799396681749627,
+          "fixedLAST": 0.5809954751131221,
+          "fixedLASTJointExact": 0.1643835616438356,
+          "jointExact": 0.16164383561643836,
+          "jointLogloss": 2.1802147694391896,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.17412134345039515,
+          "context": "FREQ",
+          "directionBA": 0.45799396681749627,
+          "fixedLAST": 0.5809954751131221,
+          "fixedLASTJointExact": 0.1643835616438356,
+          "jointExact": 0.16164383561643836,
+          "jointLogloss": 2.181013470095543,
+          "logGain": {
+            "gain": -0.000798700656353513,
+            "lower": -0.0026625530078346715
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0,
+            "lower": -0.0027397260273972603
+          }
+        },
+        {
+          "brier": 0.17412134345039515,
+          "context": "FREQ",
+          "directionBA": 0.45799396681749627,
+          "fixedLAST": 0.5809954751131221,
+          "fixedLASTJointExact": 0.1643835616438356,
+          "jointExact": 0.1589041095890411,
+          "jointLogloss": 2.1822361167507354,
+          "logGain": {
+            "gain": -0.0020213473115455525,
+            "lower": -0.005734810390290002
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": -0.0027397260273972603,
+            "lower": -0.00821917808219178
+          }
+        },
+        {
+          "brier": 0.17412134345039515,
+          "context": "FREQ",
+          "directionBA": 0.45799396681749627,
+          "fixedLAST": 0.5809954751131221,
+          "fixedLASTJointExact": 0.1643835616438356,
+          "jointExact": 0.14520547945205478,
+          "jointLogloss": 2.186007170218144,
+          "logGain": {
+            "gain": -0.005792400778954323,
+            "lower": -0.013507719033179745
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": -0.01643835616438356,
+            "lower": -0.03287671232876712
+          }
+        },
+        {
+          "brier": 0.16419268798866002,
+          "context": "LOCAL",
+          "directionBA": 0.4874057315233786,
+          "fixedLAST": 0.5809954751131221,
+          "fixedLASTJointExact": 0.1863013698630137,
+          "jointExact": 0.16712328767123288,
+          "jointLogloss": 2.151603706243422,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.16419268798866002,
+          "context": "LOCAL",
+          "directionBA": 0.4874057315233786,
+          "fixedLAST": 0.5809954751131221,
+          "fixedLASTJointExact": 0.1863013698630137,
+          "jointExact": 0.15342465753424658,
+          "jointLogloss": 2.1537041542680413,
+          "logGain": {
+            "gain": -0.002100448024619754,
+            "lower": -0.004171085089315876
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": -0.0136986301369863,
+            "lower": -0.03287671232876712
+          }
+        },
+        {
+          "brier": 0.16419268798866002,
+          "context": "LOCAL",
+          "directionBA": 0.4874057315233786,
+          "fixedLAST": 0.5809954751131221,
+          "fixedLASTJointExact": 0.1863013698630137,
+          "jointExact": 0.15616438356164383,
+          "jointLogloss": 2.1569273896553494,
+          "logGain": {
+            "gain": -0.0053236834119276405,
+            "lower": -0.009645082806521424
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": -0.010958904109589041,
+            "lower": -0.030136986301369864
+          }
+        },
+        {
+          "brier": 0.16419268798866002,
+          "context": "LOCAL",
+          "directionBA": 0.4874057315233786,
+          "fixedLAST": 0.5809954751131221,
+          "fixedLASTJointExact": 0.1863013698630137,
+          "jointExact": 0.13972602739726028,
+          "jointLogloss": 2.1671408313387026,
+          "logGain": {
+            "gain": -0.015537125095280806,
+            "lower": -0.025400067151514535
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": -0.0273972602739726,
+            "lower": -0.06301369863013699
+          }
+        }
+      ]
+    },
+    {
+      "asset": "XRP",
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "brier": 0.19503974074005756,
+          "context": "FREQ",
+          "directionBA": 0.5024630171960651,
+          "fixedLAST": 0.566839378238342,
+          "fixedLASTJointExact": 0.13953488372093023,
+          "jointExact": 0.13679890560875513,
+          "jointLogloss": 2.279744942354164,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.19503974074005756,
+          "context": "FREQ",
+          "directionBA": 0.5024630171960651,
+          "fixedLAST": 0.566839378238342,
+          "fixedLASTJointExact": 0.13953488372093023,
+          "jointExact": 0.1326949384404925,
+          "jointLogloss": 2.2802819135001577,
+          "logGain": {
+            "gain": -0.0005369711459939509,
+            "lower": -0.001436353263662001
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": -0.004103967168262654,
+            "lower": -0.009575923392612859
+          }
+        },
+        {
+          "brier": 0.19503974074005756,
+          "context": "FREQ",
+          "directionBA": 0.5024630171960651,
+          "fixedLAST": 0.566839378238342,
+          "fixedLASTJointExact": 0.13953488372093023,
+          "jointExact": 0.13132694938440492,
+          "jointLogloss": 2.2812331005774515,
+          "logGain": {
+            "gain": -0.001488158223287425,
+            "lower": -0.0033211604770363415
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": -0.005471956224350205,
+            "lower": -0.019151846785225718
+          }
+        },
+        {
+          "brier": 0.19503974074005756,
+          "context": "FREQ",
+          "directionBA": 0.5024630171960651,
+          "fixedLAST": 0.566839378238342,
+          "fixedLASTJointExact": 0.13953488372093023,
+          "jointExact": 0.11627906976744186,
+          "jointLogloss": 2.2844185537143185,
+          "logGain": {
+            "gain": -0.00467361136015423,
+            "lower": -0.008449042374751421
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": -0.02051983584131327,
+            "lower": -0.04377564979480164
+          }
+        },
+        {
+          "brier": 0.18607499661245144,
+          "context": "LOCAL",
+          "directionBA": 0.4918187279417286,
+          "fixedLAST": 0.566839378238342,
+          "fixedLASTJointExact": 0.17236662106703146,
+          "jointExact": 0.12995896032831739,
+          "jointLogloss": 2.2484184064826174,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.18607499661245144,
+          "context": "LOCAL",
+          "directionBA": 0.4918187279417286,
+          "fixedLAST": 0.566839378238342,
+          "fixedLASTJointExact": 0.17236662106703146,
+          "jointExact": 0.1381668946648427,
+          "jointLogloss": 2.2496817396544393,
+          "logGain": {
+            "gain": -0.0012633331718221391,
+            "lower": -0.002934465933703784
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0.008207934336525308,
+            "lower": -0.006839945280437756
+          }
+        },
+        {
+          "brier": 0.18607499661245144,
+          "context": "LOCAL",
+          "directionBA": 0.4918187279417286,
+          "fixedLAST": 0.566839378238342,
+          "fixedLASTJointExact": 0.17236662106703146,
+          "jointExact": 0.1436388508891929,
+          "jointLogloss": 2.2521635001367732,
+          "logGain": {
+            "gain": -0.003745093654156013,
+            "lower": -0.0071586659940739905
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": 0.013679890560875513,
+            "lower": -0.008207934336525308
+          }
+        },
+        {
+          "brier": 0.18607499661245144,
+          "context": "LOCAL",
+          "directionBA": 0.4918187279417286,
+          "fixedLAST": 0.566839378238342,
+          "fixedLASTJointExact": 0.17236662106703146,
+          "jointExact": 0.14500683994528044,
+          "jointLogloss": 2.2611003059345496,
+          "logGain": {
+            "gain": -0.012681899451932382,
+            "lower": -0.019802853644619922
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0.015047879616963064,
+            "lower": -0.009575923392612859
+          }
+        }
+      ]
+    },
+    {
+      "asset": "LTC",
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "brier": 0.18682334448246793,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.5370870870870871,
+          "fixedLASTJointExact": 0.14794520547945206,
+          "jointExact": 0.14246575342465753,
+          "jointLogloss": 2.25228112496779,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.18682334448246793,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.5370870870870871,
+          "fixedLASTJointExact": 0.14794520547945206,
+          "jointExact": 0.14246575342465753,
+          "jointLogloss": 2.253771837178855,
+          "logGain": {
+            "gain": -0.001490712211065187,
+            "lower": -0.0030140170487883153
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.18682334448246793,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.5370870870870871,
+          "fixedLASTJointExact": 0.14794520547945206,
+          "jointExact": 0.14246575342465753,
+          "jointLogloss": 2.2556511138796997,
+          "logGain": {
+            "gain": -0.0033699889119094,
+            "lower": -0.006454712633156438
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": 0,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.18682334448246793,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.5370870870870871,
+          "fixedLASTJointExact": 0.14794520547945206,
+          "jointExact": 0.14246575342465753,
+          "jointLogloss": 2.260591635824389,
+          "logGain": {
+            "gain": -0.008310510856598813,
+            "lower": -0.014534210719036102
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.18478925232263121,
+          "context": "LOCAL",
+          "directionBA": 0.4691441441441442,
+          "fixedLAST": 0.5370870870870871,
+          "fixedLASTJointExact": 0.13424657534246576,
+          "jointExact": 0.14520547945205478,
+          "jointLogloss": 2.25400119602627,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.18478925232263121,
+          "context": "LOCAL",
+          "directionBA": 0.4691441441441442,
+          "fixedLAST": 0.5370870870870871,
+          "fixedLASTJointExact": 0.13424657534246576,
+          "jointExact": 0.13424657534246576,
+          "jointLogloss": 2.2570124195259114,
+          "logGain": {
+            "gain": -0.0030112234996414033,
+            "lower": -0.005337501019060408
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": -0.010958904109589041,
+            "lower": -0.024657534246575342
+          }
+        },
+        {
+          "brier": 0.18478925232263121,
+          "context": "LOCAL",
+          "directionBA": 0.4691441441441442,
+          "fixedLAST": 0.5370870870870871,
+          "fixedLASTJointExact": 0.13424657534246576,
+          "jointExact": 0.13424657534246576,
+          "jointLogloss": 2.261205957315566,
+          "logGain": {
+            "gain": -0.00720476128929568,
+            "lower": -0.011791989891364457
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": -0.010958904109589041,
+            "lower": -0.0273972602739726
+          }
+        },
+        {
+          "brier": 0.18478925232263121,
+          "context": "LOCAL",
+          "directionBA": 0.4691441441441442,
+          "fixedLAST": 0.5370870870870871,
+          "fixedLASTJointExact": 0.13424657534246576,
+          "jointExact": 0.14246575342465753,
+          "jointLogloss": 2.2734886017662204,
+          "logGain": {
+            "gain": -0.01948740573995037,
+            "lower": -0.02871829053461656
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": -0.0027397260273972603,
+            "lower": -0.024657534246575342
+          }
+        }
+      ]
+    },
+    {
+      "asset": "LTC",
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "brier": 0.20031509023660307,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.5324547570774198,
+          "fixedLASTJointExact": 0.11764705882352941,
+          "jointExact": 0.12311901504787962,
+          "jointLogloss": 2.2729170921641972,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.20031509023660307,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.5324547570774198,
+          "fixedLASTJointExact": 0.11764705882352941,
+          "jointExact": 0.12448700410396717,
+          "jointLogloss": 2.273598045782268,
+          "logGain": {
+            "gain": -0.0006809536180706263,
+            "lower": -0.0018790175596774526
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": 0.0013679890560875513,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.20031509023660307,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.5324547570774198,
+          "fixedLASTJointExact": 0.11764705882352941,
+          "jointExact": 0.12448700410396717,
+          "jointLogloss": 2.2746735083585654,
+          "logGain": {
+            "gain": -0.001756416194367962,
+            "lower": -0.0041263418435618475
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": 0.0013679890560875513,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.20031509023660307,
+          "context": "FREQ",
+          "directionBA": 0.5,
+          "fixedLAST": 0.5324547570774198,
+          "fixedLASTJointExact": 0.11764705882352941,
+          "jointExact": 0.12448700410396717,
+          "jointLogloss": 2.278022119042523,
+          "logGain": {
+            "gain": -0.005105026878325823,
+            "lower": -0.00977137461824683
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": 0.0013679890560875513,
+            "lower": 0
+          }
+        },
+        {
+          "brier": 0.199649392674365,
+          "context": "LOCAL",
+          "directionBA": 0.5031050536907712,
+          "fixedLAST": 0.5324547570774198,
+          "fixedLASTJointExact": 0.12175102599179206,
+          "jointExact": 0.12859097127222982,
+          "jointLogloss": 2.281222671895186,
+          "name": "FACT"
+        },
+        {
+          "brier": 0.199649392674365,
+          "context": "LOCAL",
+          "directionBA": 0.5031050536907712,
+          "fixedLAST": 0.5324547570774198,
+          "fixedLASTJointExact": 0.12175102599179206,
+          "jointExact": 0.12448700410396717,
+          "jointLogloss": 2.283023812903725,
+          "logGain": {
+            "gain": -0.0018011410085387617,
+            "lower": -0.004282453368506667
+          },
+          "name": "SHR25",
+          "tokenGain": {
+            "gain": -0.004103967168262654,
+            "lower": -0.013679890560875513
+          }
+        },
+        {
+          "brier": 0.199649392674365,
+          "context": "LOCAL",
+          "directionBA": 0.5031050536907712,
+          "fixedLAST": 0.5324547570774198,
+          "fixedLASTJointExact": 0.12175102599179206,
+          "jointExact": 0.12311901504787962,
+          "jointLogloss": 2.286127585757438,
+          "logGain": {
+            "gain": -0.00490491386225176,
+            "lower": -0.009860310751568152
+          },
+          "name": "SHR50",
+          "tokenGain": {
+            "gain": -0.005471956224350205,
+            "lower": -0.017783857729138167
+          }
+        },
+        {
+          "brier": 0.199649392674365,
+          "context": "LOCAL",
+          "directionBA": 0.5031050536907712,
+          "fixedLAST": 0.5324547570774198,
+          "fixedLASTJointExact": 0.12175102599179206,
+          "jointExact": 0.11764705882352941,
+          "jointLogloss": 2.2965656146164104,
+          "logGain": {
+            "gain": -0.01534294272122447,
+            "lower": -0.02525077596028809
+          },
+          "name": "JOINT",
+          "tokenGain": {
+            "gain": -0.01094391244870041,
+            "lower": -0.024623803009575923
+          }
+        }
+      ]
+    }
+  ]
+}
