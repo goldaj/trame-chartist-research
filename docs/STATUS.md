@@ -6534,3 +6534,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 232
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_232.md) : 98,03 % ordres extrema certifiés sans gain, premier seuil futur associé28,4/55/77,6 mais prédiction auxiliaire échoue ; funding router aucun fit6R19D, cap58,29 ; G19 cap63,75 contre placebo64,11,21/70 réétiquetés par révision. **830 lots,103 445 évaluations/rejeux (263 H1,567 autres),6 661 historiques relus,1 713 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · GRAM : shrinkage conjoint vers les marges
+
+- [138 évaluations/rejeux](../results/experiments/20261231_gram_joint_neutral_shrinkage/REPORT.md),84/84 parents exacts,54 politiques nouvelles,0 alphabet. PERSIST-SHRINK2019 54,493,84R66D,b+.0076 LAST/+.457 COUNT mais−.251 joint/−1,833 nul ; récent53,449. SIDE-SHRINK récent56,648 vs joint57,104 LAST57,362,7R12D vs joint, b−1,450/−4,844/−.467 COUNT,731/731 poids joint>0. 1/54 conjoint LAST/COUNT,6 joint,0 ≥60. Brier18/54 positif joint,13 COUNT,0 LAST ; logloss18/14/0.6561 fixtures,116 préfixes,deux reprises. **831 lots,103 583 évaluations/rejeux (263 H1,568 autres),6 661 historiques relus,1 713 restant.** Réserve fermée.
