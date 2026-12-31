@@ -6458,3 +6458,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Sélecteur par performances récentes des experts online
 
 - [144 évaluations/rejeux](../results/experiments/20261231_world_rolling_online_selector/REPORT.md),96/96 parent exactes,48 nouvelles politiques,0 alphabet. BTC180-0 récent58,738 vs LAST57,362 COUNT58,637 online et COUNT59,011 figé ;17R8D vsLAST,b+.452 ;5 switches/25 décisions modifiées ;b−.469 vsCOUNT online,−.987 vs gel. 2019 même règle50,174 vsLAST51,005. 2/48 b positive LAST,4 COUNT,0 conjointes,2 alias,0 ≥60. 16 SHA,188 préfixes+120 tests décision et120 perturbations,deux reprises. **818 lots,102 197 évaluations/rejeux (260 H1,558 autres),6 521 historiques relus,1 853 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 226
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_226.md). OFR transition total99,75% vs financement87,11% (contrefactuel), M2 20/20 signes constants, taux réels/nominal106 oppositions/1212 ; papillon214 persistantes ≥1pb. PAXG 136 bougies à côté nul, stablecoin quasi toutes clôtures neutres actives. SCFIS calendrier/collecte/version, STLFSI v2 et Tealbook, port et dealers : date mesurée≠publication. Aucun nouveau backtest. **818 lots,102 197 évaluations/rejeux (260 H1,558 autres),6 541 historiques relus,1 833 restant.** Réserve fermée.
