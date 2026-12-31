@@ -6462,3 +6462,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 226
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_226.md). OFR transition total99,75% vs financement87,11% (contrefactuel), M2 20/20 signes constants, taux réels/nominal106 oppositions/1212 ; papillon214 persistantes ≥1pb. PAXG 136 bougies à côté nul, stablecoin quasi toutes clôtures neutres actives. SCFIS calendrier/collecte/version, STLFSI v2 et Tealbook, port et dealers : date mesurée≠publication. Aucun nouveau backtest. **818 lots,102 197 évaluations/rejeux (260 H1,558 autres),6 541 historiques relus,1 833 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 227
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_227.md). TIC contrôles d'identité tableau/prose et 12 mois/10 éditions TRAIN, montants Trésor bruts constants et nets différents. Triangle seuil d'activité fixe effondré à3,43%/0,09%, rang28j restaure couverture ; raccords non additifs. USDC près de parité 240/807 forts flux ; direction distincte de volume. UKMPD fenêtres de surprise, VIX âge/absence nouveauté et rupture. Aucun nouveau backtest. **818 lots,102 197 évaluations/rejeux (260 H1,558 autres),6 561 historiques relus,1 813 restant.** Réserve fermée.
