@@ -1,0 +1,3 @@
+# Préenregistrement — J1 transfert mémoire exponentielle amplitude
+
+Même six fenêtres et seuils TRAIN du parent amplitude J1. N=30/90 observations disponibles, fréquence simple et contexte local, roulant uniforme contre exponentielle alpha=2/(N+1), masse totale de comptes N, même smoothing, direction LAST TRAIN constante. Même historique disponible, noyaux et états initiaux différents, aucune attribution à un effet pur d'actualisation. 48 scores,24 paires, 12 rejeux du parent roulant30 (Brier/BA, exactitude départage stable si égalités). Bootstrap 1000 blocs30, 116 préfixes,48 troncatures et perturbations prochaines réponses, deux exécutions. Aucun ajustement DEV ni réserve 2022–26, données et décisions individuelles non publiées.
