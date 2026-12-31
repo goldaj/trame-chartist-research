@@ -1,0 +1,3 @@
+# H+1 · Transfert de la part de run terminal
+
+Préenregistré avant exécution. Même 16 SHA, TRAIN 4215, CAL 4416, deux DEV 1335 que interval_decoder_budget. Rejouer quatre témoins LAST/COUNT8/SIGNED/ABS. Quatre nouveaux bras: part de masse et de longueur du run terminal non nul des huit rendements quantifiés, quatre bins égaux combinés au signe du dernier rendement; témoin renverse sept précédents, garde le dernier (même zéro) et multiensemble. Même support TRAIN et CAL, même repli, bootstrap par blocs24. Vérifier 6561 mots et invariance insertion zéro/subdivision égale, préfixes; seulement agrégats. 8 nouveaux scores, aucun prix brut ni réserve. 
