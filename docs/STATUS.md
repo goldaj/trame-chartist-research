@@ -6396,3 +6396,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 222
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_222.md). Routes ETHBTC divergentes près de zéro,77/328 jours avec conflit H mais1 ou2 agrégé ; EURUSD −0,81 % minutes et−67,63 % fenêtres strictes, GBPUSD horaire erroné153min malgré couverture ; GLD/EURUSD taille vs millésime et calendrier, FINRA/EIA publications, deux lignes GVZ fériées. Aucun nouveau backtest. **808 lots,101 487 évaluations/rejeux (257 H1,551 autres),6 461 historiques relus,1 913 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Clôture précédente projetée dans la fourchette J1
+
+- [48 évaluations/rejeux](../results/experiments/20261231_d1_prior_close_range_migration/REPORT.md),12/12 BA témoins parent exactes,36 nouvelles,135 géométries/6561 fixtures/3924–3990–3040 distinctions/116 préfixes/deux reprises. ORIGIN-CLOSE2019 52,150 vsLAST48,995 COUNT50,239 rotation49,907,b−3,756/−2,654/−1,211 ; cap60,180 support365, puis récent50,780,108R160D (58/60 et50/100),b−10,352/−4,900/−1,465. OPEN47,951, CONFLICT exact LAST six fenêtres ; seule borne conjointe positive placebo2019. 6/36 b posLAST,4 COUNT,6 alias,0 BA≥60,1 cap≥60 non récent. **809 lots,101 535 évaluations/rejeux (257 H1,552 autres),6 461 historiques relus,1 913 restant.** Réserve fermée.
