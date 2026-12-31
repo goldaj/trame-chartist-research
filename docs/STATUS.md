@@ -6860,3 +6860,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 259
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_259.md) : **oracle LZ97,75 %, 243/305 réparations partagées, histogramme35 uniques ; 84 triplets oracle>60 mais aucun vote bat TWIN. Quorum prix/volume limité59,902% même voix parfaite.** Cible minuit parfaite sur08h73,589%, axe PCA restitue interaction sans gain robuste. **875 lots,108 091 évaluations/rejeux (276 H1,599 autres),7 201 historiques relus,1 173 restant.** Réserve fermée, aucun nouveau backtest.
+
+
+### 31 décembre 2026 · Inventaire historique 260
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_260.md) : **GLD budget187 couvre164 corrections, oracle75,107% inchangé, causal90R97D ; fit époque ancienne +4,54pp à taille1005 égale.** Filtre âge60j efface gain BTC2020 sans restaurer2021 ; 5/7 Brier meilleur deux plis, 0/7 borne BA positive deux. XAU synchrone100% fuite. **875 lots,108 091 évaluations/rejeux (276 H1,599 autres),7 221 historiques relus,1 153 restant.** Réserve fermée, aucun nouveau backtest.
