@@ -6750,3 +6750,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - Correctif de départage J+1 [token conjoint](../results/experiments/20261231_d1_joint_token_shrinkage/REPORT.md#correctif-du-départage-numérique--contrôle-du-31-décembre) : 7/72 exactitudes changées, aucune probabilité ou BA changée ; 1/54 exact positif et 6/54 logloss,0 les deux. 2015 roulant7,945→10,959%,b+.548pp après égalités ; récent inchangé. **861 lots,107 483 évaluations/rejeux (272 H1,589 autres),7 041 historiques relus,1 333 restant.** Pas de nouvelle simulation comptée, réserve fermée.
+
+
+### 31 décembre 2026 · Grammaire : amplitude conditionnée sur direction prévue
+
+- [54 évaluations de décodage](../results/experiments/20261231_gram_direction_anchored_amplitude/REPORT.md),116 préfixes,1/36 borne exact positive,0/36 amplitude. 2019 roulant7,945→11,233,b+1,644,19R7D ; inverse8,219 ; récent12,859→13,406,b−1,368 et amplitude seule22,709→21,204. Direction LAST inchangée. **862 lots,107 537 évaluations/rejeux (272 H1,590 autres),7 041 historiques relus,1 333 restant.** Réserve fermée.
