@@ -1,0 +1,3 @@
+# Préenregistrement — H1 transfert de la direction ancrée
+
+Même états exacts, données et contexte que H1 joint/amplitude, même direction LAST gelée TRAIN. Trois choix amplitude (marginale, conditionnée par le signe prédit, par signe inverse), trois politiques FROZEN ONLINE ROLL720, deux fenêtres, 18 évaluations de décodage. Aucun nouveau fit, comparer exactitude token, amplitude seule, direction fixe, bootstrap apparié bloc24h 1000. Contrôle préfixe, perturbation étiquette courante, 16 SHA, deux exécutions. Départage première classe à 1e-12 du max. Aucune sélection DEV, pas de réserve ni données individuelles.
