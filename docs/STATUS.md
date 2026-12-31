@@ -6372,3 +6372,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 220
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_220.md). Volume fixe/local, dérive des coûts, CFNAI36 éditions TRAIN, CP601/1305 dates communes six taux, CPFF saut de définition +198 %, horloges et révisions. Aucun nouveau backtest ni gain revendiqué. **804 lots,99 619 évaluations/rejeux (256 H1,548 autres),6 421 historiques relus,1 953 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Horloge des extrêmes de clôtures et fourchettes J1
+
+- [576 évaluations/rejeux](../results/experiments/20261231_d1_close_extrema_clock/REPORT.md),540/540 parent exact,36 nouveaux,6561 fixtures/4917–5069–3205 distinctions/116 préfixes/deux reprises. LOW2019 58,153 vsLAST48,995 COUNT50,239 b+3,711/+2,609 mais b−3,492 ROT et récent51,916. HIGH récent58,244 vsLAST57,362 COUNT52,992 ROT52,412,34R26D,b−.482/+1,367/+2,264,borne absolue55,117. Cap double57,362, support689/731. Maximum cap59,913 placebo2015.7/36 b posLAST,4 COUNT,2 conjointes,0 alias,0 BA/cap≥60. **805 lots,100 195 évaluations/rejeux (256 H1,549 autres),6 421 historiques relus,1 953 restant.** Réserve fermée.
