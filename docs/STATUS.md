@@ -6727,3 +6727,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : dépendance jointe rétrécie
 
 - [72 scores](../results/experiments/20261231_d1_joint_token_shrinkage/REPORT.md),116 préfixes,54 paires à marginales égales ; 1/54 borne exacte positive,6/54 logloss,0 les deux. Récent roulant FACT11,902→SHR25/50 12,859→JOINT12,175 %, logloss2.355676→2.355782/2.367111/2.435501,BA48,537 identique, LAST57,362. **858 lots,107 331 évaluations/rejeux (271 H1,587 autres),7 021 historiques relus,1 353 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 251
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_251.md) : GLD/JPY sans gain ; premier franchissement minute diverge des extrema 29,24/36,53 %, améliore proxy mais pas CUT ; report de mouvement change presque toutes coupes, très peu décisions ; longueur historique accrue détériore le rythme ancré. **858 lots,107 331 évaluations/rejeux (271 H1,587 autres),7 041 historiques relus,1 333 restant.** Réserve fermée, aucun nouveau backtest.

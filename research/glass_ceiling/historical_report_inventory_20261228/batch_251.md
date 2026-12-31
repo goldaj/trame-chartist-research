@@ -1,0 +1,33 @@
+# Lot 251 — lecture de 20 rapports historiques
+
+Positions 5001–5020 de la file figée; chaque texte lu intégralement, taille octets et SHA Git blob contrôlés 20/20 avant synthèse. Aucun nouveau backtest. Réserve fermée.
+
+| Position et rapport | SHA | Observation |
+|---|---|---|
+| 5001 [20261215_h1_gld_premium](../../../results/experiments/20261215_h1_gld_premium/REPORT.md) | `7ee5179919e2e1f128d6f548293d2efe95106f3a` | Prime GLD +.004pp contre âge/rendement, IC traverse zéro ; 168R171D vs CUT. Publication quotidienne répétée en heures. |
+| 5002 [20261215_h1_gld_premium_units](../../../results/experiments/20261215_h1_gld_premium_units/REPORT.md) | `3331ef22385eb0446b0d2af6ea58250d97fda081` | Normalisation des unités ne sauve pas le bloc GLD ; rang seul alias exact de l'ancien complet, normalisé −.046pp vs CUT. |
+| 5003 [20261215_h1_gld_share_change](../../../results/experiments/20261215_h1_gld_share_change/REPORT.md) | `75fb935c2bffad12a47b7de2e105838b83a81ae9` | Créations/rachats de parts +.010pp vs âge/rendement, IC traverse zéro ; Brier pire, garde trois dates pas réception réelle. |
+| 5004 [20261215_h1_gvz_gold_gap](../../../results/experiments/20261215_h1_gvz_gold_gap/REPORT.md) | `43c1c8b4d2507f46a2fce82d97ed194fb1c30cc5` | GVZ−réalisé GLD sous CUT les deux années ; interaction or contre VIX non transportée, 252 jours source distincts/an. |
+| 5005 [20261215_h1_hysteresis_event_gate](../../../results/experiments/20261215_h1_hysteresis_event_gate/REPORT.md) | `da39169957a968ad26ad3e6a98796dabdc7cb133` | Hystérésis activée 956/627 origines mais seulement39/29 décisions, 18R21D puis15R14D, aucun gain répliqué. |
+| 5006 [20261215_h1_interval_bridge](../../../results/experiments/20261215_h1_interval_bridge/REPORT.md) | `ca4f3ce83f7a0a4feb9298615d70c20ddb07aa74` | Pont géométrique 18 tokens sur17520 et6 changements (3R3D) ; couverture rare intrinsèque, coupure exclut minuit2022 avant calcul. |
+| 5007 [20261215_h1_interval_sign_gate](../../../results/experiments/20261215_h1_interval_sign_gate/REPORT.md) | `25a479e1ae9144f773e5ddec4e92e5f1a295179a` | Signe intervalle réel filtre continuation brute mais sous CUT ; même couverture TRAIN 1820 ne signifie pas mêmes dates DEV ; 445/446 dates divergentes. |
+| 5008 [20261215_h1_jpy_disagreement_vote](../../../results/experiments/20261215_h1_jpy_disagreement_vote/REPORT.md) | `1d870dcb0871b2206c9b62270810dedd5ec94891` | USDJPY chez désaccords : aucune cellule directe n'autorise bascule ; oracle du menu sur787 cas atteint seulement58.08. |
+| 5009 [20261215_h1_jpy_turn_external](../../../results/experiments/20261215_h1_jpy_turn_external/REPORT.md) | `a4ab226ddfdc725b07e1b28036320f420ad96368` | Retournement yen bat retard sur dates appariées mais perd contre CUT sur les deux lots ; borne négative. |
+| 5010 [20261215_h1_local_ordinal_echo](../../../results/experiments/20261215_h1_local_ordinal_echo/REPORT.md) | `7d79bd58481f57d4efb3fadf2a970b1e2c0be1ad` | Analogue ordinal local 2093 apparitions, départage récent 7555/17520 ; suite réelle et témoins inversés sous CUT. |
+| 5011 [20261215_h1_m1_boundary_vs_interior](../../../results/experiments/20261215_h1_m1_boundary_vs_interior/REPORT.md) | `0fa349bfd24dab3c74e4601b7d09125a2e5c96fc` | Bords minute vs rotation 30min +.09 puis−.09pp ; tronc plus faible mais pas signal robuste. |
+| 5012 [20261215_h1_m1_event_rhythm](../../../results/experiments/20261215_h1_m1_event_rhythm/REPORT.md) | `6c2245023670c5e81d3ccfa9b98637adfeca004b` | Découpage mouvement vs même nombre régulier −.074/−.091pp ; même préfixe et ancrage, fragment final non zéro. |
+| 5013 [20261215_h1_m1_first_crossing_2019_2020](../../../results/experiments/20261215_h1_m1_first_crossing_2019_2020/REPORT.md) | `d8481fd93e5a39ee16866377f915b6fe8ae1ff1b` | Premier franchissement diffère ordre extrêmes29.24/36.53% ; meilleure fidélité vs proxy mais CUT non battu. |
+| 5014 [20261215_h1_m1_first_crossing_vs_extrema](../../../results/experiments/20261215_h1_m1_first_crossing_vs_extrema/REPORT.md) | `85209b961579951e43f1cb1b90ea52f493eb84a5` | Sur 6746 heures deux bords en 2021, 420 indéterminées à la minute ; 2310/6324 inversions, pas d'invention intra-minute. |
+| 5015 [20261215_h1_m1_motion_carry](../../../results/experiments/20261215_h1_m1_motion_carry/REPORT.md) | `8e23c8e59d2a33a58cea1257ce9bb2715f42974d` | Report du dépassement change quasi toutes coupes (8716/8756 et8719/8755) mais118/67 décisions ; pas de gain grille ou CUT. |
+| 5016 [20261215_h1_m1_pair_order](../../../results/experiments/20261215_h1_m1_pair_order/REPORT.md) | `f9aad50a934ea862c71c19e2fdeea6b306ac1008` | Ordre réel paires 2020 +.077pp CUT non robuste, 2021 −.036 ; permutation altère qualité, pas preuve d'information prédictive. |
+| 5017 [20261215_h1_m1_pair_phase](../../../results/experiments/20261215_h1_m1_pair_phase/REPORT.md) | `17bd7cb6780545eb7e8be6fec294ca71f7313238` | Phase A/B classements changent par année ; fusion +.054/−.093pp vs CUT malgré Brier meilleur. |
+| 5018 [20261215_h1_m1_rhythm_anchors](../../../results/experiments/20261215_h1_m1_rhythm_anchors/REPORT.md) | `911bf5545e818d86e31aa043c1f1e4c6ced1106f` | Rythme ancré +.125pp CUT en2020 non robuste, inférieur en2021 ; capacité de reconstruire heure close≠prédire prochaine. |
+| 5019 [20261215_h1_m1_rhythm_long_train](../../../results/experiments/20261215_h1_m1_rhythm_long_train/REPORT.md) | `5d9173099d69e2c9db376b3fbeec7f81428ecbe3` | Historique égal 17452 heures récent supérieur ancien ; doubler à34937 détériore −.160pp, borne négative ; durée et période confondues. |
+| 5020 [20261215_h1_m1_transport_phase](../../../results/experiments/20261215_h1_m1_transport_phase/REPORT.md) | `b1f94c8ca3b9ded1a560a3578976599c516a2499` | Transport par quarts alignés bat rotation +.281pp en2020, pas en2021 ; CUT au-dessus deux lots, témoin dégradé. |
+
+## Patterns vérifiables
+
+- La fidélité de la description d'un chemin n'est pas la capacité à prévoir le suivant. Premier franchissement, ordre et transport aligné peuvent battre un proxy dégradé sans dépasser CUT. Ne pas traiter les minutes ambiguës comme un ordre certain.
+- Compter des publications distinctes, pas les répétitions horaires d'un signal quotidien. Harmoniser unités et témoins temporels n'a pas suffi pour GLD ni JPY sur ces études.
+- Même couverture d'apprentissage et même volume d'entrée ne garantissent pas même couverture ou mêmes décisions au test. Rapporter dates d'activation, changements réels et R/D; vérifier un oracle limité au menu disponible avant toute optimisation. 
+- Historique plus long ne résout pas la non-stationnarité; comparer durée égale et dates égales.
