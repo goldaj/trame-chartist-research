@@ -6785,3 +6785,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Grammaire : quartile amplitude avec mémoire exponentielle
 
 - [48 scores](../results/experiments/20261231_gram_amplitude_last_quartile_decay/REPORT.md),24/24 parents,24 nouveaux ;0/36 contexte b positif fréquence,0/24 quartile vs CTX. Récent90 FREQ .186916,CTX .191115,LASTQ .189872,LAG .191967 ; exact LASTQ15,048 vsFREQ13,817 mais Brier b−.006432. Direction fixe. **867 lots,107 731 évaluations/rejeux (274 H1,593 autres),7 061 historiques relus,1 313 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 253
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_253.md) : **ancien feedback H1 exact +3,08/+0,83pp contre gel ; 3 amplitudes comptées +.63/+1,15pp fréquence roulante, ordre dégrade ; retard entrée +3,08→+.49pp**, direction sous CUT ou fixe. Témoin cellule de réception inverse CUT, exclu oracle. **867 lots,107 731 évaluations/rejeux (274 H1,593 autres),7 081 historiques relus,1 293 restant.** Réserve fermée, aucun nouveau backtest.

@@ -488,3 +488,5 @@
 31/12/2026 07:05 : [lot 251](batch_251.md), 5 020/6 353 relus, 1 333 restant ; 20/20 SHA et tailles. Total 7 041 rapports historiques. Pas de nouvelle simulation.
 
 31/12/2026 07:15 : [lot 252](batch_252.md), 5 040/6 353 relus, 1 313 restant ; 20/20 SHA et tailles. Total 7 061 rapports historiques. Pas de nouvelle simulation.
+
+31/12/2026 07:25 : [lot 253](batch_253.md), 5 060/6 353 relus, 1 293 restant ; 20/20 SHA et tailles. Total 7 081 rapports historiques. Pas de nouvelle simulation.
