@@ -6698,3 +6698,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 248
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_248.md) : **amplitude contextuelle H1 Brier −4,9%/−2,1%, transfert ancien −5,38% ; actualisation horaire vs quotidienne −.24%/−.12% seulement, contexte explique l'essentiel.** Token conjoint 19,12/17,83 vs18,46/16,85, direction inchangée. Fusion places microgain non indépendant ; ordre, durée, annulations non robustes. **853 lots,107 119 évaluations/rejeux (269 H1,584 autres),6 981 historiques relus,1 393 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · H+1 : feedback d'amplitude à état initial égal
+
+- [16 scores](../results/experiments/20261231_h1_amplitude_context_feedback/REPORT.md),16 SHA,364 préfixes,8/8 bornes de gain Brier après feedback positives. CTX .164330→.163771 et .158975→.158431 (−.34% deux lots, token exact inchangé). CTX roulant720 .174284→.160898 et .177783→.157339 (−7,68%/−11,50%) mais token conjoint17,004→16,479 et17,453→16,554. BA direction inchangée54,954/57,019. **854 lots,107 135 évaluations/rejeux (270 H1,584 autres),6 981 historiques relus,1 393 restant.** Réserve fermée, score amplitude distinct.

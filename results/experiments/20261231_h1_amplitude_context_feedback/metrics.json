@@ -1,0 +1,216 @@
+{
+  "cal": 4416,
+  "cuts": [
+    1339,
+    3054,
+    5655,
+    11776
+  ],
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "median": 4146,
+  "prefix": 364,
+  "train": 4215,
+  "windows": [
+    {
+      "n": 1335,
+      "scores": [
+        {
+          "amplitudeExact": 0.2801498127340824,
+          "brier": 0.1678036053878196,
+          "directionBA": 0.5495384241638999,
+          "jointExact": 0.1453183520599251,
+          "logloss": 1.5310654487701603,
+          "name": "FREQ-FROZEN"
+        },
+        {
+          "amplitudeExact": 0.2801498127340824,
+          "brier": 0.16715086572160273,
+          "directionBA": 0.5495384241638999,
+          "feedbackGain": 0.0006527396662168528,
+          "feedbackLower": 0.0004280697055593344,
+          "gainVsFreqFrozen": 0.0006527396662168528,
+          "jointExact": 0.1453183520599251,
+          "logloss": 1.5259290095900222,
+          "lowerVsFreqFrozen": 0.0004280697055593344,
+          "name": "FREQ-ONLINE"
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.16433048083986673,
+          "directionBA": 0.5495384241638999,
+          "gainVsFreqFrozen": 0.0034731245479528486,
+          "jointExact": 0.16029962546816479,
+          "logloss": 1.5038582150411528,
+          "lowerVsFreqFrozen": -0.0002460628387470242,
+          "name": "CTX-FROZEN"
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.1637710444541643,
+          "directionBA": 0.5495384241638999,
+          "feedbackGain": 0.0005594363857024402,
+          "feedbackLower": 0.000390670767365925,
+          "gainVsFreqFrozen": 0.004032560933655288,
+          "jointExact": 0.16029962546816479,
+          "logloss": 1.500336706907981,
+          "lowerVsFreqFrozen": 0.0003467539826422328,
+          "name": "CTX-ONLINE"
+        },
+        {
+          "amplitudeExact": 0.29213483146067415,
+          "brier": 0.16347052854948185,
+          "directionBA": 0.5495384241638999,
+          "feedbackGain": 0.012740116090025923,
+          "feedbackLower": 0.007762189123128412,
+          "gainVsFreqFrozen": 0.004333076838337731,
+          "jointExact": 0.1655430711610487,
+          "logloss": 1.4942034861727405,
+          "lowerVsFreqFrozen": 0.0010428044914783932,
+          "name": "FREQ-ROLL720"
+        },
+        {
+          "amplitudeExact": 0.2973782771535581,
+          "brier": 0.1608983035586862,
+          "directionBA": 0.5495384241638999,
+          "feedbackGain": 0.01338608500399131,
+          "feedbackLower": 0.008456365408987684,
+          "gainVsFreqFrozen": 0.006905301829133381,
+          "jointExact": 0.1647940074906367,
+          "logloss": 1.4867303636180027,
+          "lowerVsFreqFrozen": 0.003594295996068277,
+          "name": "CTX-ROLL720"
+        },
+        {
+          "amplitudeExact": 0.24943820224719102,
+          "brier": 0.17621064463950778,
+          "directionBA": 0.5495384241638999,
+          "gainVsFreqFrozen": -0.008407039251688194,
+          "jointExact": 0.15280898876404495,
+          "logloss": 1.5508695363876357,
+          "lowerVsFreqFrozen": -0.011735977068368202,
+          "name": "FREQ-ROLL720-FROZEN"
+        },
+        {
+          "amplitudeExact": 0.31310861423220976,
+          "brier": 0.1742843885626775,
+          "directionBA": 0.5495384241638999,
+          "gainVsFreqFrozen": -0.006480783174857926,
+          "jointExact": 0.1700374531835206,
+          "logloss": 1.5460326805006939,
+          "lowerVsFreqFrozen": -0.009481831905545779,
+          "name": "CTX-ROLL720-FROZEN"
+        }
+      ],
+      "window": "2019AugSep"
+    },
+    {
+      "n": 1335,
+      "scores": [
+        {
+          "amplitudeExact": 0.31835205992509363,
+          "brier": 0.16681946968613148,
+          "directionBA": 0.5701937928804914,
+          "jointExact": 0.1707865168539326,
+          "logloss": 1.5051546689536803,
+          "name": "FREQ-FROZEN"
+        },
+        {
+          "amplitudeExact": 0.31835205992509363,
+          "brier": 0.16552019385849406,
+          "directionBA": 0.5701937928804914,
+          "feedbackGain": 0.0012992758276373921,
+          "feedbackLower": 0.0009418447133633768,
+          "gainVsFreqFrozen": 0.0012992758276373921,
+          "jointExact": 0.1707865168539326,
+          "logloss": 1.4984287935345522,
+          "lowerVsFreqFrozen": 0.0009418447133633768,
+          "name": "FREQ-ONLINE"
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15897497445057687,
+          "directionBA": 0.5701937928804914,
+          "gainVsFreqFrozen": 0.007844495235554609,
+          "jointExact": 0.16853932584269662,
+          "logloss": 1.4576496090335964,
+          "lowerVsFreqFrozen": 0.0034387626975338516,
+          "name": "CTX-FROZEN"
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15843114573074785,
+          "directionBA": 0.5701937928804914,
+          "feedbackGain": 0.0005438287198289872,
+          "feedbackLower": 0.000346328407671655,
+          "gainVsFreqFrozen": 0.008388323955383595,
+          "jointExact": 0.16853932584269662,
+          "logloss": 1.454226897715368,
+          "lowerVsFreqFrozen": 0.004033189428616365,
+          "name": "CTX-ONLINE"
+        },
+        {
+          "amplitudeExact": 0.3063670411985019,
+          "brier": 0.16113183259613956,
+          "directionBA": 0.5701937928804914,
+          "feedbackGain": 0.01889553767611965,
+          "feedbackLower": 0.013447894218624138,
+          "gainVsFreqFrozen": 0.005687637089991902,
+          "jointExact": 0.1752808988764045,
+          "logloss": 1.466873640440632,
+          "lowerVsFreqFrozen": 0.0027508652828524623,
+          "name": "FREQ-ROLL720"
+        },
+        {
+          "amplitudeExact": 0.2868913857677903,
+          "brier": 0.15733922669408915,
+          "directionBA": 0.5701937928804914,
+          "feedbackGain": 0.020443703636589174,
+          "feedbackLower": 0.015407537919002384,
+          "gainVsFreqFrozen": 0.009480242992042297,
+          "jointExact": 0.1655430711610487,
+          "logloss": 1.452332453498383,
+          "lowerVsFreqFrozen": 0.00631524185214905,
+          "name": "CTX-ROLL720"
+        },
+        {
+          "amplitudeExact": 0.21647940074906366,
+          "brier": 0.18002737027225924,
+          "directionBA": 0.5701937928804914,
+          "gainVsFreqFrozen": -0.013207900586127754,
+          "jointExact": 0.13408239700374533,
+          "logloss": 1.550501489778997,
+          "lowerVsFreqFrozen": -0.016213614417031782,
+          "name": "FREQ-ROLL720-FROZEN"
+        },
+        {
+          "amplitudeExact": 0.31910112359550563,
+          "brier": 0.17778293033067835,
+          "directionBA": 0.5701937928804914,
+          "gainVsFreqFrozen": -0.010963460644546875,
+          "jointExact": 0.1745318352059925,
+          "logloss": 1.549214623801784,
+          "lowerVsFreqFrozen": -0.013437338750791176,
+          "name": "CTX-ROLL720-FROZEN"
+        }
+      ],
+      "window": "2019NovDec"
+    }
+  ]
+}
