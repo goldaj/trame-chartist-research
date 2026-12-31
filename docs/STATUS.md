@@ -6482,3 +6482,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 228
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_228.md) : WEI âge égal,45/80 inversions si maturités mélangées,85 révisions de même samedi ; XAU extension H1 surtout effet TRAIN (+.813pp simple), J1 −7.709pp ; VXHYG recalcul post-arrêt, VXTLT calendriers et WTI éditions en lot. **821 lots,102 667 évaluations/rejeux (261 H1,560 autres),6 581 historiques relus,1 793 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · WORLD : choix sur désaccords passés
+
+- [144 évaluations/rejeux](../results/experiments/20261231_world_disagreement_selector/REPORT.md),96/96 parent,48 autres politiques,0 alphabet. BTC180-5 récent58,238 vs LAST57,362/COUNT58,637 online,18 flips12R6D,b+.089 LAST/−1,266 COUNT ; 2019 50,440,b−1,995 LAST. 1/48 borne positive LAST,6 COUNT,0 conjointes,1 alias,0 ≥60. 16 SHA,175 géométries,6561 mots,188 préfixes et contrôles causalité,2 reprises. **822 lots,102 811 évaluations/rejeux (261 H1,561 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
