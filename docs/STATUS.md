@@ -6438,3 +6438,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 224
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_224.md). H.4.1 : clés d'archive et DST, M2 révision −27,4pb ; Ida faux rebond BSEE et distinction capacité/débit, publication EIA déjà le 9 ; ISO-NE prior-day et délais, E ANow non disponible. Kraken 224 appariements uniques sous500ns et 275 égalités des deux horloges sans réception mesurée ; pages1000 plus efficaces sur un seul choc, triangle ETH natif/synthétique non synchrone. Aucun nouveau backtest. **814 lots,101 807 évaluations/rejeux (259 H1,555 autres),6 501 historiques relus,1 873 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Null conditionnel des barrières neutres GRAM
+
+- [66 évaluations/rejeux](../results/experiments/20261231_gram_barrier_conditional_null/REPORT.md),48/48 parent exactes,18 témoins nouveaux,0 alphabet ;6 561 fixtures/684–326–556 distinctions/116 préfixes/deux reprises. LAST récent55,345 vs ancien50,704 et conditionnel54,889,b+2,189→−0,412 ; SURVIVORS53,973 vs48,528/54,099,b+1,821→−1,126. EXCESS49,603 vs47,142,b+.988 conditionnel,mais−11,533 LAST. 4/18 bornes positives ancien,1/18 conditionnel,0 conjointes LAST/COUNT,0 BA/cap≥60. **815 lots,101 873 évaluations/rejeux (259 H1,556 autres),6 501 historiques relus,1 873 restant.** Réserve fermée.
