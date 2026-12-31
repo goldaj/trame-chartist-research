@@ -6562,3 +6562,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · GRAM : toutes paires autour des neutres
 
 - [66 évaluations/rejeux](../results/experiments/20261231_gram_all_pair_neutral_gap/REPORT.md),12/12 parents exacts,54 autres,0 alphabet. SIDE récent53,317 vs parent52,808 LAST57,362 COUNT52,992 FIXED53,541,139R163D b−8,069/−3,747/−1,486 ; double soutien731/731,capLAST.7/54 b posLAST,0 COUNT,1/18 réel vs FIXED et1 vsPERM,0 conjoint,0≥60.6561 fixtures,116 préfixes,deux reprises. **835 lots,103 781 évaluations/rejeux (264 H1,571 autres),6 701 historiques relus,1 673 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 235
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_235.md) : boucle un token ancien amplitude29,32→33,15, compteur90j32,60 ; garde double27,26→29,04, direction inférieure à TWIN. Routeur 50/58 changements, oracle69,219/63,039 vs réel58,133/55,616 ; recent sous TWIN. Contexte correctement imputé ne garantit pas direction ; synthèse et métriques non indépendantes. **835 lots,103 781 évaluations/rejeux (264 H1,571 autres),6 721 historiques relus,1 653 restant.** Aucun nouveau backtest, réserve fermée.
