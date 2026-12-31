@@ -6795,3 +6795,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 254
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_254.md) : voisins 3 227 changements vs302 ridge mais −1,07pp CUT, plus de capacité réseau sans gain. Rotation change coefficients sans décision, orientation CUT simple renommage; contraintes post-émission et retours interpolés distincts. **867 lots,107 731 évaluations/rejeux (274 H1,593 autres),7 101 historiques relus,1 273 restant.** Réserve fermée, aucun nouveau backtest.
+
+
+### 31 décembre 2026 · H+1 : stress de réception amplitude exponentielle
+
+- [16 scores](../results/experiments/20261231_h1_amplitude_receipt_decay/REPORT.md),4/4 parents à parité,12 nouveaux,364 préfixes. 0/12 borne positive Brier vs NOW ; tous les exacts conjoints ponctuels montent, ex. récent CTX2160 BOTH16,629→18,127% mais Brier .156080→.157124. Direction fixe ; pas de borne exact ni délai réel. **868 lots,107 747 évaluations/rejeux (275 H1,593 autres),7 101 historiques relus,1 273 restant.** Réserve fermée.
