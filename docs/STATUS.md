@@ -6566,3 +6566,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 235
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_235.md) : boucle un token ancien amplitude29,32→33,15, compteur90j32,60 ; garde double27,26→29,04, direction inférieure à TWIN. Routeur 50/58 changements, oracle69,219/63,039 vs réel58,133/55,616 ; recent sous TWIN. Contexte correctement imputé ne garantit pas direction ; synthèse et métriques non indépendantes. **835 lots,103 781 évaluations/rejeux (264 H1,571 autres),6 721 historiques relus,1 653 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 236
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_236.md) : retour interpolé1447 vs quasi observé210 jours ; hystérésis207/210, compte moins bon. Rang signé59,989 sous60 ; volume seul60,055 en2020 borne57,089 et huit directions, effet non répliqué. TIPS×VIX87R82D mais−6,105pp BA ; rotations342/343 phases et17/17 décisions. **835 lots,103 781 évaluations/rejeux (264 H1,571 autres),6 741 historiques relus,1 633 restant.** Aucun nouveau backtest, réserve fermée.
