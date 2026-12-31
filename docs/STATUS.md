@@ -6498,3 +6498,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H1 : mélange probabiliste des mémoires
 
 - [80 évaluations/rejeux](../results/experiments/20261231_h1_depth_memory_mixture/REPORT.md),32/32 parents,48 autres,0 alphabet. 0/48 b positive contre propre expansion,16/48 contre courte,0 conjointe ; 0 Brier/logloss vs deux états. TAIL-ONLY récent .25 57,180 2R0D,b0 expansion/+.344 roulante,−.375 LAST/−.478 COUNT. RANGE .25 57,012 vs expansion57,377,10R15D,b−1,122. Meilleur57,497 placebo LAG-TAIL .75. 0/18 réelles positives LAST ou COUNT,9 alias,0 ≥60. 16 SHA,1024 fixtures/364 préfixes,2 reprises. **825 lots,103 023 évaluations/rejeux (262 H1,563 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
+
+### 31 décembre 2026 · GRAM : code conjoint de la masse neutre et du hiatus maximal
+
+- [84 évaluations/rejeux](../results/experiments/20261231_gram_d1_joint_neutral_gap/REPORT.md),48/48 parents,36 autres (18 réels/18 nuls). 6561 fixtures,2208/1956/2248 distinctions,116 préfixes,deux reprises. JOINT-SIDE récent57,104 vs GAP52,808 b+1,543/ LONG56,203 b−.863, LAST b−4,300/COUNT−.011,121R117D. Cap libre60,279→58,042 avec double480/731 (LONG731/731 cap58,719). 6/18 cap libre≥60 mais0 double ; seul double≥60 placebo2016 61,300/BA51,813. 0/18 réelles b positive vs deux parents ou LAST/COUNT,1/18 vs nul. **826 lots,103 107 évaluations/rejeux (262 H1,564 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.

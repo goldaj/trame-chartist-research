@@ -1,0 +1,5327 @@
+{
+  "fixtures": 6561,
+  "dist": [
+    2208,
+    1956,
+    2248
+  ],
+  "rawDist": [
+    2208,
+    1914,
+    1714
+  ],
+  "changed": 4050,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.44058781103498007
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281279
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.48512441399206596,
+          "absoluteLower": 0.4406156156156152,
+          "vsLAST": {
+            "delta": 0.04453660295708619,
+            "lower": 0.0014570690380340079,
+            "repairs": 67,
+            "harms": 51,
+            "flips": 118,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 24
+              },
+              {
+                "R": 31,
+                "D": 27
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06761630003606206,
+            "lower": -0.13407955708009872,
+            "repairs": 87,
+            "harms": 110,
+            "flips": 197,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 71
+              },
+              {
+                "R": 55,
+                "D": 39
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 346,
+          "coverDual": 335,
+          "oracle": 0.5741825940617862,
+          "dual": 0.5650468806346916,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.4685208558721001,
+          "absoluteLower": 0.4289671247805297,
+          "vsLAST": {
+            "delta": 0.027933044837119805,
+            "lower": -0.02631658871408613,
+            "repairs": 70,
+            "harms": 59,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 35
+              },
+              {
+                "R": 43,
+                "D": 24
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0842198581560284,
+            "lower": -0.1329767947788252,
+            "repairs": 92,
+            "harms": 120,
+            "flips": 212,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 86
+              },
+              {
+                "R": 65,
+                "D": 34
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 315,
+          "oracle": 0.5594121889650199,
+          "dual": 0.5552800817405938,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.4789788436110108,
+          "absoluteLower": 0.4429476782603475,
+          "vsLAST": {
+            "delta": 0.03839103257603077,
+            "lower": 0.004114668113582926,
+            "repairs": 48,
+            "harms": 34,
+            "flips": 82,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 19
+              },
+              {
+                "R": 22,
+                "D": 15
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07376187041711746,
+            "lower": -0.130952380952381,
+            "repairs": 94,
+            "harms": 119,
+            "flips": 213,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 75
+              },
+              {
+                "R": 63,
+                "D": 44
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 355,
+          "coverDual": 329,
+          "oracle": 0.5866690708017791,
+          "dual": 0.5800276475537925,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-SIGN",
+          "ba": 0.505394278158432,
+          "absoluteLower": 0.4607104251741532,
+          "vsLAST": {
+            "delta": 0.06480646712345232,
+            "lower": 0.004347956911596562,
+            "repairs": 92,
+            "harms": 69,
+            "flips": 161,
+            "byClass": [
+              {
+                "R": 54,
+                "D": 32
+              },
+              {
+                "R": 38,
+                "D": 37
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.04734643586969587,
+            "lower": -0.1008018327605957,
+            "repairs": 78,
+            "harms": 94,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 56
+              },
+              {
+                "R": 51,
+                "D": 38
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5724095444163961,
+          "dual": 0.5724095444163961,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-TRANS",
+          "ba": 0.4722923428296661,
+          "absoluteLower": 0.43605213814794686,
+          "vsLAST": {
+            "delta": 0.031704531794686915,
+            "lower": 0.006098297307088529,
+            "repairs": 47,
+            "harms": 38,
+            "flips": 85,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 38
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.08044837119846132,
+            "lower": -0.13945486236326482,
+            "repairs": 72,
+            "harms": 102,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 43
+              },
+              {
+                "R": 33,
+                "D": 59
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5594121889650198,
+          "dual": 0.5594121889650198,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-GAP-BALANCE",
+          "ba": 0.5176854189205428,
+          "absoluteLower": 0.48060227889310836,
+          "vsLAST": {
+            "delta": 0.07709760788556316,
+            "lower": 0.030427335016227908,
+            "repairs": 97,
+            "harms": 70,
+            "flips": 167,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 26
+              },
+              {
+                "R": 39,
+                "D": 44
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03505529510758503,
+            "lower": -0.09187503783980142,
+            "repairs": 73,
+            "harms": 85,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 46
+              },
+              {
+                "R": 46,
+                "D": 39
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 350,
+          "coverDual": 311,
+          "oracle": 0.5921535040269263,
+          "dual": 0.5793665103978843,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT",
+          "ba": 0.5052590455583604,
+          "absoluteLower": 0.4687537920155322,
+          "vsLAST": {
+            "delta": 0.06467123452338017,
+            "lower": 0.013330887298966549,
+            "repairs": 99,
+            "harms": 74,
+            "flips": 173,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 47
+              },
+              {
+                "R": 63,
+                "D": 27
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0474816684697681,
+            "lower": -0.1095392563224605,
+            "repairs": 91,
+            "harms": 105,
+            "flips": 196,
+            "byClass": [
+              {
+                "R": 20,
+                "D": 82
+              },
+              {
+                "R": 71,
+                "D": 23
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.014514965741074663,
+            "lower": -0.02251777322568977,
+            "repairs": 76,
+            "harms": 67,
+            "flips": 143,
+            "byClass": [
+              {
+                "R": 5,
+                "D": 62
+              },
+              {
+                "R": 71,
+                "D": 5
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.020134631566294026,
+            "lower": -0.005395791885211311,
+            "repairs": 35,
+            "harms": 26,
+            "flips": 61,
+            "byClass": [
+              {
+                "R": 2,
+                "D": 25
+              },
+              {
+                "R": 33,
+                "D": 1
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.0001352326000721208,
+            "lower": -0.05960055428364862,
+            "repairs": 80,
+            "harms": 78,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 59
+              },
+              {
+                "R": 54,
+                "D": 19
+              }
+            ]
+          },
+          "cover": 341,
+          "coverDual": 330,
+          "oracle": 0.5959700685178506,
+          "dual": 0.586834355090756,
+          "differentCodeFromRotation": 101,
+          "unseen": 3
+        },
+        {
+          "name": "JOINT-ORIENT-FIXED",
+          "ba": 0.49074407981728485,
+          "absoluteLower": 0.45684873696268136,
+          "vsLAST": {
+            "delta": 0.05015626878230563,
+            "lower": -0.007083485013954618,
+            "repairs": 85,
+            "harms": 69,
+            "flips": 154,
+            "byClass": [
+              {
+                "R": 64,
+                "D": 18
+              },
+              {
+                "R": 21,
+                "D": 51
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.061996634210842595,
+            "lower": -0.1147727272727273,
+            "repairs": 75,
+            "harms": 98,
+            "flips": 173,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 45
+              },
+              {
+                "R": 35,
+                "D": 53
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.005619665825219363,
+            "lower": -0.050729003494396935,
+            "repairs": 81,
+            "harms": 81,
+            "flips": 162,
+            "byClass": [
+              {
+                "R": 57,
+                "D": 23
+              },
+              {
+                "R": 24,
+                "D": 58
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.014650198341146779,
+            "lower": -0.047761778527533445,
+            "repairs": 32,
+            "harms": 39,
+            "flips": 71,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 6
+              },
+              {
+                "R": 2,
+                "D": 33
+              }
+            ]
+          },
+          "cover": 342,
+          "coverDual": 336,
+          "oracle": 0.5924840726048803,
+          "dual": 0.5703810554153144,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST",
+          "ba": 0.4538706575309526,
+          "absoluteLower": 0.41315061906479145,
+          "vsLAST": {
+            "delta": 0.01328284649597306,
+            "lower": -0.029440907999039152,
+            "repairs": 43,
+            "harms": 39,
+            "flips": 82,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 13
+              },
+              {
+                "R": 14,
+                "D": 26
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0988700564971752,
+            "lower": -0.15606005897574773,
+            "repairs": 84,
+            "harms": 119,
+            "flips": 203,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 69
+              },
+              {
+                "R": 50,
+                "D": 50
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.017940858276235122,
+            "lower": -0.04757176385629176,
+            "repairs": 37,
+            "harms": 43,
+            "flips": 80,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 25
+              },
+              {
+                "R": 24,
+                "D": 18
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.014650198341146775,
+            "lower": -0.04306407020074525,
+            "repairs": 25,
+            "harms": 32,
+            "flips": 57,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 1
+              },
+              {
+                "R": 0,
+                "D": 31
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.018421685298713783,
+            "lower": -0.06070889894419302,
+            "repairs": 76,
+            "harms": 81,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 57
+              },
+              {
+                "R": 50,
+                "D": 24
+              }
+            ]
+          },
+          "cover": 343,
+          "coverDual": 279,
+          "oracle": 0.5685479023921143,
+          "dual": 0.5557759346075248,
+          "differentCodeFromRotation": 94,
+          "unseen": 1
+        },
+        {
+          "name": "JOINT-PERSIST-FIXED",
+          "ba": 0.47181151580718766,
+          "absoluteLower": 0.432450291343786,
+          "vsLAST": {
+            "delta": 0.031223704772208226,
+            "lower": -0.02670792525386048,
+            "repairs": 76,
+            "harms": 66,
+            "flips": 142,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 21
+              },
+              {
+                "R": 27,
+                "D": 45
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.08092919822094001,
+            "lower": -0.12546580117802625,
+            "repairs": 69,
+            "harms": 98,
+            "flips": 167,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 51
+              },
+              {
+                "R": 41,
+                "D": 47
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.003290659935088342,
+            "lower": -0.026192196531791907,
+            "repairs": 63,
+            "harms": 64,
+            "flips": 127,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 11
+              },
+              {
+                "R": 16,
+                "D": 53
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.0004808270224786653,
+            "lower": -0.052124016102866086,
+            "repairs": 67,
+            "harms": 66,
+            "flips": 133,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 43
+              },
+              {
+                "R": 43,
+                "D": 23
+              }
+            ]
+          },
+          "cover": 338,
+          "coverDual": 328,
+          "oracle": 0.5850162279120085,
+          "dual": 0.5594272148094722,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE",
+          "ba": 0.5000751292222618,
+          "absoluteLower": 0.46350463911314665,
+          "vsLAST": {
+            "delta": 0.05948731818728214,
+            "lower": 0.01986844476482249,
+            "repairs": 64,
+            "harms": 43,
+            "flips": 107,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 17
+              },
+              {
+                "R": 25,
+                "D": 26
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05266558480586614,
+            "lower": -0.11182019977802442,
+            "repairs": 89,
+            "harms": 107,
+            "flips": 196,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 61
+              },
+              {
+                "R": 57,
+                "D": 46
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.005980286092078374,
+            "lower": -0.024037584382411967,
+            "repairs": 41,
+            "harms": 39,
+            "flips": 80,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 17
+              },
+              {
+                "R": 20,
+                "D": 22
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.021096285611251337,
+            "lower": -0.010113341773678182,
+            "repairs": 36,
+            "harms": 29,
+            "flips": 65,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 10
+              },
+              {
+                "R": 11,
+                "D": 19
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.017610289698281045,
+            "lower": -0.03691729323308271,
+            "repairs": 27,
+            "harms": 33,
+            "flips": 60,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 19
+              },
+              {
+                "R": 18,
+                "D": 14
+              }
+            ]
+          },
+          "cover": 280,
+          "coverDual": 215,
+          "oracle": 0.604775213366991,
+          "dual": 0.5449723524462072,
+          "differentCodeFromRotation": 100,
+          "unseen": 1
+        },
+        {
+          "name": "JOINT-SIDE-FIXED",
+          "ba": 0.4940948431301837,
+          "absoluteLower": 0.45156042896734605,
+          "vsLAST": {
+            "delta": 0.05350703209520373,
+            "lower": 0.01754148629148629,
+            "repairs": 77,
+            "harms": 58,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 26
+              },
+              {
+                "R": 33,
+                "D": 32
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05864587089794449,
+            "lower": -0.11974334257139412,
+            "repairs": 75,
+            "harms": 95,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 58
+              },
+              {
+                "R": 50,
+                "D": 37
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.015115999519172972,
+            "lower": -0.02667847705981264,
+            "repairs": 52,
+            "harms": 47,
+            "flips": 99,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 19
+              },
+              {
+                "R": 22,
+                "D": 28
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.023590575790359405,
+            "lower": -0.05328287379107345,
+            "repairs": 30,
+            "harms": 38,
+            "flips": 68,
+            "byClass": [
+              {
+                "R": 8,
+                "D": 22
+              },
+              {
+                "R": 22,
+                "D": 16
+              }
+            ]
+          },
+          "cover": 299,
+          "coverDual": 231,
+          "oracle": 0.6036182233441519,
+          "dual": 0.5464599110470008,
+          "differentCodeFromRotation": 0,
+          "unseen": 1
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "cal": 365,
+      "cls": [
+        156,
+        210
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.46932234432234327
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421231
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.483150183150182,
+          "absoluteLower": 0.4510102703196909,
+          "vsLAST": {
+            "delta": 0.013827838827838836,
+            "lower": -0.03203534935100802,
+            "repairs": 62,
+            "harms": 60,
+            "flips": 122,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 24
+              },
+              {
+                "R": 27,
+                "D": 36
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06639194139194135,
+            "lower": -0.11899128455479356,
+            "repairs": 74,
+            "harms": 96,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 42
+              },
+              {
+                "R": 49,
+                "D": 54
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 366,
+          "coverDual": 330,
+          "oracle": 0.56007326007326,
+          "dual": 0.5527472527472526,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.4725274725274714,
+          "absoluteLower": 0.42997073771754146,
+          "vsLAST": {
+            "delta": 0.003205128205128213,
+            "lower": -0.03981526201400627,
+            "repairs": 46,
+            "harms": 45,
+            "flips": 91,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 22
+              },
+              {
+                "R": 23,
+                "D": 23
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07701465201465198,
+            "lower": -0.1318188818727861,
+            "repairs": 87,
+            "harms": 110,
+            "flips": 197,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 54
+              },
+              {
+                "R": 60,
+                "D": 56
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5724358974358974,
+          "dual": 0.5724358974358974,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.5110805860805848,
+          "absoluteLower": 0.48395322397271456,
+          "vsLAST": {
+            "delta": 0.041758241758241776,
+            "lower": 0.004004418668876013,
+            "repairs": 58,
+            "harms": 46,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 15
+              },
+              {
+                "R": 27,
+                "D": 31
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.038461538461538484,
+            "lower": -0.08488529014844799,
+            "repairs": 96,
+            "harms": 108,
+            "flips": 204,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 50
+              },
+              {
+                "R": 58,
+                "D": 58
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 363,
+          "coverDual": 351,
+          "oracle": 0.5618131868131867,
+          "dual": 0.5618131868131867,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-SIGN",
+          "ba": 0.5176739926739914,
+          "absoluteLower": 0.48836722488038276,
+          "vsLAST": {
+            "delta": 0.04835164835164839,
+            "lower": 0.014028177548856208,
+            "repairs": 50,
+            "harms": 47,
+            "flips": 97,
+            "byClass": [
+              {
+                "R": 50,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 47
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.031868131868131866,
+            "lower": -0.08024541736100597,
+            "repairs": 85,
+            "harms": 106,
+            "flips": 191,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 27
+              },
+              {
+                "R": 36,
+                "D": 79
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 366,
+          "coverDual": 339,
+          "oracle": 0.5483516483516483,
+          "dual": 0.5399267399267399,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-TRANS",
+          "ba": 0.48864468864468746,
+          "absoluteLower": 0.44374180964861526,
+          "vsLAST": {
+            "delta": 0.019322344322344316,
+            "lower": -0.016025641025641035,
+            "repairs": 35,
+            "harms": 39,
+            "flips": 74,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 39
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0608974358974359,
+            "lower": -0.12039800995024881,
+            "repairs": 87,
+            "harms": 115,
+            "flips": 202,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 38
+              },
+              {
+                "R": 42,
+                "D": 77
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 366,
+          "coverDual": 339,
+          "oracle": 0.5565934065934066,
+          "dual": 0.5481684981684982,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-GAP-BALANCE",
+          "ba": 0.5114468864468852,
+          "absoluteLower": 0.47428929765886313,
+          "vsLAST": {
+            "delta": 0.042124542124542134,
+            "lower": 0.00520566906388227,
+            "repairs": 75,
+            "harms": 76,
+            "flips": 151,
+            "byClass": [
+              {
+                "R": 63,
+                "D": 9
+              },
+              {
+                "R": 12,
+                "D": 67
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03809523809523809,
+            "lower": -0.08484393757503003,
+            "repairs": 74,
+            "harms": 99,
+            "flips": 173,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 21
+              },
+              {
+                "R": 27,
+                "D": 78
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5624542124542125,
+          "dual": 0.5624542124542125,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT",
+          "ba": 0.4767399267399256,
+          "absoluteLower": 0.4415584415584416,
+          "vsLAST": {
+            "delta": 0.007417582417582413,
+            "lower": -0.03551912568306012,
+            "repairs": 55,
+            "harms": 55,
+            "flips": 110,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 22
+              },
+              {
+                "R": 24,
+                "D": 33
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07280219780219778,
+            "lower": -0.1297508026295674,
+            "repairs": 76,
+            "harms": 100,
+            "flips": 176,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 45
+              },
+              {
+                "R": 50,
+                "D": 55
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.022619047619047608,
+            "lower": -0.05259809119830327,
+            "repairs": 54,
+            "harms": 50,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 45
+              },
+              {
+                "R": 48,
+                "D": 5
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.00641025641025641,
+            "lower": -0.019364092756394932,
+            "repairs": 5,
+            "harms": 7,
+            "flips": 12,
+            "byClass": [
+              {
+                "R": 2,
+                "D": 4
+              },
+              {
+                "R": 3,
+                "D": 3
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.04093406593406598,
+            "lower": -0.07628215000770061,
+            "repairs": 68,
+            "harms": 71,
+            "flips": 139,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 54
+              },
+              {
+                "R": 55,
+                "D": 17
+              }
+            ]
+          },
+          "cover": 351,
+          "coverDual": 288,
+          "oracle": 0.5685897435897436,
+          "dual": 0.5433150183150182,
+          "differentCodeFromRotation": 86,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT-FIXED",
+          "ba": 0.49935897435897314,
+          "absoluteLower": 0.4743867243867239,
+          "vsLAST": {
+            "delta": 0.030036630036630044,
+            "lower": -0.008805374001452414,
+            "repairs": 59,
+            "harms": 63,
+            "flips": 122,
+            "byClass": [
+              {
+                "R": 54,
+                "D": 6
+              },
+              {
+                "R": 5,
+                "D": 57
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.050183150183150144,
+            "lower": -0.09689688481043228,
+            "repairs": 75,
+            "harms": 103,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 23
+              },
+              {
+                "R": 32,
+                "D": 80
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.016208791208791193,
+            "lower": -0.013432835820895519,
+            "repairs": 52,
+            "harms": 58,
+            "flips": 110,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 7
+              },
+              {
+                "R": 8,
+                "D": 51
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.018315018315018295,
+            "lower": -0.04076487948844071,
+            "repairs": 22,
+            "harms": 29,
+            "flips": 51,
+            "byClass": [
+              {
+                "R": 10,
+                "D": 12
+              },
+              {
+                "R": 12,
+                "D": 17
+              }
+            ]
+          },
+          "cover": 355,
+          "coverDual": 298,
+          "oracle": 0.5949633699633698,
+          "dual": 0.5760073260073258,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST",
+          "ba": 0.5084249084249072,
+          "absoluteLower": 0.4644653033858536,
+          "vsLAST": {
+            "delta": 0.03910256410256415,
+            "lower": -0.023483009708737814,
+            "repairs": 93,
+            "harms": 88,
+            "flips": 181,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 26
+              },
+              {
+                "R": 34,
+                "D": 62
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.04111721611721607,
+            "lower": -0.08981972428419938,
+            "repairs": 72,
+            "harms": 91,
+            "flips": 163,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 31
+              },
+              {
+                "R": 36,
+                "D": 60
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.0026556776556776567,
+            "lower": -0.045138888888888895,
+            "repairs": 44,
+            "harms": 42,
+            "flips": 86,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 24
+              },
+              {
+                "R": 29,
+                "D": 18
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.035897435897435916,
+            "lower": -0.01200686106346481,
+            "repairs": 47,
+            "harms": 43,
+            "flips": 90,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 4
+              },
+              {
+                "R": 11,
+                "D": 39
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.019780219780219786,
+            "lower": -0.04391891891891895,
+            "repairs": 86,
+            "harms": 77,
+            "flips": 163,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 38
+              },
+              {
+                "R": 50,
+                "D": 39
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 318,
+          "oracle": 0.5774725274725274,
+          "dual": 0.5474358974358975,
+          "differentCodeFromRotation": 76,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST-FIXED",
+          "ba": 0.5110805860805848,
+          "absoluteLower": 0.4713691667950099,
+          "vsLAST": {
+            "delta": 0.041758241758241776,
+            "lower": -0.005667642076081948,
+            "repairs": 86,
+            "harms": 83,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 61,
+                "D": 19
+              },
+              {
+                "R": 25,
+                "D": 64
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0384615384615384,
+            "lower": -0.09001666414179675,
+            "repairs": 72,
+            "harms": 93,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 28
+              },
+              {
+                "R": 30,
+                "D": 65
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.03855311355311364,
+            "lower": -0.018800181790637787,
+            "repairs": 78,
+            "harms": 76,
+            "flips": 154,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 17
+              },
+              {
+                "R": 20,
+                "D": 59
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.022435897435897443,
+            "lower": -0.0353996579431411,
+            "repairs": 74,
+            "harms": 67,
+            "flips": 141,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 30
+              },
+              {
+                "R": 37,
+                "D": 37
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 320,
+          "oracle": 0.5810439560439561,
+          "dual": 0.5598901098901098,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE",
+          "ba": 0.489194139194138,
+          "absoluteLower": 0.4462037037037047,
+          "vsLAST": {
+            "delta": 0.019871794871794888,
+            "lower": -0.04102880024641916,
+            "repairs": 67,
+            "harms": 68,
+            "flips": 135,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 20
+              },
+              {
+                "R": 20,
+                "D": 48
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06034798534798534,
+            "lower": -0.12063253012048213,
+            "repairs": 83,
+            "harms": 108,
+            "flips": 191,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 39
+              },
+              {
+                "R": 45,
+                "D": 69
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.02893772893772895,
+            "lower": -0.05985815602836879,
+            "repairs": 48,
+            "harms": 56,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 20,
+                "D": 32
+              },
+              {
+                "R": 28,
+                "D": 24
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.02188644688644689,
+            "lower": -0.06337294780691005,
+            "repairs": 46,
+            "harms": 59,
+            "flips": 105,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 17
+              },
+              {
+                "R": 18,
+                "D": 42
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.022252747252747278,
+            "lower": -0.06562641338760741,
+            "repairs": 36,
+            "harms": 36,
+            "flips": 72,
+            "byClass": [
+              {
+                "R": 5,
+                "D": 32
+              },
+              {
+                "R": 31,
+                "D": 4
+              }
+            ]
+          },
+          "cover": 342,
+          "coverDual": 270,
+          "oracle": 0.6108058608058605,
+          "dual": 0.5804029304029303,
+          "differentCodeFromRotation": 85,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE-FIXED",
+          "ba": 0.5181318681318668,
+          "absoluteLower": 0.48516080777860865,
+          "vsLAST": {
+            "delta": 0.04880952380952384,
+            "lower": 0.002541757443718231,
+            "repairs": 68,
+            "harms": 61,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 51,
+                "D": 12
+              },
+              {
+                "R": 17,
+                "D": 49
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0314102564102564,
+            "lower": -0.0793956043956044,
+            "repairs": 81,
+            "harms": 98,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 31
+              },
+              {
+                "R": 39,
+                "D": 67
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.00705128205128205,
+            "lower": -0.03138369483919222,
+            "repairs": 57,
+            "harms": 62,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 16
+              },
+              {
+                "R": 18,
+                "D": 46
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.006684981684981688,
+            "lower": -0.02074353448275862,
+            "repairs": 44,
+            "harms": 36,
+            "flips": 80,
+            "byClass": [
+              {
+                "R": 11,
+                "D": 26
+              },
+              {
+                "R": 33,
+                "D": 10
+              }
+            ]
+          },
+          "cover": 347,
+          "coverDual": 295,
+          "oracle": 0.636263736263736,
+          "dual": 0.6130036630036628,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "cal": 366,
+      "cls": [
+        148,
+        217
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953665
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.4775034250840702,
+          "absoluteLower": 0.43829787234042566,
+          "vsLAST": {
+            "delta": -0.056529455723004086,
+            "lower": -0.09706611070824273,
+            "repairs": 72,
+            "harms": 97,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 32
+              },
+              {
+                "R": 39,
+                "D": 65
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.01429194171129657,
+            "lower": -0.0730247150723525,
+            "repairs": 84,
+            "harms": 93,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 36
+              },
+              {
+                "R": 42,
+                "D": 57
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 356,
+          "oracle": 0.544744052808569,
+          "dual": 0.5435141362560718,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.4890241624112592,
+          "absoluteLower": 0.4449694449694448,
+          "vsLAST": {
+            "delta": -0.045008718395815175,
+            "lower": -0.10392156862745099,
+            "repairs": 87,
+            "harms": 107,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 39
+              },
+              {
+                "R": 47,
+                "D": 68
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0027712043841076114,
+            "lower": -0.06184859264806839,
+            "repairs": 83,
+            "harms": 87,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 31
+              },
+              {
+                "R": 46,
+                "D": 56
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 343,
+          "oracle": 0.5570587868974965,
+          "dual": 0.5570587868974965,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.546036243616889,
+          "absoluteLower": 0.5164449371766442,
+          "vsLAST": {
+            "delta": 0.012003362809814427,
+            "lower": -0.0265040798928267,
+            "repairs": 85,
+            "harms": 70,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 42
+              },
+              {
+                "R": 64,
+                "D": 28
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05424087682152191,
+            "lower": 0.0006028817748839482,
+            "repairs": 95,
+            "harms": 64,
+            "flips": 159,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 43
+              },
+              {
+                "R": 68,
+                "D": 21
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 274,
+          "oracle": 0.5681124673060158,
+          "dual": 0.5681124673060157,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-SIGN",
+          "ba": 0.5473595715531208,
+          "absoluteLower": 0.5139647548445828,
+          "vsLAST": {
+            "delta": 0.01332669074604558,
+            "lower": -0.012380952380952392,
+            "repairs": 44,
+            "harms": 55,
+            "flips": 99,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 1
+              },
+              {
+                "R": 7,
+                "D": 54
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.055564204757753144,
+            "lower": -0.009313488709093098,
+            "repairs": 104,
+            "harms": 99,
+            "flips": 203,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 21
+              },
+              {
+                "R": 42,
+                "D": 78
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5544121310250343,
+          "dual": 0.5544121310250343,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-TRANS",
+          "ba": 0.4897558849171758,
+          "absoluteLower": 0.4468656988398228,
+          "vsLAST": {
+            "delta": -0.044276995889899126,
+            "lower": -0.10617643489867731,
+            "repairs": 116,
+            "harms": 152,
+            "flips": 268,
+            "byClass": [
+              {
+                "R": 69,
+                "D": 33
+              },
+              {
+                "R": 47,
+                "D": 119
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.002039481878191569,
+            "lower": -0.06091512284850868,
+            "repairs": 75,
+            "harms": 95,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 57,
+                "D": 16
+              },
+              {
+                "R": 18,
+                "D": 79
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5538360941586749,
+          "dual": 0.5538360941586749,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-GAP-BALANCE",
+          "ba": 0.48715593473658014,
+          "absoluteLower": 0.4457701319521521,
+          "vsLAST": {
+            "delta": -0.0468769460704944,
+            "lower": -0.10264931660737692,
+            "repairs": 77,
+            "harms": 109,
+            "flips": 186,
+            "byClass": [
+              {
+                "R": 48,
+                "D": 23
+              },
+              {
+                "R": 29,
+                "D": 86
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.004639432058786905,
+            "lower": -0.053534303534303565,
+            "repairs": 89,
+            "harms": 105,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 26
+              },
+              {
+                "R": 33,
+                "D": 79
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 318,
+          "oracle": 0.5737794245858763,
+          "dual": 0.5723938223938225,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT",
+          "ba": 0.5017592477269899,
+          "absoluteLower": 0.4669769503546099,
+          "vsLAST": {
+            "delta": -0.032273633080084706,
+            "lower": -0.07286585365853657,
+            "repairs": 93,
+            "harms": 114,
+            "flips": 207,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 32
+              },
+              {
+                "R": 46,
+                "D": 82
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.009963880931622869,
+            "lower": -0.04610065309258547,
+            "repairs": 82,
+            "harms": 87,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 27
+              },
+              {
+                "R": 35,
+                "D": 60
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.011520737327188946,
+            "lower": -0.04714412360688956,
+            "repairs": 60,
+            "harms": 55,
+            "flips": 115,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 27
+              },
+              {
+                "R": 33,
+                "D": 28
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.024255822642919415,
+            "lower": 0.005015673981191222,
+            "repairs": 31,
+            "harms": 27,
+            "flips": 58,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 3
+              },
+              {
+                "R": 14,
+                "D": 24
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.04560032382613028,
+            "lower": -0.08918071977773465,
+            "repairs": 60,
+            "harms": 70,
+            "flips": 130,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 35
+              },
+              {
+                "R": 46,
+                "D": 35
+              }
+            ]
+          },
+          "cover": 355,
+          "coverDual": 346,
+          "oracle": 0.5631772325320713,
+          "dual": 0.5619473159795741,
+          "differentCodeFromRotation": 83,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT-FIXED",
+          "ba": 0.49023851039980076,
+          "absoluteLower": 0.45084633360702353,
+          "vsLAST": {
+            "delta": -0.043794370407273624,
+            "lower": -0.08854359353804411,
+            "repairs": 82,
+            "harms": 108,
+            "flips": 190,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 31
+              },
+              {
+                "R": 36,
+                "D": 77
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0015568563955660818,
+            "lower": -0.054841269841269843,
+            "repairs": 89,
+            "harms": 99,
+            "flips": 188,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 27
+              },
+              {
+                "R": 42,
+                "D": 72
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.01273508531573048,
+            "lower": -0.05026822049574546,
+            "repairs": 78,
+            "harms": 79,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 28
+              },
+              {
+                "R": 36,
+                "D": 51
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.057121061153319226,
+            "lower": -0.10148001508295627,
+            "repairs": 44,
+            "harms": 59,
+            "flips": 103,
+            "byClass": [
+              {
+                "R": 10,
+                "D": 31
+              },
+              {
+                "R": 34,
+                "D": 28
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 333,
+          "oracle": 0.5805361813426331,
+          "dual": 0.5759278864117575,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST",
+          "ba": 0.4860972723875951,
+          "absoluteLower": 0.4431804262616362,
+          "vsLAST": {
+            "delta": -0.047935608419479386,
+            "lower": -0.107039164813442,
+            "repairs": 94,
+            "harms": 119,
+            "flips": 213,
+            "byClass": [
+              {
+                "R": 48,
+                "D": 39
+              },
+              {
+                "R": 46,
+                "D": 80
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.005698094407771838,
+            "lower": -0.06651138716356103,
+            "repairs": 81,
+            "harms": 90,
+            "flips": 171,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 28
+              },
+              {
+                "R": 39,
+                "D": 62
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.009201021297795488,
+            "lower": -0.03757262337993998,
+            "repairs": 36,
+            "harms": 33,
+            "flips": 69,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 24
+              },
+              {
+                "R": 27,
+                "D": 9
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.0029268900236642196,
+            "lower": -0.020215932117527858,
+            "repairs": 8,
+            "harms": 13,
+            "flips": 21,
+            "byClass": [
+              {
+                "R": 8,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 13
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.0036586125295802636,
+            "lower": -0.04467815665925376,
+            "repairs": 60,
+            "harms": 49,
+            "flips": 109,
+            "byClass": [
+              {
+                "R": 10,
+                "D": 37
+              },
+              {
+                "R": 50,
+                "D": 12
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 284,
+          "oracle": 0.5704321833354092,
+          "dual": 0.5549258936355712,
+          "differentCodeFromRotation": 67,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST-FIXED",
+          "ba": 0.4952982936853908,
+          "absoluteLower": 0.4485583224115334,
+          "vsLAST": {
+            "delta": -0.03873458712168389,
+            "lower": -0.09948165869218493,
+            "repairs": 80,
+            "harms": 108,
+            "flips": 188,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 25
+              },
+              {
+                "R": 31,
+                "D": 83
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.003502926890023657,
+            "lower": -0.055159422094905965,
+            "repairs": 83,
+            "harms": 95,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 52,
+                "D": 23
+              },
+              {
+                "R": 31,
+                "D": 72
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.006274131274131272,
+            "lower": -0.03261284777487743,
+            "repairs": 41,
+            "harms": 49,
+            "flips": 90,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 9
+              },
+              {
+                "R": 9,
+                "D": 40
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.005542408768215223,
+            "lower": -0.04613500272182905,
+            "repairs": 70,
+            "harms": 62,
+            "flips": 132,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 35
+              },
+              {
+                "R": 47,
+                "D": 27
+              }
+            ]
+          },
+          "cover": 359,
+          "coverDual": 316,
+          "oracle": 0.5682681529455723,
+          "dual": 0.5538360941586747,
+          "differentCodeFromRotation": 0,
+          "unseen": 5
+        },
+        {
+          "name": "JOINT-SIDE",
+          "ba": 0.4907055673184707,
+          "absoluteLower": 0.44917646277478873,
+          "vsLAST": {
+            "delta": -0.04332731348860379,
+            "lower": -0.086984126984127,
+            "repairs": 64,
+            "harms": 87,
+            "flips": 151,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 24
+              },
+              {
+                "R": 31,
+                "D": 63
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0010897994768962606,
+            "lower": -0.057047081664846504,
+            "repairs": 96,
+            "harms": 103,
+            "flips": 199,
+            "byClass": [
+              {
+                "R": 48,
+                "D": 34
+              },
+              {
+                "R": 48,
+                "D": 69
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.04300037364553493,
+            "lower": -0.07349206349206351,
+            "repairs": 44,
+            "harms": 58,
+            "flips": 102,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 25
+              },
+              {
+                "R": 29,
+                "D": 33
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.05533067629841811,
+            "lower": -0.09817351598173515,
+            "repairs": 45,
+            "harms": 83,
+            "flips": 128,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 8
+              },
+              {
+                "R": 7,
+                "D": 75
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.0035496325818906494,
+            "lower": -0.02722742004525163,
+            "repairs": 45,
+            "harms": 36,
+            "flips": 81,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 25
+              },
+              {
+                "R": 36,
+                "D": 11
+              }
+            ]
+          },
+          "cover": 357,
+          "coverDual": 213,
+          "oracle": 0.623256320836966,
+          "dual": 0.5802559471914311,
+          "differentCodeFromRotation": 84,
+          "unseen": 1
+        },
+        {
+          "name": "JOINT-SIDE-FIXED",
+          "ba": 0.5337059409640057,
+          "absoluteLower": 0.4914171476671479,
+          "vsLAST": {
+            "delta": -0.00032693984306887865,
+            "lower": -0.04703985048531983,
+            "repairs": 82,
+            "harms": 91,
+            "flips": 173,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 24
+              },
+              {
+                "R": 39,
+                "D": 67
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.041910574168638706,
+            "lower": -0.010533184190902314,
+            "repairs": 87,
+            "harms": 80,
+            "flips": 167,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 25
+              },
+              {
+                "R": 38,
+                "D": 55
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.012330302652883315,
+            "lower": -0.05372093023255812,
+            "repairs": 48,
+            "harms": 72,
+            "flips": 120,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 4
+              },
+              {
+                "R": 4,
+                "D": 68
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.04655000622742557,
+            "lower": 0.01633256853037073,
+            "repairs": 56,
+            "harms": 33,
+            "flips": 89,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 22
+              },
+              {
+                "R": 40,
+                "D": 11
+              }
+            ]
+          },
+          "cover": 358,
+          "coverDual": 250,
+          "oracle": 0.5982220699962636,
+          "dual": 0.5616670818283723,
+          "differentCodeFromRotation": 0,
+          "unseen": 1
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "cal": 365,
+      "cls": [
+        186,
+        179
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150308
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568756
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.5482369195650887,
+          "absoluteLower": 0.5264179913294802,
+          "vsLAST": {
+            "delta": -0.00807953384994294,
+            "lower": -0.03147546897546895,
+            "repairs": 54,
+            "harms": 59,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 57
+              },
+              {
+                "R": 53,
+                "D": 2
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03476602390821165,
+            "lower": 0.006050324285371124,
+            "repairs": 84,
+            "harms": 74,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 71
+              },
+              {
+                "R": 78,
+                "D": 3
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 337,
+          "oracle": 0.5597404937826636,
+          "dual": 0.5597404937826636,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.4415810656574763,
+          "absoluteLower": 0.40442942942942894,
+          "vsLAST": {
+            "delta": -0.11473538775755383,
+            "lower": -0.16164453524004083,
+            "repairs": 93,
+            "harms": 134,
+            "flips": 227,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 54
+              },
+              {
+                "R": 37,
+                "D": 80
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07188982999939926,
+            "lower": -0.12140439932318103,
+            "repairs": 90,
+            "harms": 116,
+            "flips": 206,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 56
+              },
+              {
+                "R": 41,
+                "D": 60
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5729260527422358,
+          "dual": 0.5729260527422358,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.5049258124587022,
+          "absoluteLower": 0.4649552364357397,
+          "vsLAST": {
+            "delta": -0.051390640956328455,
+            "lower": -0.10271585651625303,
+            "repairs": 84,
+            "harms": 103,
+            "flips": 187,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 59
+              },
+              {
+                "R": 41,
+                "D": 44
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.008545083198173844,
+            "lower": -0.05990179539703583,
+            "repairs": 92,
+            "harms": 96,
+            "flips": 188,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 62
+              },
+              {
+                "R": 55,
+                "D": 34
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 335,
+          "oracle": 0.5669039466570552,
+          "dual": 0.5642157746140446,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-SIGN",
+          "ba": 0.5285787228930154,
+          "absoluteLower": 0.504564016334375,
+          "vsLAST": {
+            "delta": -0.02773773052201601,
+            "lower": -0.05833333333333327,
+            "repairs": 43,
+            "harms": 55,
+            "flips": 98,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 55
+              },
+              {
+                "R": 43,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.01510782723613862,
+            "lower": -0.013827167907758835,
+            "repairs": 75,
+            "harms": 72,
+            "flips": 147,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 70
+              },
+              {
+                "R": 69,
+                "D": 2
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 346,
+          "oracle": 0.5757644019943533,
+          "dual": 0.5575779419715264,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-TRANS",
+          "ba": 0.514477082957891,
+          "absoluteLower": 0.49033489658489693,
+          "vsLAST": {
+            "delta": -0.04183937045713941,
+            "lower": -0.07993320093879763,
+            "repairs": 50,
+            "harms": 64,
+            "flips": 114,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 12
+              },
+              {
+                "R": 12,
+                "D": 52
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.0010061873010152036,
+            "lower": -0.03309905688712682,
+            "repairs": 64,
+            "harms": 63,
+            "flips": 127,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 24
+              },
+              {
+                "R": 23,
+                "D": 39
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 346,
+          "oracle": 0.5757644019943533,
+          "dual": 0.5575779419715264,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-GAP-BALANCE",
+          "ba": 0.4736739352435884,
+          "absoluteLower": 0.45008116883116933,
+          "vsLAST": {
+            "delta": -0.08264251817144226,
+            "lower": -0.11867393661886975,
+            "repairs": 58,
+            "harms": 88,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 39
+              },
+              {
+                "R": 30,
+                "D": 49
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03979696041328768,
+            "lower": -0.07316633627680662,
+            "repairs": 77,
+            "harms": 92,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 51
+              },
+              {
+                "R": 46,
+                "D": 41
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 346,
+          "oracle": 0.5649666606595782,
+          "dual": 0.5649666606595782,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT",
+          "ba": 0.4872799903886592,
+          "absoluteLower": 0.4538244306915826,
+          "vsLAST": {
+            "delta": -0.06903646302637108,
+            "lower": -0.11472407374046711,
+            "repairs": 81,
+            "harms": 105,
+            "flips": 186,
+            "byClass": [
+              {
+                "R": 53,
+                "D": 34
+              },
+              {
+                "R": 28,
+                "D": 71
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.026190905268216498,
+            "lower": -0.06968395121071924,
+            "repairs": 82,
+            "harms": 91,
+            "flips": 173,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 35
+              },
+              {
+                "R": 37,
+                "D": 56
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.024659097735327682,
+            "lower": -0.05710682759863087,
+            "repairs": 55,
+            "harms": 63,
+            "flips": 118,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 14
+              },
+              {
+                "R": 19,
+                "D": 49
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.06095692917642813,
+            "lower": -0.09466165413533835,
+            "repairs": 75,
+            "harms": 94,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 75,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 94
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.04129873250435511,
+            "lower": -0.0770143603917563,
+            "repairs": 74,
+            "harms": 86,
+            "flips": 160,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 86
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 308,
+          "oracle": 0.5932600468552892,
+          "dual": 0.5749684627860875,
+          "differentCodeFromRotation": 99,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT-FIXED",
+          "ba": 0.5119390881239873,
+          "absoluteLower": 0.48129282365668924,
+          "vsLAST": {
+            "delta": -0.04437736529104343,
+            "lower": -0.08891131461621878,
+            "repairs": 71,
+            "harms": 87,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 39
+              },
+              {
+                "R": 35,
+                "D": 48
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.00153180753288881,
+            "lower": -0.04092355731699994,
+            "repairs": 84,
+            "harms": 85,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 47
+              },
+              {
+                "R": 49,
+                "D": 38
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.03629783144110048,
+            "lower": -0.0737324410683065,
+            "repairs": 70,
+            "harms": 81,
+            "flips": 151,
+            "byClass": [
+              {
+                "R": 62,
+                "D": 9
+              },
+              {
+                "R": 8,
+                "D": 72
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.016639634769027443,
+            "lower": -0.04648996273590578,
+            "repairs": 62,
+            "harms": 66,
+            "flips": 128,
+            "byClass": [
+              {
+                "R": 57,
+                "D": 5
+              },
+              {
+                "R": 5,
+                "D": 61
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 310,
+          "oracle": 0.5951522796900341,
+          "dual": 0.5658977593560401,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST",
+          "ba": 0.46804228990208485,
+          "absoluteLower": 0.43555193826490557,
+          "vsLAST": {
+            "delta": -0.08827416351294522,
+            "lower": -0.13123761484417218,
+            "repairs": 87,
+            "harms": 118,
+            "flips": 205,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 40
+              },
+              {
+                "R": 31,
+                "D": 78
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.045428605754790644,
+            "lower": -0.09288116255329369,
+            "repairs": 87,
+            "harms": 103,
+            "flips": 190,
+            "byClass": [
+              {
+                "R": 51,
+                "D": 44
+              },
+              {
+                "R": 36,
+                "D": 59
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.022917042109689423,
+            "lower": -0.07627627627627627,
+            "repairs": 53,
+            "harms": 60,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 12
+              },
+              {
+                "R": 9,
+                "D": 48
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.026461224244608648,
+            "lower": 0.01230616660656329,
+            "repairs": 16,
+            "harms": 6,
+            "flips": 22,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 0
+              },
+              {
+                "R": 2,
+                "D": 6
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.04643479305580584,
+            "lower": -0.07374977432749591,
+            "repairs": 48,
+            "harms": 65,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 33
+              },
+              {
+                "R": 25,
+                "D": 32
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 337,
+          "oracle": 0.5806151258485012,
+          "dual": 0.5596353697362888,
+          "differentCodeFromRotation": 91,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST-FIXED",
+          "ba": 0.49095933201177494,
+          "absoluteLower": 0.4477362914862915,
+          "vsLAST": {
+            "delta": -0.06535712140325582,
+            "lower": -0.11913780663780663,
+            "repairs": 65,
+            "harms": 89,
+            "flips": 154,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 49
+              },
+              {
+                "R": 32,
+                "D": 40
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.022511563645101228,
+            "lower": -0.07593795093795094,
+            "repairs": 80,
+            "harms": 89,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 61
+              },
+              {
+                "R": 44,
+                "D": 28
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.049378266354298046,
+            "lower": -0.0022818711343301286,
+            "repairs": 65,
+            "harms": 48,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 35
+              },
+              {
+                "R": 48,
+                "D": 13
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.023517750946116436,
+            "lower": -0.061447811447811425,
+            "repairs": 43,
+            "harms": 53,
+            "flips": 96,
+            "byClass": [
+              {
+                "R": 4,
+                "D": 46
+              },
+              {
+                "R": 39,
+                "D": 7
+              }
+            ]
+          },
+          "cover": 363,
+          "coverDual": 300,
+          "oracle": 0.5925692316933981,
+          "dual": 0.5716945996275605,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE",
+          "ba": 0.4971766684687943,
+          "absoluteLower": 0.47446987445185307,
+          "vsLAST": {
+            "delta": -0.05913978494623654,
+            "lower": -0.09421921921921919,
+            "repairs": 52,
+            "harms": 74,
+            "flips": 126,
+            "byClass": [
+              {
+                "R": 19,
+                "D": 41
+              },
+              {
+                "R": 33,
+                "D": 33
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.016294227188081937,
+            "lower": -0.04721804511278197,
+            "repairs": 71,
+            "harms": 78,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 52
+              },
+              {
+                "R": 50,
+                "D": 26
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.00453535171502373,
+            "lower": -0.04202197934182081,
+            "repairs": 44,
+            "harms": 46,
+            "flips": 90,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 28
+              },
+              {
+                "R": 26,
+                "D": 18
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.007749143989908094,
+            "lower": -0.0522578514381793,
+            "repairs": 55,
+            "harms": 58,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 36
+              },
+              {
+                "R": 25,
+                "D": 22
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.023502733225205744,
+            "lower": 0.00531435777337416,
+            "repairs": 35,
+            "harms": 27,
+            "flips": 62,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 18
+              },
+              {
+                "R": 28,
+                "D": 9
+              }
+            ]
+          },
+          "cover": 351,
+          "coverDual": 246,
+          "oracle": 0.6226196912356582,
+          "dual": 0.5664834504715566,
+          "differentCodeFromRotation": 105,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE-FIXED",
+          "ba": 0.501712020183818,
+          "absoluteLower": 0.46035043352601207,
+          "vsLAST": {
+            "delta": -0.05460443323121282,
+            "lower": -0.10875120250120252,
+            "repairs": 64,
+            "harms": 84,
+            "flips": 148,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 44
+              },
+              {
+                "R": 32,
+                "D": 40
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.011758875473058216,
+            "lower": -0.05895688205620948,
+            "repairs": 81,
+            "harms": 86,
+            "flips": 167,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 56
+              },
+              {
+                "R": 46,
+                "D": 30
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.00321379227488436,
+            "lower": -0.06576576576576576,
+            "repairs": 63,
+            "harms": 64,
+            "flips": 127,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 30
+              },
+              {
+                "R": 29,
+                "D": 34
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.028038084940229475,
+            "lower": -0.013422919672919658,
+            "repairs": 61,
+            "harms": 51,
+            "flips": 112,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 27
+              },
+              {
+                "R": 35,
+                "D": 24
+              }
+            ]
+          },
+          "cover": 347,
+          "coverDual": 247,
+          "oracle": 0.6175587192887607,
+          "dual": 0.5839340421697603,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130433
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679392
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.5022238249789626,
+          "absoluteLower": 0.46736386584926054,
+          "vsLAST": {
+            "delta": 0.012276114917658362,
+            "lower": -0.03239656518345044,
+            "repairs": 66,
+            "harms": 63,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 15
+              },
+              {
+                "R": 25,
+                "D": 48
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.00016528428897702842,
+            "lower": -0.04369588744588747,
+            "repairs": 86,
+            "harms": 86,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 46
+              },
+              {
+                "R": 41,
+                "D": 40
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 325,
+          "oracle": 0.557744320230797,
+          "dual": 0.557744320230797,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.5381205673758855,
+          "absoluteLower": 0.5055555555555549,
+          "vsLAST": {
+            "delta": 0.04817285731458112,
+            "lower": -0.0023361668776753115,
+            "repairs": 72,
+            "harms": 56,
+            "flips": 128,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 15
+              },
+              {
+                "R": 23,
+                "D": 41
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.035731458107945646,
+            "lower": -0.007054424333836095,
+            "repairs": 99,
+            "harms": 86,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 40
+              },
+              {
+                "R": 52,
+                "D": 46
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5730706815723043,
+          "dual": 0.5730706815723043,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.5248827984132709,
+          "absoluteLower": 0.48301495765002694,
+          "vsLAST": {
+            "delta": 0.034935088351965224,
+            "lower": -0.03204274383968033,
+            "repairs": 112,
+            "harms": 97,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 68
+              },
+              {
+                "R": 74,
+                "D": 29
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.022493689145329857,
+            "lower": -0.026196519216823796,
+            "repairs": 103,
+            "harms": 91,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 72
+              },
+              {
+                "R": 88,
+                "D": 19
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 336,
+          "oracle": 0.5652422166125736,
+          "dual": 0.547286332491886,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-SIGN",
+          "ba": 0.49806166606563146,
+          "absoluteLower": 0.4574848321018807,
+          "vsLAST": {
+            "delta": 0.008113956004327448,
+            "lower": -0.042446292446292444,
+            "repairs": 52,
+            "harms": 51,
+            "flips": 103,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 10
+              },
+              {
+                "R": 9,
+                "D": 41
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.004327443202307966,
+            "lower": -0.03914027149321267,
+            "repairs": 89,
+            "harms": 91,
+            "flips": 180,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 41
+              },
+              {
+                "R": 42,
+                "D": 50
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5425982690227191,
+          "dual": 0.5425982690227191,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-TRANS",
+          "ba": 0.5046730376247127,
+          "absoluteLower": 0.4711161387631969,
+          "vsLAST": {
+            "delta": 0.014725327563409074,
+            "lower": -0.04348284801350454,
+            "repairs": 92,
+            "harms": 91,
+            "flips": 183,
+            "byClass": [
+              {
+                "R": 83,
+                "D": 10
+              },
+              {
+                "R": 9,
+                "D": 81
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.0022839283567736464,
+            "lower": -0.034902597402597386,
+            "repairs": 73,
+            "harms": 75,
+            "flips": 148,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 10
+              },
+              {
+                "R": 17,
+                "D": 65
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5646111311455704,
+          "dual": 0.5646111311455704,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-GAP-BALANCE",
+          "ba": 0.5187071763433098,
+          "absoluteLower": 0.4905918889294847,
+          "vsLAST": {
+            "delta": 0.028759466282004993,
+            "lower": -0.023069161621720798,
+            "repairs": 64,
+            "harms": 53,
+            "flips": 117,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 32
+              },
+              {
+                "R": 35,
+                "D": 21
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.01631806707536966,
+            "lower": -0.024544853692242994,
+            "repairs": 105,
+            "harms": 97,
+            "flips": 202,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 65
+              },
+              {
+                "R": 70,
+                "D": 32
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 365,
+          "coverDual": 336,
+          "oracle": 0.539803461954562,
+          "dual": 0.5383159033537686,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT",
+          "ba": 0.5220128621228505,
+          "absoluteLower": 0.4854778638793781,
+          "vsLAST": {
+            "delta": 0.03206515206154586,
+            "lower": -0.026357779383429675,
+            "repairs": 79,
+            "harms": 68,
+            "flips": 147,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 26
+              },
+              {
+                "R": 36,
+                "D": 42
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.01962375285491047,
+            "lower": -0.01628264208909371,
+            "repairs": 94,
+            "harms": 86,
+            "flips": 180,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 51
+              },
+              {
+                "R": 53,
+                "D": 35
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.007002043514845539,
+            "lower": -0.052405393913624504,
+            "repairs": 55,
+            "harms": 59,
+            "flips": 114,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 13
+              },
+              {
+                "R": 20,
+                "D": 46
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.01978903714388748,
+            "lower": -0.015263157894736843,
+            "repairs": 54,
+            "harms": 46,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 20,
+                "D": 29
+              },
+              {
+                "R": 34,
+                "D": 17
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.023951196057218405,
+            "lower": 0.0009026900162484239,
+            "repairs": 27,
+            "harms": 17,
+            "flips": 44,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 16
+              },
+              {
+                "R": 27,
+                "D": 1
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 318,
+          "oracle": 0.5846706334896021,
+          "dual": 0.5740323356172617,
+          "differentCodeFromRotation": 89,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT-FIXED",
+          "ba": 0.5290149056376962,
+          "absoluteLower": 0.49324242240174926,
+          "vsLAST": {
+            "delta": 0.03906719557639132,
+            "lower": -0.022597597597597607,
+            "repairs": 91,
+            "harms": 76,
+            "flips": 167,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 43
+              },
+              {
+                "R": 53,
+                "D": 33
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.026625796369756004,
+            "lower": -0.00639097744360902,
+            "repairs": 99,
+            "harms": 87,
+            "flips": 186,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 58
+              },
+              {
+                "R": 73,
+                "D": 29
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.026791080658733,
+            "lower": -0.01887926887926888,
+            "repairs": 102,
+            "harms": 90,
+            "flips": 192,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 61
+              },
+              {
+                "R": 72,
+                "D": 29
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.03095323957206388,
+            "lower": -0.008252164502164473,
+            "repairs": 60,
+            "harms": 46,
+            "flips": 106,
+            "byClass": [
+              {
+                "R": 2,
+                "D": 40
+              },
+              {
+                "R": 58,
+                "D": 6
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 314,
+          "oracle": 0.5820260848659694,
+          "dual": 0.5683976439475897,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST",
+          "ba": 0.5450925592018261,
+          "absoluteLower": 0.5096846846846841,
+          "vsLAST": {
+            "delta": 0.05514484914052171,
+            "lower": -0.00038608846058808127,
+            "repairs": 82,
+            "harms": 64,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 15
+              },
+              {
+                "R": 23,
+                "D": 49
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.042703449933886285,
+            "lower": 0.004772727272727276,
+            "repairs": 92,
+            "harms": 77,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 30
+              },
+              {
+                "R": 45,
+                "D": 47
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.02091597547782185,
+            "lower": -0.018201674554058977,
+            "repairs": 45,
+            "harms": 39,
+            "flips": 84,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 3
+              },
+              {
+                "R": 12,
+                "D": 36
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.0069719918259406165,
+            "lower": -0.011786786786786789,
+            "repairs": 11,
+            "harms": 9,
+            "flips": 20,
+            "byClass": [
+              {
+                "R": 10,
+                "D": 0
+              },
+              {
+                "R": 1,
+                "D": 9
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.04041952157711258,
+            "lower": 0.00536440991490935,
+            "repairs": 46,
+            "harms": 29,
+            "flips": 75,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 29
+              },
+              {
+                "R": 46,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 330,
+          "oracle": 0.5889980766919102,
+          "dual": 0.5650619064791441,
+          "differentCodeFromRotation": 71,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST-FIXED",
+          "ba": 0.5241765837240041,
+          "absoluteLower": 0.4898795328074366,
+          "vsLAST": {
+            "delta": 0.03422887366269981,
+            "lower": -0.036682542590217984,
+            "repairs": 109,
+            "harms": 97,
+            "flips": 206,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 44
+              },
+              {
+                "R": 51,
+                "D": 53
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.021787474456064417,
+            "lower": -0.013091520538073501,
+            "repairs": 84,
+            "harms": 75,
+            "flips": 159,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 40
+              },
+              {
+                "R": 57,
+                "D": 35
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.013943983651881244,
+            "lower": -0.05393939393939392,
+            "repairs": 50,
+            "harms": 54,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 33
+              },
+              {
+                "R": 37,
+                "D": 21
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.019503546099290687,
+            "lower": -0.01802455694671264,
+            "repairs": 70,
+            "harms": 59,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 59
+              },
+              {
+                "R": 70,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 338,
+          "oracle": 0.5903353768481788,
+          "dual": 0.5811996634210842,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE",
+          "ba": 0.5215320351003719,
+          "absoluteLower": 0.48253565385545066,
+          "vsLAST": {
+            "delta": 0.03158432503906716,
+            "lower": -0.04074843448940272,
+            "repairs": 91,
+            "harms": 79,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 43
+              },
+              {
+                "R": 50,
+                "D": 36
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.019142925832431785,
+            "lower": -0.021306647433585763,
+            "repairs": 102,
+            "harms": 93,
+            "flips": 195,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 61
+              },
+              {
+                "R": 70,
+                "D": 32
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.03189986777256883,
+            "lower": -0.060256410256410264,
+            "repairs": 27,
+            "harms": 38,
+            "flips": 65,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 23
+              },
+              {
+                "R": 20,
+                "D": 15
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.003350763312898139,
+            "lower": -0.038310708898944196,
+            "repairs": 34,
+            "harms": 37,
+            "flips": 71,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 4
+              },
+              {
+                "R": 2,
+                "D": 33
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.002824858757062145,
+            "lower": -0.032661120154337725,
+            "repairs": 45,
+            "harms": 44,
+            "flips": 89,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 20
+              },
+              {
+                "R": 24,
+                "D": 24
+              }
+            ]
+          },
+          "cover": 352,
+          "coverDual": 221,
+          "oracle": 0.6009436230316141,
+          "dual": 0.5386164202428175,
+          "differentCodeFromRotation": 89,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE-FIXED",
+          "ba": 0.5534319028729404,
+          "absoluteLower": 0.5189111836031266,
+          "vsLAST": {
+            "delta": 0.06348419281163596,
+            "lower": 0.005813953488372081,
+            "repairs": 89,
+            "harms": 66,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 30
+              },
+              {
+                "R": 45,
+                "D": 36
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.051042793605000546,
+            "lower": 0.00957074817628263,
+            "repairs": 105,
+            "harms": 85,
+            "flips": 190,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 50
+              },
+              {
+                "R": 68,
+                "D": 35
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.028549104459670634,
+            "lower": -0.010720982277868512,
+            "repairs": 65,
+            "harms": 57,
+            "flips": 122,
+            "byClass": [
+              {
+                "R": 52,
+                "D": 8
+              },
+              {
+                "R": 13,
+                "D": 49
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.03472472652963097,
+            "lower": 0.0042470573959470966,
+            "repairs": 55,
+            "harms": 43,
+            "flips": 98,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 14
+              },
+              {
+                "R": 24,
+                "D": 29
+              }
+            ]
+          },
+          "cover": 349,
+          "coverDual": 238,
+          "oracle": 0.6081109508354369,
+          "dual": 0.5481127539367711,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "cal": 365,
+      "cls": [
+        333,
+        398
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5736188449756288
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585683
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.49799296784221425,
+          "absoluteLower": 0.4739987080103362,
+          "vsLAST": {
+            "delta": -0.0756258771334148,
+            "lower": -0.11674540682414694,
+            "repairs": 191,
+            "harms": 243,
+            "flips": 434,
+            "byClass": [
+              {
+                "R": 84,
+                "D": 126
+              },
+              {
+                "R": 107,
+                "D": 117
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.031931428916353546,
+            "lower": -0.06445526841954931,
+            "repairs": 174,
+            "harms": 192,
+            "flips": 366,
+            "byClass": [
+              {
+                "R": 64,
+                "D": 102
+              },
+              {
+                "R": 110,
+                "D": 90
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 731,
+          "coverDual": 709,
+          "oracle": 0.593504308328429,
+          "dual": 0.5897656450420271,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.5355908672491584,
+          "absoluteLower": 0.505174049917907,
+          "vsLAST": {
+            "delta": -0.038027977726470194,
+            "lower": -0.06717603819909924,
+            "repairs": 92,
+            "harms": 117,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 60
+              },
+              {
+                "R": 59,
+                "D": 57
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.005666470490591076,
+            "lower": -0.026046072507552878,
+            "repairs": 161,
+            "harms": 152,
+            "flips": 313,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 82
+              },
+              {
+                "R": 102,
+                "D": 70
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5845254802541235,
+          "dual": 0.5845254802541235,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.5280758145079733,
+          "absoluteLower": 0.49930870728261706,
+          "vsLAST": {
+            "delta": -0.04554303046765372,
+            "lower": -0.0780330868454082,
+            "repairs": 132,
+            "harms": 146,
+            "flips": 278,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 128
+              },
+              {
+                "R": 118,
+                "D": 18
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0018485822505923078,
+            "lower": -0.03228410008071027,
+            "repairs": 183,
+            "harms": 163,
+            "flips": 346,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 136
+              },
+              {
+                "R": 157,
+                "D": 27
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 731,
+          "coverDual": 671,
+          "oracle": 0.5736188449756289,
+          "dual": 0.5736188449756289,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-SIGN",
+          "ba": 0.5400614182021207,
+          "absoluteLower": 0.5159024063152443,
+          "vsLAST": {
+            "delta": -0.033557426773507246,
+            "lower": -0.07270515124288707,
+            "repairs": 165,
+            "harms": 180,
+            "flips": 345,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 109
+              },
+              {
+                "R": 116,
+                "D": 71
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.010137021443554103,
+            "lower": -0.02020190613848863,
+            "repairs": 178,
+            "harms": 159,
+            "flips": 337,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 99
+              },
+              {
+                "R": 135,
+                "D": 60
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5749996227383162,
+          "dual": 0.5749996227383162,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-TRANS",
+          "ba": 0.5700009054280404,
+          "absoluteLower": 0.5413284969394688,
+          "vsLAST": {
+            "delta": -0.0036179395475877865,
+            "lower": -0.020826746164385623,
+            "repairs": 27,
+            "harms": 25,
+            "flips": 52,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 25
+              },
+              {
+                "R": 27,
+                "D": 0
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.04007650866947342,
+            "lower": 0.007493868652920336,
+            "repairs": 145,
+            "harms": 109,
+            "flips": 254,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 63
+              },
+              {
+                "R": 103,
+                "D": 46
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5749996227383162,
+          "dual": 0.5749996227383162,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "LONG-GAP-BALANCE",
+          "ba": 0.5620331386663038,
+          "absoluteLower": 0.5281444769843058,
+          "vsLAST": {
+            "delta": -0.01158570630932437,
+            "lower": -0.051986584107327156,
+            "repairs": 145,
+            "harms": 147,
+            "flips": 292,
+            "byClass": [
+              {
+                "R": 50,
+                "D": 87
+              },
+              {
+                "R": 95,
+                "D": 60
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.032108741907736806,
+            "lower": -0.007590439276485778,
+            "repairs": 182,
+            "harms": 150,
+            "flips": 332,
+            "byClass": [
+              {
+                "R": 63,
+                "D": 96
+              },
+              {
+                "R": 119,
+                "D": 54
+              }
+            ]
+          },
+          "vsFixed": null,
+          "vsGap": null,
+          "vsLong": null,
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5871927203585496,
+          "dual": 0.5871927203585496,
+          "differentCodeFromRotation": null,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT",
+          "ba": 0.5412309294218846,
+          "absoluteLower": 0.5099608962164446,
+          "vsLAST": {
+            "delta": -0.032387915553744664,
+            "lower": -0.0730149684674417,
+            "repairs": 139,
+            "harms": 164,
+            "flips": 303,
+            "byClass": [
+              {
+                "R": 64,
+                "D": 68
+              },
+              {
+                "R": 75,
+                "D": 96
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.011306532663316578,
+            "lower": -0.029234558544903352,
+            "repairs": 163,
+            "harms": 154,
+            "flips": 317,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 65
+              },
+              {
+                "R": 98,
+                "D": 89
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.0009469268263238115,
+            "lower": -0.03603226341919809,
+            "repairs": 128,
+            "harms": 135,
+            "flips": 263,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 33
+              },
+              {
+                "R": 63,
+                "D": 102
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.04323796157967015,
+            "lower": 0.01974927792647704,
+            "repairs": 83,
+            "harms": 56,
+            "flips": 139,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 21
+              },
+              {
+                "R": 24,
+                "D": 35
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.001169511219762467,
+            "lower": -0.027717823043602065,
+            "repairs": 100,
+            "harms": 110,
+            "flips": 210,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 18
+              },
+              {
+                "R": 26,
+                "D": 92
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 680,
+          "oracle": 0.5989293313413917,
+          "dual": 0.5911464228047143,
+          "differentCodeFromRotation": 189,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-ORIENT-FIXED",
+          "ba": 0.5421778562482072,
+          "absoluteLower": 0.513176703163017,
+          "vsLAST": {
+            "delta": -0.031440988727420925,
+            "lower": -0.07033639143730885,
+            "repairs": 144,
+            "harms": 162,
+            "flips": 306,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 80
+              },
+              {
+                "R": 100,
+                "D": 82
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.012253459489640397,
+            "lower": -0.018923729455426797,
+            "repairs": 184,
+            "harms": 168,
+            "flips": 352,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 88
+              },
+              {
+                "R": 128,
+                "D": 80
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.04418488840599387,
+            "lower": 0.007473382473382471,
+            "repairs": 208,
+            "harms": 174,
+            "flips": 382,
+            "byClass": [
+              {
+                "R": 89,
+                "D": 83
+              },
+              {
+                "R": 119,
+                "D": 91
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.002116438046086284,
+            "lower": -0.025237547660836423,
+            "repairs": 116,
+            "harms": 119,
+            "flips": 235,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 35
+              },
+              {
+                "R": 57,
+                "D": 84
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 679,
+          "oracle": 0.6029433956569634,
+          "dual": 0.5911464228047142,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST",
+          "ba": 0.53197292770157,
+          "absoluteLower": 0.4987207436339971,
+          "vsLAST": {
+            "delta": -0.041645917274057996,
+            "lower": -0.0792696722424169,
+            "repairs": 119,
+            "harms": 142,
+            "flips": 261,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 85
+              },
+              {
+                "R": 86,
+                "D": 57
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.0020485309430032907,
+            "lower": -0.03395368072787427,
+            "repairs": 173,
+            "harms": 162,
+            "flips": 335,
+            "byClass": [
+              {
+                "R": 48,
+                "D": 96
+              },
+              {
+                "R": 125,
+                "D": 66
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.016727783059441323,
+            "lower": -0.01589208796191339,
+            "repairs": 127,
+            "harms": 109,
+            "flips": 236,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 56
+              },
+              {
+                "R": 95,
+                "D": 53
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.0036179395475877865,
+            "lower": -0.020826746164385623,
+            "repairs": 27,
+            "harms": 25,
+            "flips": 52,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 25
+              },
+              {
+                "R": 27,
+                "D": 0
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.038027977726470194,
+            "lower": -0.06717603819909924,
+            "repairs": 92,
+            "harms": 117,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 60
+              },
+              {
+                "R": 59,
+                "D": 57
+              }
+            ]
+          },
+          "cover": 729,
+          "coverDual": 676,
+          "oracle": 0.5974881917092971,
+          "dual": 0.5859062580168107,
+          "differentCodeFromRotation": 162,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-PERSIST-FIXED",
+          "ba": 0.5152451446421294,
+          "absoluteLower": 0.48284113899205794,
+          "vsLAST": {
+            "delta": -0.05837370033349934,
+            "lower": -0.09429824561403508,
+            "repairs": 91,
+            "harms": 132,
+            "flips": 223,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 65
+              },
+              {
+                "R": 54,
+                "D": 67
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.014679252116438042,
+            "lower": -0.04103618049595735,
+            "repairs": 143,
+            "harms": 150,
+            "flips": 293,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 73
+              },
+              {
+                "R": 94,
+                "D": 77
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": -0.020345722607029115,
+            "lower": -0.05573870573870574,
+            "repairs": 136,
+            "harms": 152,
+            "flips": 288,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 57
+              },
+              {
+                "R": 80,
+                "D": 95
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.054755760785911496,
+            "lower": -0.08478682170542635,
+            "repairs": 64,
+            "harms": 107,
+            "flips": 171,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 40
+              },
+              {
+                "R": 27,
+                "D": 67
+              }
+            ]
+          },
+          "cover": 727,
+          "coverDual": 671,
+          "oracle": 0.5913916428991807,
+          "dual": 0.5805453694900932,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE",
+          "ba": 0.5710421476753127,
+          "absoluteLower": 0.5314327816821581,
+          "vsLAST": {
+            "delta": -0.0025766973003153795,
+            "lower": -0.043000301386377345,
+            "repairs": 121,
+            "harms": 117,
+            "flips": 238,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 72
+              },
+              {
+                "R": 80,
+                "D": 45
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.04111775091674581,
+            "lower": -0.00010969557586395541,
+            "repairs": 171,
+            "harms": 133,
+            "flips": 304,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 85
+              },
+              {
+                "R": 113,
+                "D": 48
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.024759684307423018,
+            "lower": 0.002391839075256161,
+            "repairs": 71,
+            "harms": 55,
+            "flips": 126,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 19
+              },
+              {
+                "R": 33,
+                "D": 36
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.04296633316733828,
+            "lower": 0.015434049726085131,
+            "repairs": 115,
+            "harms": 97,
+            "flips": 212,
+            "byClass": [
+              {
+                "R": 97,
+                "D": 14
+              },
+              {
+                "R": 18,
+                "D": 83
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": 0.009009009009009007,
+            "lower": -0.008629841963175296,
+            "repairs": 41,
+            "harms": 35,
+            "flips": 76,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 15
+              },
+              {
+                "R": 20,
+                "D": 20
+              }
+            ]
+          },
+          "cover": 706,
+          "coverDual": 480,
+          "oracle": 0.6027887183666079,
+          "dual": 0.580420873134441,
+          "differentCodeFromRotation": 189,
+          "unseen": 0
+        },
+        {
+          "name": "JOINT-SIDE-FIXED",
+          "ba": 0.54628246336789,
+          "absoluteLower": 0.5092573040317344,
+          "vsLAST": {
+            "delta": -0.027336381607738394,
+            "lower": -0.07277164526545016,
+            "repairs": 157,
+            "harms": 169,
+            "flips": 326,
+            "byClass": [
+              {
+                "R": 52,
+                "D": 102
+              },
+              {
+                "R": 105,
+                "D": 67
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.01635806660932284,
+            "lower": -0.023016735328293115,
+            "repairs": 181,
+            "harms": 159,
+            "flips": 340,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 102
+              },
+              {
+                "R": 125,
+                "D": 57
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsGap": {
+            "delta": 0.018206648859915225,
+            "lower": -0.01375828812537672,
+            "repairs": 124,
+            "harms": 122,
+            "flips": 246,
+            "byClass": [
+              {
+                "R": 92,
+                "D": 28
+              },
+              {
+                "R": 32,
+                "D": 94
+              }
+            ]
+          },
+          "vsLong": {
+            "delta": -0.015750675298413997,
+            "lower": -0.03780415158319204,
+            "repairs": 76,
+            "harms": 86,
+            "flips": 162,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 40
+              },
+              {
+                "R": 49,
+                "D": 46
+              }
+            ]
+          },
+          "cover": 704,
+          "coverDual": 509,
+          "oracle": 0.5989595122760952,
+          "dual": 0.5793192690177615,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    }
+  ]
+}
