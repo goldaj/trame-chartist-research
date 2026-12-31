@@ -6494,3 +6494,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · GRAM : plus long hiatus neutre clos
 
 - [66 évaluations/rejeux](../results/experiments/20261231_gram_d1_long_neutral_gap/REPORT.md),12/12 témoins exacts,54 autres (18 réels/36 nuls). 6561 fixtures,450/1392/946 distinctions nul apparié,116 préfixes,deux reprises. LONG-TRANS récent57,000 vs LAST57,362,27R classe1/25D classe0,b−2,083 LAST/+.749 COUNT/+.752 nul apparié/+3,142 naïf, plafond57,500. 2019 50,467 b négatives. 2/18 réelles b positive vs les deux nuls,0/54 conjointes LAST/COUNT,0 BA/cap double≥60. **824 lots,102 943 évaluations/rejeux (261 H1,563 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
+
+### 31 décembre 2026 · H1 : mélange probabiliste des mémoires
+
+- [80 évaluations/rejeux](../results/experiments/20261231_h1_depth_memory_mixture/REPORT.md),32/32 parents,48 autres,0 alphabet. 0/48 b positive contre propre expansion,16/48 contre courte,0 conjointe ; 0 Brier/logloss vs deux états. TAIL-ONLY récent .25 57,180 2R0D,b0 expansion/+.344 roulante,−.375 LAST/−.478 COUNT. RANGE .25 57,012 vs expansion57,377,10R15D,b−1,122. Meilleur57,497 placebo LAG-TAIL .75. 0/18 réelles positives LAST ou COUNT,9 alias,0 ≥60. 16 SHA,1024 fixtures/364 préfixes,2 reprises. **825 lots,103 023 évaluations/rejeux (262 H1,563 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
