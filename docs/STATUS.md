@@ -6690,3 +6690,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : masques appariés de la part de run
 
 - [Diagnostic par 2 388 rotations](../results/experiments/20261231_d1_run_share_matched_flip_null/REPORT.md),78/78 parent exacts,0 nouveau fit. Masse récente57,797%,32 flips;82/199 témoins≥réel,médiane57,521 Q95 58,900. 2019 14/199 mais BA50,406.0/12 strictement au-dessus Q95;4 rotations≥60. **852 lots,107 041 évaluations/rejeux (269 H1,583 autres),6 961 historiques relus,1 413 restant.** Dont2 388 rotations appariées, pas nouvelles stratégies. Réserve fermée.
+
+### 31 décembre 2026 · GRAM : filtre de stabilité du contraste volume
+
+- [78 évaluations/rejeux](../results/experiments/20261231_gram_volume_erasure_gate/REPORT.md),54/54 parent,24 autres. Récent V52,900→56,433,b+1,804 brut,67R42D ; LAST57,362,b−2,698. T51,144→56,188,b+2,206; V vsT stable b−1,864.196/731 vs164/731 stables. 4/12 garde pos brut,0/12 volume pos temps,1/24 LAST,3 COUNT,0 conjoint,0 BA≥60. **853 lots,107 119 évaluations/rejeux (269 H1,584 autres),6 961 historiques relus,1 413 restant.** Réserve fermée.
