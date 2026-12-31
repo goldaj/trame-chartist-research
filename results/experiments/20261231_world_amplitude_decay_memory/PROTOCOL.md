@@ -1,0 +1,3 @@
+# Préenregistrement — transfert J1 de la mémoire exponentielle de l'amplitude
+
+Même quatre actifs, seuils et deux fenêtres du parent World amplitude, fréquence simple et contexte local. Direction LAST TRAIN fixe. N=30/90 observations disponibles, roulants vs exponentielle alpha=2/(N+1), masse totale de compte N rétablie initialement, conservée à chaque actualisation, même smoothing. Noyaux différents à état initial non égal; même observations et budget nominal. 64 scores,32 paires, bootstrap 1000 blocs30,16 SHA,188 préfixes, troncature et perturbation étiquette actuelle, deux rejeux. Comparer Brier ordinal et exact prochain token, tie 1e-12. Pas de sélection sur DEV ni réserve.
