@@ -6678,3 +6678,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Multi-actifs : groupes directionnels appariés
 
 - [96 évaluations/rejeux](../results/experiments/20261231_world_relation_sign_matched/REPORT.md),64/64 parent,32 autres. BTC récent SAME55,079 vsLAST57,362, borne−4,430 et−4,891 COUNT,447 codes diff retard aliasLAST ; XRP2019 51,848 vs58,100 alias. 0/32 posLAST,3 COUNT,0 conjoint,24 alias,0/16 réels pos retard,0 BA≥60. **849 lots,104 481 évaluations/rejeux (268 H1,581 autres),6 961 historiques relus,1 413 restant.** Réserve fermée.
+
+### 31 décembre 2026 · GRAM : part de run terminal
+
+- [78 évaluations/rejeux](../results/experiments/20261231_gram_terminal_run_share/REPORT.md),54/54 parent,24 autres. Masse récente57,797 vsLAST57,362 COUNT52,992 inversion52,009,19Rcl1/13Dcl0,b−.729/+1,606/+2,697; plafond double57,797,2019 50,406. Longueur53,191. 3/24 posLAST,3 COUNT,1 conjoint (inversé),1/12 réels pos inversion,0 BA≥60. **850 lots,104 559 évaluations/rejeux (268 H1,582 autres),6 961 historiques relus,1 413 restant.** Réserve fermée.
