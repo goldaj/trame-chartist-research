@@ -6662,3 +6662,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : contrôle unités du décodeur
 
 - [66 évaluations/rejeux](../results/experiments/20261231_d1_decoder_scale_control/REPORT.md),36/36 témoins exacts,30 autres. 12/12 SMALL=LAST ; récent RAW54,408→57,362 par multiplication .01 (119R99D,b−.240 vsRAW,0 gain vsLAST), 2018 46,118→55,632 b+5,022 mais aliasLAST. STD/STD-SMALL probabilités égales à 1e−10 et décisions exactes, récent54,408. 0/30 b pos LAST,4 COUNT,0 conjoint,12 alias,0 BA≥60. **847 lots,104 353 évaluations/rejeux (267 H1,580 autres),6 921 historiques relus,1 453 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 246
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_246.md) : auto-synchronisation marché 1,349 bit vs neutre1 malgré reconstruction exacte ; file huit désaccords jusqu'à128j, garde symétrique coûteux ; retours discrets vs masses continues, éditions distinctes, bornes BA par classe. **847 lots,104 353 évaluations/rejeux (267 H1,580 autres),6 941 historiques relus,1 433 restant.** Réserve fermée, aucun nouveau backtest.
