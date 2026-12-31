@@ -6434,3 +6434,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Isolation du retour de réponse monde
 
 - [96 évaluations/rejeux](../results/experiments/20261231_world_projection_prequential_isolation/REPORT.md),32/32 BA exactes,64 nouvelles évaluations de politiques dont témoins historiques,0 nouvel alphabet. **0/32 bornes positives ONLINE vs gel étendu à même état initial**,7 gains ponctuels,8 alias ;4/32 extension avant DEV vs gel148. BTC COUNT57,365→59,011 à extension332, puis58,637 online,b−1,170 contre gel étendu ; témoins déjà observés, pas réplication indépendante. ORIGIN-RANK56,106→56,106→55,808. Aucun conjoint ni score≥60. **814 lots,101 807 évaluations/rejeux (259 H1,555 autres),6 481 historiques relus,1 893 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 224
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_224.md). H.4.1 : clés d'archive et DST, M2 révision −27,4pb ; Ida faux rebond BSEE et distinction capacité/débit, publication EIA déjà le 9 ; ISO-NE prior-day et délais, E ANow non disponible. Kraken 224 appariements uniques sous500ns et 275 égalités des deux horloges sans réception mesurée ; pages1000 plus efficaces sur un seul choc, triangle ETH natif/synthétique non synchrone. Aucun nouveau backtest. **814 lots,101 807 évaluations/rejeux (259 H1,555 autres),6 501 historiques relus,1 873 restant.** Réserve fermée.
