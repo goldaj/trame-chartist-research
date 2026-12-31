@@ -6622,3 +6622,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Multi-actifs : dispersion relative des appariements
 
 - [64 évaluations/rejeux](../results/experiments/20261231_world_relative_cancel_dispersion/REPORT.md),16/16 témoins exacts,48 autres. BTC GAP récent56,157 vsLAST57,362 COUNT57,365 LAG52,156 ;43R44D vsLAST (cl1/cl0),b−2,869/−3,996/+1,297 LAG,646/731 support. 2019 positif LAST seul. LIFO exact LAST ; XRP FIFO bat retard mais sous LAST.6/24 réels b pos retard,1/48 LAST,2 COUNT,0 conjoint,14 alias,0 BA≥60,1 oracle supporté non causal.16SHA,6561 fixtures,188 préfixes,2 reprises. **842 lots,104 093 évaluations/rejeux (266 H1,576 autres),6 841 historiques relus,1 533 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 242
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_242.md) : token exact35→45% sans direction BA (50%), PCA axes égaux, décodeur numérique détruit orientation ; inversion ridge alias, témoins18 sélections/1 score,24h glissant24× lignes variance÷1,42, couverture naïve35,3% vs bloc94%. Aucun nouveau score. **842 lots,104 093 évaluations/rejeux (266 H1,576 autres),6 861 historiques relus,1 513 restant.** Réserve fermée.
