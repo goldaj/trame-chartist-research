@@ -6578,3 +6578,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 237
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_237.md) : recodage sans changement de token 60,055→59,022 avec4 dégâts et Brier meilleur ;157/162 non-résolutions même heure ;290/287 coupes distinctes mais décisions identiques ; contenu online Brier −2,69 % sans gain BA, profondeur TRAIN inverse selon période. **836 lots,103 829 évaluations/rejeux (264 H1,572 autres),6 761 historiques relus,1 613 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · H+1 : contacts aux niveaux médians antérieurs
+
+- [20 évaluations/rejeux](../results/experiments/20261231_h1_prior_midpoint_level_contacts/REPORT.md),8/8 parents exacts,12 autres.8/12 alias LAST. MID-WICK54,788→57,150 vsLAST54,954→57,019,CLOSE54,510→57,568,17R21D puis22R21D par classe, b−.949/−.620 LAST,−.336/−1,236 niveau témoin. 0 b pos LAST/COUNT ou réel vs témoin ; cap max57,978.16SHA,945 géom,6561 fixtures,364 préfixes,2 reprises. **837 lots,103 849 évaluations/rejeux (265 H1,572 autres),6 761 historiques relus,1 613 restant.** Réserve fermée.
