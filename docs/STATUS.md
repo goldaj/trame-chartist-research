@@ -6618,3 +6618,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : transfert dispersion des âges annulés
 
 - [20 évaluations/rejeux](../results/experiments/20261231_h1_cancel_age_dispersion_transfer/REPORT.md),8/8 témoins exacts,12 autres. 10/12 alias LAST, variances/GAP/rotation zéro décision corrigée. MEAN-LIFO55,219→56,935 vsLAST54,954→57,019,7R3D puis3R4D, b−.090/−.395 LAST,−.566/−.461 COUNT8. Plafond double max57,072,0 BA≥60 ;16SHA,6561 fixtures,364 préfixes,2 reprises identiques. **841 lots,104 029 évaluations/rejeux (266 H1,575 autres),6 841 historiques relus,1 533 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Multi-actifs : dispersion relative des appariements
+
+- [64 évaluations/rejeux](../results/experiments/20261231_world_relative_cancel_dispersion/REPORT.md),16/16 témoins exacts,48 autres. BTC GAP récent56,157 vsLAST57,362 COUNT57,365 LAG52,156 ;43R44D vsLAST (cl1/cl0),b−2,869/−3,996/+1,297 LAG,646/731 support. 2019 positif LAST seul. LIFO exact LAST ; XRP FIFO bat retard mais sous LAST.6/24 réels b pos retard,1/48 LAST,2 COUNT,0 conjoint,14 alias,0 BA≥60,1 oracle supporté non causal.16SHA,6561 fixtures,188 préfixes,2 reprises. **842 lots,104 093 évaluations/rejeux (266 H1,576 autres),6 841 historiques relus,1 533 restant.** Réserve fermée.
