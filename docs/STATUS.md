@@ -6546,3 +6546,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : concordance ordinale des clôtures et extrêmes
 
 - [48 évaluations/rejeux](../results/experiments/20261231_d1_ordinal_rank_concordance/REPORT.md),12/12 parents exacts,36 nouvelles fenêtres/bras incluant témoins et TAIL-ROT alias. CONCORD récent53,715 vsLAST57,362 COUNT52,992 ROT52,241 ;129R135D (10/128 non-hausse,119/7 hausse),b−6,669/−2,048/−.462,692/731 soutien double cap57,362. 4/36 b posLAST,0 COUNT,0 conjoint,2/18 vs rotation,0 ≥60. TAIL invariant, aucun gain. 1225 géométries,6561 fixtures,116 préfixes,deux reprises. **832 lots,103 631 évaluations/rejeux (263 H1,569 autres),6 681 historiques relus,1 693 restant.** Réserve fermée.
+
+### 31 décembre 2026 · H+1 : transfert de concordance ordinale
+
+- [20 évaluations/rejeux](../results/experiments/20261231_h1_ordinal_rank_concordance/REPORT.md),8/8 parents exacts,12 nouvelles,10/12 alias LAST. CONCORD54,560→56,514 vs LAST54,954→57,019,5R/11D puis4R/11D,b−.843/−.982 ; COUNT−1,213/−.975 ; rotation alias LAST, b+.076 rotation récente vs réel. 1335 double support, cap55,404/57,433,0 gain confirmé,0≥60.16SHA,1225 géométries,6561 fixtures,364 préfixes,2 reprises. **833 lots,103 651 évaluations/rejeux (264 H1,569 autres),6 681 historiques relus,1 693 restant.** Réserve fermée.
