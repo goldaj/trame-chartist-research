@@ -1,0 +1,4409 @@
+{
+  "fixtures": 6561,
+  "dist": [
+    2208,
+    1914,
+    1714
+  ],
+  "rawDist": [
+    2280,
+    2842,
+    2214
+  ],
+  "changed": 4050,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.44058781103498007
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281279
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.48512441399206596,
+          "absoluteLower": 0.4406156156156152,
+          "vsLAST": {
+            "delta": 0.04453660295708619,
+            "lower": 0.0014570690380340079,
+            "repairs": 67,
+            "harms": 51,
+            "flips": 118,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 24
+              },
+              {
+                "R": 31,
+                "D": 27
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06761630003606206,
+            "lower": -0.13407955708009872,
+            "repairs": 87,
+            "harms": 110,
+            "flips": 197,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 71
+              },
+              {
+                "R": 55,
+                "D": 39
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.007497896381776661,
+            "lower": -0.05052552552552553,
+            "repairs": 53,
+            "harms": 57,
+            "flips": 110,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 19
+              },
+              {
+                "R": 15,
+                "D": 38
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.007993749248707776,
+            "lower": -0.02753191233140655,
+            "repairs": 51,
+            "harms": 47,
+            "flips": 98,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 30
+              },
+              {
+                "R": 37,
+                "D": 17
+              }
+            ]
+          },
+          "cover": 346,
+          "coverDual": 335,
+          "oracle": 0.5741825940617862,
+          "dual": 0.5650468806346916,
+          "differentCodeFromRotation": 101,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-PERM",
+          "ba": 0.49262231037384285,
+          "absoluteLower": 0.4514156423897755,
+          "vsLAST": {
+            "delta": 0.05203449933886283,
+            "lower": 0.011048892100192676,
+            "repairs": 64,
+            "harms": 44,
+            "flips": 108,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 28
+              },
+              {
+                "R": 43,
+                "D": 16
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06011840365428545,
+            "lower": -0.12153572719604766,
+            "repairs": 100,
+            "harms": 119,
+            "flips": 219,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 86
+              },
+              {
+                "R": 72,
+                "D": 33
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.015491645630484446,
+            "lower": -0.023227752639517346,
+            "repairs": 60,
+            "harms": 52,
+            "flips": 112,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 42
+              },
+              {
+                "R": 53,
+                "D": 10
+              }
+            ]
+          },
+          "cover": 358,
+          "coverDual": 342,
+          "oracle": 0.5863234763793725,
+          "dual": 0.5863234763793725,
+          "differentCodeFromRotation": 128,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-FIXED",
+          "ba": 0.4771306647433579,
+          "absoluteLower": 0.432130584192439,
+          "vsLAST": {
+            "delta": 0.03654285370837844,
+            "lower": 0.0025138487475915195,
+            "repairs": 56,
+            "harms": 44,
+            "flips": 100,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 11
+              },
+              {
+                "R": 17,
+                "D": 33
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07561004928476983,
+            "lower": -0.14278195488721807,
+            "repairs": 82,
+            "harms": 109,
+            "flips": 191,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 60
+              },
+              {
+                "R": 45,
+                "D": 49
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.015491645630484446,
+            "lower": -0.05375939849624061,
+            "repairs": 52,
+            "harms": 60,
+            "flips": 112,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 7
+              },
+              {
+                "R": 10,
+                "D": 53
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 350,
+          "coverDual": 344,
+          "oracle": 0.5791711744200025,
+          "dual": 0.5731908883279242,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.4685208558721001,
+          "absoluteLower": 0.4289671247805297,
+          "vsLAST": {
+            "delta": 0.027933044837119805,
+            "lower": -0.02631658871408613,
+            "repairs": 70,
+            "harms": 59,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 35
+              },
+              {
+                "R": 43,
+                "D": 24
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0842198581560284,
+            "lower": -0.1329767947788252,
+            "repairs": 92,
+            "harms": 120,
+            "flips": 212,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 86
+              },
+              {
+                "R": 65,
+                "D": 34
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.01714448852025484,
+            "lower": -0.042523139800456806,
+            "repairs": 76,
+            "harms": 68,
+            "flips": 144,
+            "byClass": [
+              {
+                "R": 22,
+                "D": 47
+              },
+              {
+                "R": 54,
+                "D": 21
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.014590094963336936,
+            "lower": -0.04041952157711261,
+            "repairs": 64,
+            "harms": 67,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 11,
+                "D": 51
+              },
+              {
+                "R": 53,
+                "D": 16
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 315,
+          "oracle": 0.5594121889650199,
+          "dual": 0.5552800817405938,
+          "differentCodeFromRotation": 92,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-PERM",
+          "ba": 0.45137636735184467,
+          "absoluteLower": 0.4081920903954801,
+          "vsLAST": {
+            "delta": 0.010788556316864997,
+            "lower": -0.026051051051051058,
+            "repairs": 56,
+            "harms": 53,
+            "flips": 109,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 20
+              },
+              {
+                "R": 19,
+                "D": 33
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.10136434667628326,
+            "lower": -0.16322760857812207,
+            "repairs": 80,
+            "harms": 116,
+            "flips": 196,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 65
+              },
+              {
+                "R": 49,
+                "D": 51
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.031734583483591774,
+            "lower": -0.08890998975100982,
+            "repairs": 83,
+            "harms": 94,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 54
+              },
+              {
+                "R": 44,
+                "D": 40
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5748437312176945,
+          "dual": 0.5748437312176945,
+          "differentCodeFromRotation": 165,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-FIXED",
+          "ba": 0.48311095083543626,
+          "absoluteLower": 0.4461113125453229,
+          "vsLAST": {
+            "delta": 0.04252313980045683,
+            "lower": -0.014949345193970835,
+            "repairs": 80,
+            "harms": 66,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 53,
+                "D": 21
+              },
+              {
+                "R": 27,
+                "D": 45
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0696297631926914,
+            "lower": -0.11238518249939566,
+            "repairs": 70,
+            "harms": 95,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 48
+              },
+              {
+                "R": 41,
+                "D": 47
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.031734583483591774,
+            "lower": -0.029882154882154892,
+            "repairs": 94,
+            "harms": 83,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 54,
+                "D": 39
+              },
+              {
+                "R": 40,
+                "D": 44
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5760457987738911,
+          "dual": 0.5760457987738911,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.4789788436110108,
+          "absoluteLower": 0.4429476782603475,
+          "vsLAST": {
+            "delta": 0.03839103257603077,
+            "lower": 0.004114668113582926,
+            "repairs": 48,
+            "harms": 34,
+            "flips": 82,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 19
+              },
+              {
+                "R": 22,
+                "D": 15
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07376187041711746,
+            "lower": -0.130952380952381,
+            "repairs": 94,
+            "harms": 119,
+            "flips": 213,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 75
+              },
+              {
+                "R": 63,
+                "D": 44
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.028083303281644382,
+            "lower": -0.0710575306269517,
+            "repairs": 59,
+            "harms": 69,
+            "flips": 128,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 40
+              },
+              {
+                "R": 28,
+                "D": 29
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.016438273830989295,
+            "lower": -0.04621949753576149,
+            "repairs": 31,
+            "harms": 36,
+            "flips": 67,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 26
+              },
+              {
+                "R": 24,
+                "D": 10
+              }
+            ]
+          },
+          "cover": 355,
+          "coverDual": 329,
+          "oracle": 0.5866690708017791,
+          "dual": 0.5800276475537925,
+          "differentCodeFromRotation": 76,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-PERM",
+          "ba": 0.507062146892655,
+          "absoluteLower": 0.46192185007974507,
+          "vsLAST": {
+            "delta": 0.06647433585767522,
+            "lower": 0.032013022246337494,
+            "repairs": 63,
+            "harms": 39,
+            "flips": 102,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 20
+              },
+              {
+                "R": 27,
+                "D": 19
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.04567856713547304,
+            "lower": -0.1088235294117647,
+            "repairs": 93,
+            "harms": 108,
+            "flips": 201,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 66
+              },
+              {
+                "R": 62,
+                "D": 42
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.011645029450655129,
+            "lower": -0.017955884120687583,
+            "repairs": 54,
+            "harms": 49,
+            "flips": 103,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 34
+              },
+              {
+                "R": 30,
+                "D": 15
+              }
+            ]
+          },
+          "cover": 357,
+          "coverDual": 316,
+          "oracle": 0.577713667508114,
+          "dual": 0.5584355090756101,
+          "differentCodeFromRotation": 128,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-FIXED",
+          "ba": 0.4954171174419996,
+          "absoluteLower": 0.4599321443583738,
+          "vsLAST": {
+            "delta": 0.05482930640702012,
+            "lower": 0.02337728805394989,
+            "repairs": 64,
+            "harms": 45,
+            "flips": 109,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 16
+              },
+              {
+                "R": 22,
+                "D": 29
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05732359658612815,
+            "lower": -0.10698624376764579,
+            "repairs": 82,
+            "harms": 102,
+            "flips": 184,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 58
+              },
+              {
+                "R": 49,
+                "D": 44
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.011645029450655129,
+            "lower": -0.040209159754778234,
+            "repairs": 49,
+            "harms": 54,
+            "flips": 103,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 24
+              },
+              {
+                "R": 15,
+                "D": 30
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 354,
+          "coverDual": 343,
+          "oracle": 0.5758654886404616,
+          "dual": 0.5758654886404616,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "cal": 365,
+      "cls": [
+        156,
+        210
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.46932234432234327
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421231
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.483150183150182,
+          "absoluteLower": 0.4510102703196909,
+          "vsLAST": {
+            "delta": 0.013827838827838836,
+            "lower": -0.03203534935100802,
+            "repairs": 62,
+            "harms": 60,
+            "flips": 122,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 24
+              },
+              {
+                "R": 27,
+                "D": 36
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06639194139194135,
+            "lower": -0.11899128455479356,
+            "repairs": 74,
+            "harms": 96,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 42
+              },
+              {
+                "R": 49,
+                "D": 54
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.029120879120879108,
+            "lower": -0.0058043376501794395,
+            "repairs": 46,
+            "harms": 40,
+            "flips": 86,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 10
+              },
+              {
+                "R": 18,
+                "D": 30
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.009798534798534805,
+            "lower": -0.014629477713973195,
+            "repairs": 40,
+            "harms": 30,
+            "flips": 70,
+            "byClass": [
+              {
+                "R": 8,
+                "D": 25
+              },
+              {
+                "R": 32,
+                "D": 5
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 330,
+          "oracle": 0.56007326007326,
+          "dual": 0.5527472527472526,
+          "differentCodeFromRotation": 86,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-PERM",
+          "ba": 0.45402930402930297,
+          "absoluteLower": 0.4173811876454279,
+          "vsLAST": {
+            "delta": -0.01529304029304029,
+            "lower": -0.05710509525111659,
+            "repairs": 39,
+            "harms": 43,
+            "flips": 82,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 23
+              },
+              {
+                "R": 23,
+                "D": 20
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.09551282051282053,
+            "lower": -0.14790764790764802,
+            "repairs": 80,
+            "harms": 108,
+            "flips": 188,
+            "byClass": [
+              {
+                "R": 22,
+                "D": 57
+              },
+              {
+                "R": 58,
+                "D": 51
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.01932234432234431,
+            "lower": -0.05129185139886867,
+            "repairs": 54,
+            "harms": 50,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 41
+              },
+              {
+                "R": 48,
+                "D": 9
+              }
+            ]
+          },
+          "cover": 361,
+          "coverDual": 321,
+          "oracle": 0.5647435897435897,
+          "dual": 0.5550366300366301,
+          "differentCodeFromRotation": 125,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-FIXED",
+          "ba": 0.4733516483516472,
+          "absoluteLower": 0.43663945787771413,
+          "vsLAST": {
+            "delta": 0.004029304029304012,
+            "lower": -0.035003753753753766,
+            "repairs": 37,
+            "harms": 45,
+            "flips": 82,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 5
+              },
+              {
+                "R": 4,
+                "D": 40
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0761904761904762,
+            "lower": -0.1300725528775209,
+            "repairs": 72,
+            "harms": 104,
+            "flips": 176,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 35
+              },
+              {
+                "R": 37,
+                "D": 69
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.01932234432234431,
+            "lower": -0.018790849673202603,
+            "repairs": 50,
+            "harms": 54,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 6
+              },
+              {
+                "R": 9,
+                "D": 48
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 338,
+          "oracle": 0.589102564102564,
+          "dual": 0.5802197802197802,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.4725274725274714,
+          "absoluteLower": 0.42997073771754146,
+          "vsLAST": {
+            "delta": 0.003205128205128213,
+            "lower": -0.03981526201400627,
+            "repairs": 46,
+            "harms": 45,
+            "flips": 91,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 22
+              },
+              {
+                "R": 23,
+                "D": 23
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07701465201465198,
+            "lower": -0.1318188818727861,
+            "repairs": 87,
+            "harms": 110,
+            "flips": 197,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 54
+              },
+              {
+                "R": 60,
+                "D": 56
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.051831501831501876,
+            "lower": -0.09236839745314324,
+            "repairs": 69,
+            "harms": 79,
+            "flips": 148,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 52
+              },
+              {
+                "R": 51,
+                "D": 27
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.025824175824175843,
+            "lower": -0.0708312838170191,
+            "repairs": 72,
+            "harms": 69,
+            "flips": 141,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 55
+              },
+              {
+                "R": 57,
+                "D": 14
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5724358974358974,
+          "dual": 0.5724358974358974,
+          "differentCodeFromRotation": 76,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-PERM",
+          "ba": 0.524358974358973,
+          "absoluteLower": 0.4916784869976362,
+          "vsLAST": {
+            "delta": 0.055036630036630056,
+            "lower": 0.009340659340659335,
+            "repairs": 84,
+            "harms": 73,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 53,
+                "D": 18
+              },
+              {
+                "R": 31,
+                "D": 55
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.025183150183150184,
+            "lower": -0.07539361223571747,
+            "repairs": 79,
+            "harms": 92,
+            "flips": 171,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 32
+              },
+              {
+                "R": 40,
+                "D": 60
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.026007326007326005,
+            "lower": -0.015240365016149775,
+            "repairs": 69,
+            "harms": 56,
+            "flips": 125,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 30
+              },
+              {
+                "R": 45,
+                "D": 26
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5612637362637363,
+          "dual": 0.5612637362637363,
+          "differentCodeFromRotation": 160,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-FIXED",
+          "ba": 0.49835164835164714,
+          "absoluteLower": 0.4626673774655838,
+          "vsLAST": {
+            "delta": 0.029029304029304027,
+            "lower": -0.014533746577197363,
+            "repairs": 77,
+            "harms": 79,
+            "flips": 156,
+            "byClass": [
+              {
+                "R": 58,
+                "D": 17
+              },
+              {
+                "R": 19,
+                "D": 62
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05119047619047616,
+            "lower": -0.10194762836641504,
+            "repairs": 71,
+            "harms": 97,
+            "flips": 168,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 29
+              },
+              {
+                "R": 29,
+                "D": 68
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.026007326007326005,
+            "lower": -0.07153553565545538,
+            "repairs": 56,
+            "harms": 69,
+            "flips": 125,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 24
+              },
+              {
+                "R": 26,
+                "D": 45
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 366,
+          "oracle": 0.5735347985347985,
+          "dual": 0.5735347985347985,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.5110805860805848,
+          "absoluteLower": 0.48395322397271456,
+          "vsLAST": {
+            "delta": 0.041758241758241776,
+            "lower": 0.004004418668876013,
+            "repairs": 58,
+            "harms": 46,
+            "flips": 104,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 15
+              },
+              {
+                "R": 27,
+                "D": 31
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.038461538461538484,
+            "lower": -0.08488529014844799,
+            "repairs": 96,
+            "harms": 108,
+            "flips": 204,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 50
+              },
+              {
+                "R": 58,
+                "D": 58
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.01877289377289378,
+            "lower": -0.02912621359223301,
+            "repairs": 70,
+            "harms": 68,
+            "flips": 138,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 24
+              },
+              {
+                "R": 29,
+                "D": 44
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.01282051282051282,
+            "lower": -0.046979865771812075,
+            "repairs": 35,
+            "harms": 39,
+            "flips": 74,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 20
+              },
+              {
+                "R": 19,
+                "D": 19
+              }
+            ]
+          },
+          "cover": 363,
+          "coverDual": 351,
+          "oracle": 0.5618131868131867,
+          "dual": 0.5618131868131867,
+          "differentCodeFromRotation": 67,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-PERM",
+          "ba": 0.4923076923076911,
+          "absoluteLower": 0.44453741333970864,
+          "vsLAST": {
+            "delta": 0.022985347985347997,
+            "lower": -0.01770399411908847,
+            "repairs": 51,
+            "harms": 41,
+            "flips": 92,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 18
+              },
+              {
+                "R": 34,
+                "D": 23
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0572344322344322,
+            "lower": -0.11401597676107478,
+            "repairs": 86,
+            "harms": 100,
+            "flips": 186,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 55
+              },
+              {
+                "R": 60,
+                "D": 45
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.0315934065934066,
+            "lower": -0.08143382921473415,
+            "repairs": 53,
+            "harms": 59,
+            "flips": 112,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 37
+              },
+              {
+                "R": 37,
+                "D": 22
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 349,
+          "oracle": 0.5633699633699635,
+          "dual": 0.5633699633699635,
+          "differentCodeFromRotation": 109,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-FIXED",
+          "ba": 0.5239010989010976,
+          "absoluteLower": 0.4801989489489481,
+          "vsLAST": {
+            "delta": 0.05457875457875459,
+            "lower": 0.006453567641266467,
+            "repairs": 73,
+            "harms": 57,
+            "flips": 130,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 19
+              },
+              {
+                "R": 34,
+                "D": 38
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.02564102564102563,
+            "lower": -0.07756813417190778,
+            "repairs": 87,
+            "harms": 95,
+            "flips": 182,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 45
+              },
+              {
+                "R": 50,
+                "D": 50
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.0315934065934066,
+            "lower": -0.0224910394265233,
+            "repairs": 59,
+            "harms": 53,
+            "flips": 112,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 16
+              },
+              {
+                "R": 22,
+                "D": 37
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 366,
+          "coverDual": 353,
+          "oracle": 0.5816849816849816,
+          "dual": 0.5816849816849816,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "cal": 366,
+      "cls": [
+        148,
+        217
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953665
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.4775034250840702,
+          "absoluteLower": 0.43829787234042566,
+          "vsLAST": {
+            "delta": -0.056529455723004086,
+            "lower": -0.09706611070824273,
+            "repairs": 72,
+            "harms": 97,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 32
+              },
+              {
+                "R": 39,
+                "D": 65
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.01429194171129657,
+            "lower": -0.0730247150723525,
+            "repairs": 84,
+            "harms": 93,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 36
+              },
+              {
+                "R": 42,
+                "D": 57
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.03378378378378379,
+            "lower": -0.06104651162790697,
+            "repairs": 38,
+            "harms": 48,
+            "flips": 86,
+            "byClass": [
+              {
+                "R": 12,
+                "D": 22
+              },
+              {
+                "R": 26,
+                "D": 26
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.013373396437912556,
+            "lower": -0.06505314380842621,
+            "repairs": 69,
+            "harms": 79,
+            "flips": 148,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 30
+              },
+              {
+                "R": 30,
+                "D": 49
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 356,
+          "oracle": 0.544744052808569,
+          "dual": 0.5435141362560718,
+          "differentCodeFromRotation": 83,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-PERM",
+          "ba": 0.511287208867854,
+          "absoluteLower": 0.4694450043673991,
+          "vsLAST": {
+            "delta": -0.02274567193922033,
+            "lower": -0.062312312312312323,
+            "repairs": 58,
+            "harms": 73,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 20
+              },
+              {
+                "R": 27,
+                "D": 53
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.01949184207248723,
+            "lower": -0.03306055646481179,
+            "repairs": 90,
+            "harms": 89,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 29
+              },
+              {
+                "R": 45,
+                "D": 60
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.020410387345871216,
+            "lower": -0.033066375439873806,
+            "repairs": 75,
+            "harms": 75,
+            "flips": 150,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 20
+              },
+              {
+                "R": 36,
+                "D": 55
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 357,
+          "oracle": 0.5343442520861876,
+          "dual": 0.5343442520861876,
+          "differentCodeFromRotation": 102,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-FIXED",
+          "ba": 0.4908768215219824,
+          "absoluteLower": 0.45662056601357454,
+          "vsLAST": {
+            "delta": -0.04315605928509154,
+            "lower": -0.08107632219234218,
+            "repairs": 75,
+            "harms": 90,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 37
+              },
+              {
+                "R": 46,
+                "D": 53
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0009185452733839815,
+            "lower": -0.05100775193798451,
+            "repairs": 95,
+            "harms": 94,
+            "flips": 189,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 43
+              },
+              {
+                "R": 55,
+                "D": 51
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.020410387345871216,
+            "lower": -0.07202743902439024,
+            "repairs": 75,
+            "harms": 75,
+            "flips": 150,
+            "byClass": [
+              {
+                "R": 20,
+                "D": 39
+              },
+              {
+                "R": 55,
+                "D": 36
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 342,
+          "oracle": 0.5560935359322456,
+          "dual": 0.5560935359322456,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.4890241624112592,
+          "absoluteLower": 0.4449694449694448,
+          "vsLAST": {
+            "delta": -0.045008718395815175,
+            "lower": -0.10392156862745099,
+            "repairs": 87,
+            "harms": 107,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 39
+              },
+              {
+                "R": 47,
+                "D": 68
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0027712043841076114,
+            "lower": -0.06184859264806839,
+            "repairs": 83,
+            "harms": 87,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 31
+              },
+              {
+                "R": 46,
+                "D": 56
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.03456221198156682,
+            "lower": -0.017269984917043745,
+            "repairs": 83,
+            "harms": 68,
+            "flips": 151,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 30
+              },
+              {
+                "R": 53,
+                "D": 38
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.006616639681155815,
+            "lower": -0.019683613090206505,
+            "repairs": 37,
+            "harms": 29,
+            "flips": 66,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 20
+              },
+              {
+                "R": 28,
+                "D": 9
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 343,
+          "oracle": 0.5570587868974965,
+          "dual": 0.5570587868974965,
+          "differentCodeFromRotation": 64,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-PERM",
+          "ba": 0.45446195042969223,
+          "absoluteLower": 0.40799373040752335,
+          "vsLAST": {
+            "delta": -0.07957093037738201,
+            "lower": -0.14337152209492632,
+            "repairs": 115,
+            "harms": 150,
+            "flips": 265,
+            "byClass": [
+              {
+                "R": 55,
+                "D": 54
+              },
+              {
+                "R": 60,
+                "D": 96
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.037333416365674395,
+            "lower": -0.09484624689628829,
+            "repairs": 73,
+            "harms": 92,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 32
+              },
+              {
+                "R": 35,
+                "D": 60
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.027945572300411028,
+            "lower": -0.07209492635024545,
+            "repairs": 81,
+            "harms": 88,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 38
+              },
+              {
+                "R": 54,
+                "D": 50
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 336,
+          "oracle": 0.5590515630838211,
+          "dual": 0.5590515630838211,
+          "differentCodeFromRotation": 152,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-FIXED",
+          "ba": 0.4824075227301035,
+          "absoluteLower": 0.43748853421390627,
+          "vsLAST": {
+            "delta": -0.05162535807697097,
+            "lower": -0.11428882799850548,
+            "repairs": 82,
+            "harms": 110,
+            "flips": 192,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 33
+              },
+              {
+                "R": 37,
+                "D": 77
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.00938784406526343,
+            "lower": -0.06755485893416932,
+            "repairs": 80,
+            "harms": 92,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 27
+              },
+              {
+                "R": 36,
+                "D": 65
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.027945572300411028,
+            "lower": -0.02001457814493107,
+            "repairs": 88,
+            "harms": 81,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 27
+              },
+              {
+                "R": 50,
+                "D": 54
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.555066010711172,
+          "dual": 0.555066010711172,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.546036243616889,
+          "absoluteLower": 0.5164449371766442,
+          "vsLAST": {
+            "delta": 0.012003362809814427,
+            "lower": -0.0265040798928267,
+            "repairs": 85,
+            "harms": 70,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 42
+              },
+              {
+                "R": 64,
+                "D": 28
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05424087682152191,
+            "lower": 0.0006028817748839482,
+            "repairs": 95,
+            "harms": 64,
+            "flips": 159,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 43
+              },
+              {
+                "R": 68,
+                "D": 21
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.07388840453356577,
+            "lower": 0.01969225132808207,
+            "repairs": 116,
+            "harms": 83,
+            "flips": 199,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 43
+              },
+              {
+                "R": 75,
+                "D": 40
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.032911944202266646,
+            "lower": -0.006749156355455595,
+            "repairs": 82,
+            "harms": 50,
+            "flips": 132,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 44
+              },
+              {
+                "R": 76,
+                "D": 6
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 274,
+          "oracle": 0.5681124673060158,
+          "dual": 0.5681124673060157,
+          "differentCodeFromRotation": 57,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-PERM",
+          "ba": 0.4721478390833224,
+          "absoluteLower": 0.428602633714036,
+          "vsLAST": {
+            "delta": -0.0618850417237514,
+            "lower": -0.10330442780186577,
+            "repairs": 71,
+            "harms": 89,
+            "flips": 160,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 44
+              },
+              {
+                "R": 46,
+                "D": 45
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.019647527712043845,
+            "lower": -0.07100938967136151,
+            "repairs": 82,
+            "harms": 84,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 40
+              },
+              {
+                "R": 56,
+                "D": 44
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.040976460331299064,
+            "lower": -0.07654629273914709,
+            "repairs": 63,
+            "harms": 64,
+            "flips": 127,
+            "byClass": [
+              {
+                "R": 11,
+                "D": 47
+              },
+              {
+                "R": 52,
+                "D": 17
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 302,
+          "oracle": 0.5696381865736705,
+          "dual": 0.5696381865736705,
+          "differentCodeFromRotation": 105,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-FIXED",
+          "ba": 0.5131242994146221,
+          "absoluteLower": 0.4733321001356523,
+          "vsLAST": {
+            "delta": -0.020908581392452347,
+            "lower": -0.06249618367222322,
+            "repairs": 70,
+            "harms": 87,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 23
+              },
+              {
+                "R": 30,
+                "D": 64
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.021328932619255194,
+            "lower": -0.030050552331024154,
+            "repairs": 90,
+            "harms": 91,
+            "flips": 181,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 27
+              },
+              {
+                "R": 41,
+                "D": 64
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.040976460331299064,
+            "lower": 0.0038310536980749746,
+            "repairs": 64,
+            "harms": 63,
+            "flips": 127,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 11
+              },
+              {
+                "R": 17,
+                "D": 52
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 312,
+          "oracle": 0.5510960269024785,
+          "dual": 0.5510960269024785,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "cal": 365,
+      "cls": [
+        186,
+        179
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150308
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568756
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.5482369195650887,
+          "absoluteLower": 0.5264179913294802,
+          "vsLAST": {
+            "delta": -0.00807953384994294,
+            "lower": -0.03147546897546895,
+            "repairs": 54,
+            "harms": 59,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 57
+              },
+              {
+                "R": 53,
+                "D": 2
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03476602390821165,
+            "lower": 0.006050324285371124,
+            "repairs": 84,
+            "harms": 74,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 6,
+                "D": 71
+              },
+              {
+                "R": 78,
+                "D": 3
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.02629602931459122,
+            "lower": 0.002974223397224054,
+            "repairs": 41,
+            "harms": 32,
+            "flips": 73,
+            "byClass": [
+              {
+                "R": 12,
+                "D": 23
+              },
+              {
+                "R": 29,
+                "D": 9
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.040202438877875876,
+            "lower": -0.0038616420242817678,
+            "repairs": 67,
+            "harms": 54,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 9,
+                "D": 46
+              },
+              {
+                "R": 58,
+                "D": 8
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 337,
+          "oracle": 0.5597404937826636,
+          "dual": 0.5597404937826636,
+          "differentCodeFromRotation": 99,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-PERM",
+          "ba": 0.5219408902504971,
+          "absoluteLower": 0.4980634119978385,
+          "vsLAST": {
+            "delta": -0.03437556316453417,
+            "lower": -0.06613891726251275,
+            "repairs": 66,
+            "harms": 80,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 60
+              },
+              {
+                "R": 51,
+                "D": 20
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.008469994593620446,
+            "lower": -0.02544001922268275,
+            "repairs": 89,
+            "harms": 88,
+            "flips": 177,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 71
+              },
+              {
+                "R": 72,
+                "D": 17
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.013906409563284663,
+            "lower": -0.02751879699248121,
+            "repairs": 62,
+            "harms": 58,
+            "flips": 120,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 43
+              },
+              {
+                "R": 45,
+                "D": 15
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 334,
+          "oracle": 0.5563164534150298,
+          "dual": 0.5563164534150298,
+          "differentCodeFromRotation": 134,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-FIXED",
+          "ba": 0.508034480687212,
+          "absoluteLower": 0.4659221076746849,
+          "vsLAST": {
+            "delta": -0.04828197272781882,
+            "lower": -0.10109355284503999,
+            "repairs": 90,
+            "harms": 108,
+            "flips": 198,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 57
+              },
+              {
+                "R": 52,
+                "D": 51
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.005436414969664205,
+            "lower": -0.047822822822822866,
+            "repairs": 96,
+            "harms": 99,
+            "flips": 195,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 60
+              },
+              {
+                "R": 64,
+                "D": 39
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.013906409563284663,
+            "lower": -0.05754790652970505,
+            "repairs": 58,
+            "harms": 62,
+            "flips": 120,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 17
+              },
+              {
+                "R": 15,
+                "D": 45
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 339,
+          "oracle": 0.5641557037304019,
+          "dual": 0.5641557037304019,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.4415810656574763,
+          "absoluteLower": 0.40442942942942894,
+          "vsLAST": {
+            "delta": -0.11473538775755383,
+            "lower": -0.16164453524004083,
+            "repairs": 93,
+            "harms": 134,
+            "flips": 227,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 54
+              },
+              {
+                "R": 37,
+                "D": 80
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07188982999939926,
+            "lower": -0.12140439932318103,
+            "repairs": 90,
+            "harms": 116,
+            "flips": 206,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 56
+              },
+              {
+                "R": 41,
+                "D": 60
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.0637652429867243,
+            "lower": -0.1081954887218046,
+            "repairs": 63,
+            "harms": 85,
+            "flips": 148,
+            "byClass": [
+              {
+                "R": 48,
+                "D": 26
+              },
+              {
+                "R": 15,
+                "D": 59
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.042575238781762455,
+            "lower": -0.08695324283559579,
+            "repairs": 47,
+            "harms": 61,
+            "flips": 108,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 9
+              },
+              {
+                "R": 5,
+                "D": 52
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5729260527422358,
+          "dual": 0.5729260527422358,
+          "differentCodeFromRotation": 89,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-PERM",
+          "ba": 0.5053463086442012,
+          "absoluteLower": 0.46884608428287156,
+          "vsLAST": {
+            "delta": -0.05097014477082957,
+            "lower": -0.10571488696488696,
+            "repairs": 71,
+            "harms": 90,
+            "flips": 161,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 51
+              },
+              {
+                "R": 40,
+                "D": 39
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.008124587012674964,
+            "lower": -0.05530535038731757,
+            "repairs": 81,
+            "harms": 85,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 54
+              },
+              {
+                "R": 56,
+                "D": 31
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.02119000420496186,
+            "lower": -0.027127244340359086,
+            "repairs": 67,
+            "harms": 59,
+            "flips": 126,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 27
+              },
+              {
+                "R": 29,
+                "D": 32
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 307,
+          "oracle": 0.5653270859614346,
+          "dual": 0.5590496786207725,
+          "differentCodeFromRotation": 173,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-FIXED",
+          "ba": 0.4841563044392395,
+          "absoluteLower": 0.4446616541353385,
+          "vsLAST": {
+            "delta": -0.07216014897579141,
+            "lower": -0.11317039442039442,
+            "repairs": 64,
+            "harms": 91,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 57
+              },
+              {
+                "R": 38,
+                "D": 34
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.02931459121763683,
+            "lower": -0.0772096376855134,
+            "repairs": 83,
+            "harms": 95,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 69
+              },
+              {
+                "R": 54,
+                "D": 26
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.02119000420496186,
+            "lower": -0.06936685288640594,
+            "repairs": 59,
+            "harms": 67,
+            "flips": 126,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 38
+              },
+              {
+                "R": 32,
+                "D": 29
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 343,
+          "oracle": 0.5855109028653812,
+          "dual": 0.5855109028653812,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.5049258124587022,
+          "absoluteLower": 0.4649552364357397,
+          "vsLAST": {
+            "delta": -0.051390640956328455,
+            "lower": -0.10271585651625303,
+            "repairs": 84,
+            "harms": 103,
+            "flips": 187,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 59
+              },
+              {
+                "R": 41,
+                "D": 44
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.008545083198173844,
+            "lower": -0.05990179539703583,
+            "repairs": 92,
+            "harms": 96,
+            "flips": 188,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 62
+              },
+              {
+                "R": 55,
+                "D": 34
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.0028984201357602018,
+            "lower": -0.047827526027562114,
+            "repairs": 58,
+            "harms": 57,
+            "flips": 115,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 29
+              },
+              {
+                "R": 30,
+                "D": 28
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.010857812218417737,
+            "lower": -0.05405405405405406,
+            "repairs": 32,
+            "harms": 36,
+            "flips": 68,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 17
+              },
+              {
+                "R": 18,
+                "D": 19
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 335,
+          "oracle": 0.5669039466570552,
+          "dual": 0.5642157746140446,
+          "differentCodeFromRotation": 78,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-PERM",
+          "ba": 0.5020273923229419,
+          "absoluteLower": 0.4574064026044491,
+          "vsLAST": {
+            "delta": -0.05428906109208865,
+            "lower": -0.11178678678678676,
+            "repairs": 71,
+            "harms": 91,
+            "flips": 162,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 54
+              },
+              {
+                "R": 32,
+                "D": 37
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.011443503333934044,
+            "lower": -0.06553544494720967,
+            "repairs": 80,
+            "harms": 85,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 55
+              },
+              {
+                "R": 49,
+                "D": 30
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.01375623235417793,
+            "lower": -0.07338263588263588,
+            "repairs": 57,
+            "harms": 62,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 31
+              },
+              {
+                "R": 28,
+                "D": 31
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 333,
+          "oracle": 0.584729981378026,
+          "dual": 0.5823571814741395,
+          "differentCodeFromRotation": 128,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-FIXED",
+          "ba": 0.51578362467712,
+          "absoluteLower": 0.47703036510423014,
+          "vsLAST": {
+            "delta": -0.04053282873791073,
+            "lower": -0.08056693577539463,
+            "repairs": 80,
+            "harms": 95,
+            "flips": 175,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 55
+              },
+              {
+                "R": 38,
+                "D": 40
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.002312729020243892,
+            "lower": -0.050427504816955675,
+            "repairs": 91,
+            "harms": 91,
+            "flips": 182,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 61
+              },
+              {
+                "R": 52,
+                "D": 30
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.01375623235417793,
+            "lower": -0.04721204109835967,
+            "repairs": 62,
+            "harms": 57,
+            "flips": 119,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 29
+              },
+              {
+                "R": 31,
+                "D": 28
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 359,
+          "oracle": 0.5761248272962095,
+          "dual": 0.5709587313029374,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130433
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679392
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.5022238249789626,
+          "absoluteLower": 0.46736386584926054,
+          "vsLAST": {
+            "delta": 0.012276114917658362,
+            "lower": -0.03239656518345044,
+            "repairs": 66,
+            "harms": 63,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 15
+              },
+              {
+                "R": 25,
+                "D": 48
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.00016528428897702842,
+            "lower": -0.04369588744588747,
+            "repairs": 86,
+            "harms": 86,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 46
+              },
+              {
+                "R": 41,
+                "D": 40
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.017955884120687573,
+            "lower": -0.06454356454356452,
+            "repairs": 52,
+            "harms": 59,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 19
+              },
+              {
+                "R": 29,
+                "D": 40
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.0032756340906358963,
+            "lower": -0.034356548981805075,
+            "repairs": 81,
+            "harms": 83,
+            "flips": 164,
+            "byClass": [
+              {
+                "R": 64,
+                "D": 12
+              },
+              {
+                "R": 17,
+                "D": 71
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 325,
+          "oracle": 0.557744320230797,
+          "dual": 0.557744320230797,
+          "differentCodeFromRotation": 89,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-PERM",
+          "ba": 0.5201797090996504,
+          "absoluteLower": 0.4624819841460487,
+          "vsLAST": {
+            "delta": 0.030231999038345943,
+            "lower": -0.024190631217218313,
+            "repairs": 71,
+            "harms": 61,
+            "flips": 132,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 16
+              },
+              {
+                "R": 33,
+                "D": 45
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.017790599831710545,
+            "lower": -0.04656509195816801,
+            "repairs": 88,
+            "harms": 81,
+            "flips": 169,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 44
+              },
+              {
+                "R": 49,
+                "D": 37
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.02123151821132347,
+            "lower": -0.031270791749833646,
+            "repairs": 92,
+            "harms": 87,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 61,
+                "D": 13
+              },
+              {
+                "R": 31,
+                "D": 74
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 333,
+          "oracle": 0.5760007212405337,
+          "dual": 0.5760007212405337,
+          "differentCodeFromRotation": 122,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-FIXED",
+          "ba": 0.4989481908883273,
+          "absoluteLower": 0.4635282100582834,
+          "vsLAST": {
+            "delta": 0.009000480827022475,
+            "lower": -0.032134776493609754,
+            "repairs": 63,
+            "harms": 58,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 40
+              },
+              {
+                "R": 49,
+                "D": 18
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0034409183796129325,
+            "lower": -0.04299132947976887,
+            "repairs": 105,
+            "harms": 103,
+            "flips": 208,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 77
+              },
+              {
+                "R": 81,
+                "D": 26
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.02123151821132347,
+            "lower": -0.0743754503963488,
+            "repairs": 87,
+            "harms": 92,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 61
+              },
+              {
+                "R": 74,
+                "D": 31
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 321,
+          "oracle": 0.5667448010578195,
+          "dual": 0.555445366029571,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.5381205673758855,
+          "absoluteLower": 0.5055555555555549,
+          "vsLAST": {
+            "delta": 0.04817285731458112,
+            "lower": -0.0023361668776753115,
+            "repairs": 72,
+            "harms": 56,
+            "flips": 128,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 15
+              },
+              {
+                "R": 23,
+                "D": 41
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.035731458107945646,
+            "lower": -0.007054424333836095,
+            "repairs": 99,
+            "harms": 86,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 40
+              },
+              {
+                "R": 52,
+                "D": 46
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.0380304123091718,
+            "lower": -0.012261089073205916,
+            "repairs": 87,
+            "harms": 75,
+            "flips": 162,
+            "byClass": [
+              {
+                "R": 54,
+                "D": 17
+              },
+              {
+                "R": 33,
+                "D": 58
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.019082822454621947,
+            "lower": -0.016000483033450072,
+            "repairs": 48,
+            "harms": 43,
+            "flips": 91,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 3
+              },
+              {
+                "R": 10,
+                "D": 40
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5730706815723043,
+          "dual": 0.5730706815723043,
+          "differentCodeFromRotation": 70,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-PERM",
+          "ba": 0.5000901550667137,
+          "absoluteLower": 0.4578825579997591,
+          "vsLAST": {
+            "delta": 0.010142445005409291,
+            "lower": -0.06336336336336337,
+            "repairs": 105,
+            "harms": 101,
+            "flips": 206,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 49
+              },
+              {
+                "R": 59,
+                "D": 52
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0022989542012261093,
+            "lower": -0.04089348114230628,
+            "repairs": 91,
+            "harms": 90,
+            "flips": 181,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 60
+              },
+              {
+                "R": 61,
+                "D": 30
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.018947589854549824,
+            "lower": -0.060710194730813315,
+            "repairs": 54,
+            "harms": 61,
+            "flips": 115,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 28
+              },
+              {
+                "R": 28,
+                "D": 33
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5768722202187763,
+          "dual": 0.5768722202187763,
+          "differentCodeFromRotation": 173,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-FIXED",
+          "ba": 0.5190377449212638,
+          "absoluteLower": 0.48337553505757436,
+          "vsLAST": {
+            "delta": 0.02909003485995907,
+            "lower": -0.04112118664424698,
+            "repairs": 106,
+            "harms": 95,
+            "flips": 201,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 48
+              },
+              {
+                "R": 59,
+                "D": 47
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.01664863565332371,
+            "lower": -0.022147147147147148,
+            "repairs": 93,
+            "harms": 85,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 53
+              },
+              {
+                "R": 68,
+                "D": 32
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.018947589854549824,
+            "lower": -0.021932985047739148,
+            "repairs": 61,
+            "harms": 54,
+            "flips": 115,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 26
+              },
+              {
+                "R": 33,
+                "D": 28
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.57371679288376,
+          "dual": 0.57371679288376,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.5248827984132709,
+          "absoluteLower": 0.48301495765002694,
+          "vsLAST": {
+            "delta": 0.034935088351965224,
+            "lower": -0.03204274383968033,
+            "repairs": 112,
+            "harms": 97,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 68
+              },
+              {
+                "R": 74,
+                "D": 29
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.022493689145329857,
+            "lower": -0.026196519216823796,
+            "repairs": 103,
+            "harms": 91,
+            "flips": 194,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 72
+              },
+              {
+                "R": 88,
+                "D": 19
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.004177184757783368,
+            "lower": -0.06560815776580103,
+            "repairs": 79,
+            "harms": 76,
+            "flips": 155,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 54
+              },
+              {
+                "R": 48,
+                "D": 22
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.03502524341868015,
+            "lower": -0.07350288600288599,
+            "repairs": 50,
+            "harms": 60,
+            "flips": 110,
+            "byClass": [
+              {
+                "R": 5,
+                "D": 56
+              },
+              {
+                "R": 45,
+                "D": 4
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 336,
+          "oracle": 0.5652422166125736,
+          "dual": 0.547286332491886,
+          "differentCodeFromRotation": 63,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-PERM",
+          "ba": 0.5207056136554868,
+          "absoluteLower": 0.46886958634513787,
+          "vsLAST": {
+            "delta": 0.030757903594181995,
+            "lower": -0.008457008952712852,
+            "repairs": 57,
+            "harms": 45,
+            "flips": 102,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 25
+              },
+              {
+                "R": 39,
+                "D": 20
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.01831650438754656,
+            "lower": -0.044683155804296826,
+            "repairs": 109,
+            "harms": 100,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 74
+              },
+              {
+                "R": 69,
+                "D": 26
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.03920242817646349,
+            "lower": -0.09083921143063843,
+            "repairs": 49,
+            "harms": 62,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 43
+              },
+              {
+                "R": 34,
+                "D": 19
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 333,
+          "oracle": 0.577548383219137,
+          "dual": 0.5403143406659454,
+          "differentCodeFromRotation": 126,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-FIXED",
+          "ba": 0.5599080418319501,
+          "absoluteLower": 0.5306060050143712,
+          "vsLAST": {
+            "delta": 0.06996033177064553,
+            "lower": 0.021161150298426475,
+            "repairs": 77,
+            "harms": 52,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 21
+              },
+              {
+                "R": 35,
+                "D": 31
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.05751893256401007,
+            "lower": 0.016940235690235703,
+            "repairs": 102,
+            "harms": 80,
+            "flips": 182,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 45
+              },
+              {
+                "R": 63,
+                "D": 35
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.03920242817646349,
+            "lower": -0.016147930060686173,
+            "repairs": 62,
+            "harms": 49,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 15
+              },
+              {
+                "R": 19,
+                "D": 34
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 348,
+          "oracle": 0.5723644668830388,
+          "dual": 0.5635593220338982,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "cal": 365,
+      "cls": [
+        333,
+        398
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5736188449756288
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585683
+        },
+        {
+          "name": "GAP-IMPULSE",
+          "ba": 0.49799296784221425,
+          "absoluteLower": 0.4739987080103362,
+          "vsLAST": {
+            "delta": -0.0756258771334148,
+            "lower": -0.11674540682414694,
+            "repairs": 191,
+            "harms": 243,
+            "flips": 434,
+            "byClass": [
+              {
+                "R": 84,
+                "D": 126
+              },
+              {
+                "R": 107,
+                "D": 117
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.031931428916353546,
+            "lower": -0.06445526841954931,
+            "repairs": 174,
+            "harms": 192,
+            "flips": 366,
+            "byClass": [
+              {
+                "R": 64,
+                "D": 102
+              },
+              {
+                "R": 110,
+                "D": 90
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.0390050854874975,
+            "lower": 0.009129889784001099,
+            "repairs": 109,
+            "harms": 76,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 46
+              },
+              {
+                "R": 73,
+                "D": 30
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.0040178369324097825,
+            "lower": -0.03222443049219327,
+            "repairs": 167,
+            "harms": 172,
+            "flips": 339,
+            "byClass": [
+              {
+                "R": 90,
+                "D": 48
+              },
+              {
+                "R": 77,
+                "D": 124
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 709,
+          "oracle": 0.593504308328429,
+          "dual": 0.5897656450420271,
+          "differentCodeFromRotation": 189,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-PERM",
+          "ba": 0.45898788235471705,
+          "absoluteLower": 0.4276637341153465,
+          "vsLAST": {
+            "delta": -0.11463096262091252,
+            "lower": -0.1620487080219683,
+            "repairs": 204,
+            "harms": 289,
+            "flips": 493,
+            "byClass": [
+              {
+                "R": 101,
+                "D": 133
+              },
+              {
+                "R": 103,
+                "D": 156
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.070936514403851,
+            "lower": -0.11159033288828218,
+            "repairs": 165,
+            "harms": 216,
+            "flips": 381,
+            "byClass": [
+              {
+                "R": 75,
+                "D": 103
+              },
+              {
+                "R": 90,
+                "D": 113
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.03498724855508759,
+            "lower": -0.07633919135187366,
+            "repairs": 151,
+            "harms": 189,
+            "flips": 340,
+            "byClass": [
+              {
+                "R": 98,
+                "D": 46
+              },
+              {
+                "R": 53,
+                "D": 143
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 678,
+          "oracle": 0.5893657476572048,
+          "dual": 0.5833597416511989,
+          "differentCodeFromRotation": 234,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-IMPULSE-FIXED",
+          "ba": 0.4939751309098029,
+          "absoluteLower": 0.4640852974186304,
+          "vsLAST": {
+            "delta": -0.07964371406582445,
+            "lower": -0.12419860812889276,
+            "repairs": 174,
+            "harms": 221,
+            "flips": 395,
+            "byClass": [
+              {
+                "R": 48,
+                "D": 132
+              },
+              {
+                "R": 126,
+                "D": 89
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.03594926584876344,
+            "lower": -0.06869195046439626,
+            "repairs": 192,
+            "harms": 205,
+            "flips": 397,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 125
+              },
+              {
+                "R": 147,
+                "D": 80
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.03498724855508759,
+            "lower": -0.007718819288375393,
+            "repairs": 189,
+            "harms": 151,
+            "flips": 340,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 98
+              },
+              {
+                "R": 143,
+                "D": 53
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 704,
+          "oracle": 0.5950058098299305,
+          "dual": 0.589765645042027,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST",
+          "ba": 0.5355908672491584,
+          "absoluteLower": 0.505174049917907,
+          "vsLAST": {
+            "delta": -0.038027977726470194,
+            "lower": -0.06717603819909924,
+            "repairs": 92,
+            "harms": 117,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 60
+              },
+              {
+                "R": 59,
+                "D": 57
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.005666470490591076,
+            "lower": -0.026046072507552878,
+            "repairs": 161,
+            "harms": 152,
+            "flips": 313,
+            "byClass": [
+              {
+                "R": 59,
+                "D": 82
+              },
+              {
+                "R": 102,
+                "D": 70
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.0288039295576984,
+            "lower": -0.008705900243308997,
+            "repairs": 160,
+            "harms": 140,
+            "flips": 300,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 59
+              },
+              {
+                "R": 86,
+                "D": 81
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.009650353871459398,
+            "lower": -0.020689137452143222,
+            "repairs": 114,
+            "harms": 103,
+            "flips": 217,
+            "byClass": [
+              {
+                "R": 33,
+                "D": 50
+              },
+              {
+                "R": 81,
+                "D": 53
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5845254802541235,
+          "dual": 0.5845254802541235,
+          "differentCodeFromRotation": 158,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-PERM",
+          "ba": 0.5067869376914598,
+          "absoluteLower": 0.4784089355950735,
+          "vsLAST": {
+            "delta": -0.06683190728416863,
+            "lower": -0.10131042296072514,
+            "repairs": 108,
+            "harms": 153,
+            "flips": 261,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 84
+              },
+              {
+                "R": 66,
+                "D": 69
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.023137459067107364,
+            "lower": -0.056610884969093944,
+            "repairs": 163,
+            "harms": 174,
+            "flips": 337,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 94
+              },
+              {
+                "R": 107,
+                "D": 80
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": -0.019153575686239033,
+            "lower": -0.05010986695563178,
+            "repairs": 97,
+            "harms": 106,
+            "flips": 203,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 60
+              },
+              {
+                "R": 69,
+                "D": 46
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5736188449756289,
+          "dual": 0.5736188449756289,
+          "differentCodeFromRotation": 319,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-PERSIST-FIXED",
+          "ba": 0.5259405133776995,
+          "absoluteLower": 0.493266832917706,
+          "vsLAST": {
+            "delta": -0.047678331597929564,
+            "lower": -0.07335034907289242,
+            "repairs": 57,
+            "harms": 93,
+            "flips": 150,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 40
+              },
+              {
+                "R": 27,
+                "D": 53
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.003983883380868307,
+            "lower": -0.030080657319463303,
+            "repairs": 133,
+            "harms": 135,
+            "flips": 268,
+            "byClass": [
+              {
+                "R": 56,
+                "D": 62
+              },
+              {
+                "R": 77,
+                "D": 73
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.019153575686239033,
+            "lower": -0.01414986513052622,
+            "repairs": 106,
+            "harms": 97,
+            "flips": 203,
+            "byClass": [
+              {
+                "R": 60,
+                "D": 28
+              },
+              {
+                "R": 46,
+                "D": 69
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 731,
+          "oracle": 0.5791645917274059,
+          "dual": 0.5791645917274059,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE",
+          "ba": 0.5280758145079733,
+          "absoluteLower": 0.49930870728261706,
+          "vsLAST": {
+            "delta": -0.04554303046765372,
+            "lower": -0.0780330868454082,
+            "repairs": 132,
+            "harms": 146,
+            "flips": 278,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 128
+              },
+              {
+                "R": 118,
+                "D": 18
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0018485822505923078,
+            "lower": -0.03228410008071027,
+            "repairs": 183,
+            "harms": 163,
+            "flips": 346,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 136
+              },
+              {
+                "R": 157,
+                "D": 27
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0.01917243877042857,
+            "lower": -0.01620443561136456,
+            "repairs": 200,
+            "harms": 166,
+            "flips": 366,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 130
+              },
+              {
+                "R": 166,
+                "D": 36
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.024997359168213353,
+            "lower": -0.0008510446007621709,
+            "repairs": 118,
+            "harms": 86,
+            "flips": 204,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 78
+              },
+              {
+                "R": 102,
+                "D": 8
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 671,
+          "oracle": 0.5736188449756289,
+          "dual": 0.5736188449756289,
+          "differentCodeFromRotation": 139,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-PERM",
+          "ba": 0.5089033757375468,
+          "absoluteLower": 0.4755048899385363,
+          "vsLAST": {
+            "delta": -0.06471546923808229,
+            "lower": -0.10216479817258277,
+            "repairs": 136,
+            "harms": 184,
+            "flips": 320,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 83
+              },
+              {
+                "R": 71,
+                "D": 101
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.02102102102102102,
+            "lower": -0.05291918429003022,
+            "repairs": 154,
+            "harms": 168,
+            "flips": 322,
+            "byClass": [
+              {
+                "R": 68,
+                "D": 82
+              },
+              {
+                "R": 86,
+                "D": 86
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0.005824920397784698,
+            "lower": -0.0416571419863149,
+            "repairs": 150,
+            "harms": 152,
+            "flips": 302,
+            "byClass": [
+              {
+                "R": 86,
+                "D": 52
+              },
+              {
+                "R": 64,
+                "D": 100
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 678,
+          "oracle": 0.5736188449756288,
+          "dual": 0.5736188449756288,
+          "differentCodeFromRotation": 237,
+          "unseen": 0
+        },
+        {
+          "name": "GAP-SIDE-FIXED",
+          "ba": 0.5030784553397617,
+          "absoluteLower": 0.4688020407545348,
+          "vsLAST": {
+            "delta": -0.07054038963586699,
+            "lower": -0.11974789915966383,
+            "repairs": 181,
+            "harms": 227,
+            "flips": 408,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 126
+              },
+              {
+                "R": 107,
+                "D": 101
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.02684594141880578,
+            "lower": -0.06431711760543235,
+            "repairs": 181,
+            "harms": 193,
+            "flips": 374,
+            "byClass": [
+              {
+                "R": 63,
+                "D": 111
+              },
+              {
+                "R": 118,
+                "D": 82
+              }
+            ]
+          },
+          "vsMatchedRotation": {
+            "delta": -0.005824920397784698,
+            "lower": -0.04953438286771619,
+            "repairs": 152,
+            "harms": 150,
+            "flips": 302,
+            "byClass": [
+              {
+                "R": 52,
+                "D": 86
+              },
+              {
+                "R": 100,
+                "D": 64
+              }
+            ]
+          },
+          "vsFixed": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 702,
+          "oracle": 0.5761917696591062,
+          "dual": 0.5761917696591062,
+          "differentCodeFromRotation": 0,
+          "unseen": 0
+        }
+      ]
+    }
+  ]
+}

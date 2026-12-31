@@ -6486,3 +6486,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · WORLD : choix sur désaccords passés
 
 - [144 évaluations/rejeux](../results/experiments/20261231_world_disagreement_selector/REPORT.md),96/96 parent,48 autres politiques,0 alphabet. BTC180-5 récent58,238 vs LAST57,362/COUNT58,637 online,18 flips12R6D,b+.089 LAST/−1,266 COUNT ; 2019 50,440,b−1,995 LAST. 1/48 borne positive LAST,6 COUNT,0 conjointes,1 alias,0 ≥60. 16 SHA,175 géométries,6561 mots,188 préfixes et contrôles causalité,2 reprises. **822 lots,102 811 évaluations/rejeux (261 H1,561 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
+
+### 31 décembre 2026 · GRAM : intervalles neutres encadrés
+
+- [66 évaluations/rejeux](../results/experiments/20261231_gram_d1_neutral_gap/REPORT.md),12/12 témoins exacts,54 autres (18 réels/36 nuls). 6561 fixtures,2208/1914/1714 distinctions nul apparié,116 préfixes,deux reprises. PERSIST récent53,559,b−6,718 LAST/−2,605 COUNT/−2,069 nul,92R117D ; IMPULSE49,799,b+.913 rotation naïve mais−3,222 nul apparié. 0/18 réelles b positive vs nul apparié,0 réelles conjointes LAST/COUNT ; seule conjointe placebo SIDE-FIXED2019 55,991. 0 BA/cap double≥60. **823 lots,102 877 évaluations/rejeux (261 H1,562 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
