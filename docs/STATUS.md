@@ -6522,3 +6522,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 231
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_231.md) : résumé BTC+ETH marginal gain vs BTC seul non TWIN ; retard ETH60,549 ponctuel ; couverture native complète sans transfert, marge1h non robuste ; 730/730 voisins changés sans gain, effacement extrema42/39 ordres mais4/0 décisions. **828 lots,103 305 évaluations/rejeux (262 H1,566 autres),6 641 historiques relus,1 733 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · H1 : transfert enveloppe trois bougies
+
+- [20 évaluations/rejeux](../results/experiments/20261231_h1_three_bar_envelope/REPORT.md),8/8 témoins exacts,12 nouveaux (6 réels/6 nuls). 10/12 alias LAST ; ACCEPT54,433→56,991 vs54,954→57,019,7R13D puis11R11D,b−1,033/−.598 LAST,−1,503/−.642 COUNT ; support1335/1335, cap max57,645.0 positifs LAST/COUNT,0 ≥60.16 SHA,525 géométries/6561 fixtures/364 préfixes,deux reprises. **829 lots,103 325 évaluations/rejeux (263 H1,566 autres),6 641 historiques relus,1 733 restant.** Réserve fermée.
