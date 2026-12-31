@@ -6810,3 +6810,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Grammaire : lissage hiérarchique amplitude EMA
 
 - [48 scores](../results/experiments/20261231_gram_amplitude_hierarchical_decay/REPORT.md),24/24 parents,24 nouveaux. Bug de lecture N du premier essai corrigé et brut exclu. **22/24 bornes Brier positives vs CTX,2/24 vs FREQ (2016),0/24 les deux.** Récent90 CTX .191115→SHR20 .188102,b+.002028 ; FREQ .186916,b−.002269 ; exact conjoint13,817→15,458 sans borne. Direction fixe. **870 lots,107 843 évaluations/rejeux (275 H1,595 autres),7 101 historiques relus,1 273 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 255
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_255.md) : oracle couverture fraîche TIPS55,273%, BoE56,799% ; ancien préquentiel 6 stratégies H1 frontière+.126pp cumul sous CUT, J1 tronc−2,58pp. Multinomial quatre tokens H1 mouvement32,93→33,56%, IC+.07/+1,22 surtout2021 ; pas gain directionnel ni comparaison directe au nouvel alphabet. **870 lots,107 843 évaluations/rejeux (275 H1,595 autres),7 121 historiques relus,1 253 restant.** Réserve fermée, aucun nouveau backtest.
