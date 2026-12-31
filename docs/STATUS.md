@@ -6650,3 +6650,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : contrôle de réinsertion du prior
 
 - [Diagnostic](../results/experiments/20261231_d1_balanced_prior_clock/REPORT.md),48/48 agrégats parent exacts,120 comparaisons de probabilité sans nouveau fit. q>π exactement mêmes décisions ; TRAIN/CAL/ROLL365 15/30 Brier et logloss bruts ponctuellement meilleurs,10/30 vs prior seul. LINEAR-LAST récent Brier .249308→.247349 TRAIN, BA57,362 inchangée ; seuil .5 naïf BA50,000 et398 bascules ; ROLL365 BA50,956 naïve. Aucun gain directionnel attribué à correction de prior. **845 lots,104 223 évaluations/rejeux (267 H1,578 autres),6 901 historiques relus,1 473 restant.** Compteur inchangé, réserve fermée.
+
+### 31 décembre 2026 · Multi-actifs : concordances de mots ordonnés
+
+- [64 évaluations/rejeux](../results/experiments/20261231_world_relation_order_match/REPORT.md),16/16 parent,48 autres. BTC JOINT55,487 vsLAST57,362 COUNT57,365,b−4,757/−4,623 ; BAG54,481 vs retard49,527,b+1,421 mais−5,771 LAST. REVERSE exact LAST. LTC JOINT54,436 vsLAST53,245 mais−2,352. 0/48 b posLAST,2 COUNT,0 conjoint,3/24 pos retard,24 alias,0 BA≥60,1 oracle. **846 lots,104 287 évaluations/rejeux (267 H1,579 autres),6 901 historiques relus,1 473 restant.** Réserve fermée.
