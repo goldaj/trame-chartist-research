@@ -6666,3 +6666,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 246
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_246.md) : auto-synchronisation marché 1,349 bit vs neutre1 malgré reconstruction exacte ; file huit désaccords jusqu'à128j, garde symétrique coûteux ; retours discrets vs masses continues, éditions distinctes, bornes BA par classe. **847 lots,104 353 évaluations/rejeux (267 H1,580 autres),6 941 historiques relus,1 433 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · H+1 : contrôle unités du décodeur
+
+- [32 évaluations/rejeux](../results/experiments/20261231_h1_decoder_scale_control/REPORT.md),22/22 parent exacts,10 autres. RAW-SMALL/FLOOR-SMALL 4/4 alias LAST; récent RAW56,404→57,019 (84R76D,b−.956 vsRAW), août-sept55,168→54,954. STD et STD-SMALL probas égales à 1e−10, mêmes décisions que RAW; Brier récent .243714 vs .243748. 0/10 b pos LAST ou COUNT ou BA≥60. **848 lots,104 385 évaluations/rejeux (268 H1,580 autres),6 941 historiques relus,1 433 restant.** Réserve fermée.
