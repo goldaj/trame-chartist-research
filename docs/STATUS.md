@@ -6732,3 +6732,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 251
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_251.md) : GLD/JPY sans gain ; premier franchissement minute diverge des extrema 29,24/36,53 %, améliore proxy mais pas CUT ; report de mouvement change presque toutes coupes, très peu décisions ; longueur historique accrue détériore le rythme ancré. **858 lots,107 331 évaluations/rejeux (271 H1,587 autres),7 041 historiques relus,1 333 restant.** Réserve fermée, aucun nouveau backtest.
+
+
+### 31 décembre 2026 · H+1 : mélange de dépendance jointe
+
+- [12 nouveaux scores + 12 rejeux parents](../results/experiments/20261231_h1_joint_shrinkage/REPORT.md), parité 12/12, 0/12 gain exact ni logloss en borne ; récent ONLINE FACT15,730→SHR25 15,655→SHR50 15,506→JOINT14,682%, marginale inchangée. **859 lots,107 355 évaluations/rejeux (272 H1,587 autres),7 041 historiques relus,1 333 restant.** Réserve fermée.

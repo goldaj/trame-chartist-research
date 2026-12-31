@@ -1,0 +1,452 @@
+{
+  "cal": 4416,
+  "cuts": [
+    1339,
+    3054,
+    5655,
+    11776
+  ],
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "median": 4146,
+  "prefix": 364,
+  "train": 4215,
+  "windows": [
+    {
+      "n": 1335,
+      "scores": [
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.16432282010863075,
+          "directionBA": 0.4882176694469188,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16029962546816479,
+          "jointExact": 0.16404494382022472,
+          "jointLogloss": 2.1968763741524153,
+          "name": "FACT-FROZEN",
+          "rawDirectionBA": 0.5184090479660971
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.16432282010863075,
+          "directionBA": 0.4882176694469188,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16029962546816479,
+          "jointExact": 0.15805243445692885,
+          "jointLogloss": 2.196811198989808,
+          "logGainVsFactor": 0.00006517516260733097,
+          "logLowerVsFactor": -0.0003937151493129039,
+          "name": "SHR25-FROZEN",
+          "rawDirectionBA": 0.5184090479660971,
+          "vsFactor": {
+            "D": 69,
+            "R": 61,
+            "delta": -0.00599250936329588,
+            "lower": -0.02247191011235955
+          }
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.16432282010863075,
+          "directionBA": 0.4882176694469188,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16029962546816479,
+          "jointExact": 0.13258426966292136,
+          "jointLogloss": 2.1968541395366863,
+          "logGainVsFactor": 0.000022234615728961826,
+          "logLowerVsFactor": -0.0009028104019176807,
+          "name": "SHR50-FROZEN",
+          "rawDirectionBA": 0.5184090479660971,
+          "vsFactor": {
+            "D": 112,
+            "R": 70,
+            "delta": -0.03146067415730337,
+            "lower": -0.050187265917602995
+          }
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.16432282010863075,
+          "directionBA": 0.4882176694469188,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16029962546816479,
+          "jointExact": 0.13258426966292136,
+          "jointLogloss": 2.197263251208376,
+          "logGainVsFactor": -0.00038687705596081773,
+          "logLowerVsFactor": -0.0022512024978786553,
+          "name": "JOINT-FROZEN",
+          "rawDirectionBA": 0.5184090479660971,
+          "vsFactor": {
+            "D": 112,
+            "R": 70,
+            "delta": -0.03146067415730337,
+            "lower": -0.050187265917602995
+          }
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.1637646505071214,
+          "directionBA": 0.5148325100547952,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16029962546816479,
+          "jointExact": 0.149063670411985,
+          "jointLogloss": 2.193112188274203,
+          "name": "FACT-ONLINE",
+          "rawDirectionBA": 0.4918110778200664
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.1637646505071214,
+          "directionBA": 0.5148325100547952,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16029962546816479,
+          "jointExact": 0.15805243445692885,
+          "jointLogloss": 2.193088814009587,
+          "logGainVsFactor": 0.000023374264615299975,
+          "logLowerVsFactor": -0.0004205096006133687,
+          "name": "SHR25-ONLINE",
+          "rawDirectionBA": 0.4918110778200664,
+          "vsFactor": {
+            "D": 39,
+            "R": 51,
+            "delta": 0.008988764044943821,
+            "lower": -0.00299625468164794
+          }
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.1637646505071214,
+          "directionBA": 0.5148325100547952,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16029962546816479,
+          "jointExact": 0.15655430711610488,
+          "jointLogloss": 2.193166695531087,
+          "logGainVsFactor": -0.000054507256884148805,
+          "logLowerVsFactor": -0.0009456888204110636,
+          "name": "SHR50-ONLINE",
+          "rawDirectionBA": 0.4918110778200664,
+          "vsFactor": {
+            "D": 41,
+            "R": 51,
+            "delta": 0.00749063670411985,
+            "lower": -0.0052434456928838954
+          }
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.1637646505071214,
+          "directionBA": 0.5148325100547952,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16029962546816479,
+          "jointExact": 0.14681647940074907,
+          "jointLogloss": 2.1936245599327417,
+          "logGainVsFactor": -0.0005123716585388925,
+          "logLowerVsFactor": -0.0023011507482102226,
+          "name": "JOINT-ONLINE",
+          "rawDirectionBA": 0.4918110778200664,
+          "vsFactor": {
+            "D": 56,
+            "R": 53,
+            "delta": -0.0022471910112359553,
+            "lower": -0.015730337078651686
+          }
+        },
+        {
+          "amplitudeExact": 0.2973782771535581,
+          "brier": 0.16090376139489215,
+          "directionBA": 0.5214457310983346,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.1655430711610487,
+          "jointExact": 0.15655430711610488,
+          "jointLogloss": 2.1787279631607563,
+          "name": "FACT-ROLL720",
+          "rawDirectionBA": 0.5263111722946527
+        },
+        {
+          "amplitudeExact": 0.298876404494382,
+          "brier": 0.16090376139489215,
+          "directionBA": 0.5214457310983346,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.16704119850187266,
+          "jointExact": 0.15280898876404495,
+          "jointLogloss": 2.1806101148098103,
+          "logGainVsFactor": -0.001882151649054025,
+          "logLowerVsFactor": -0.0036076916320597926,
+          "name": "SHR25-ROLL720",
+          "rawDirectionBA": 0.5263111722946527,
+          "vsFactor": {
+            "D": 25,
+            "R": 20,
+            "delta": -0.003745318352059925,
+            "lower": -0.01198501872659176
+          }
+        },
+        {
+          "amplitudeExact": 0.29812734082397,
+          "brier": 0.16090376139489215,
+          "directionBA": 0.5214457310983346,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.1662921348314607,
+          "jointExact": 0.14681647940074907,
+          "jointLogloss": 2.1838090673856927,
+          "logGainVsFactor": -0.005081104224936326,
+          "logLowerVsFactor": -0.008790422921276488,
+          "name": "SHR50-ROLL720",
+          "rawDirectionBA": 0.5263111722946527,
+          "vsFactor": {
+            "D": 42,
+            "R": 29,
+            "delta": -0.009737827715355805,
+            "lower": -0.021722846441947566
+          }
+        },
+        {
+          "amplitudeExact": 0.2973782771535581,
+          "brier": 0.16090376139489215,
+          "directionBA": 0.5214457310983346,
+          "fixedLAST": 0.5495384241638999,
+          "fixedLASTJointExact": 0.1655430711610487,
+          "jointExact": 0.14082397003745317,
+          "jointLogloss": 2.1952494773519127,
+          "logGainVsFactor": -0.016521514191156522,
+          "logLowerVsFactor": -0.025717582896993052,
+          "name": "JOINT-ROLL720",
+          "rawDirectionBA": 0.5263111722946527,
+          "vsFactor": {
+            "D": 77,
+            "R": 56,
+            "delta": -0.015730337078651686,
+            "lower": -0.02846441947565543
+          }
+        }
+      ],
+      "window": "2019AugSep"
+    },
+    {
+      "n": 1335,
+      "scores": [
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15897425837507595,
+          "directionBA": 0.4911399026545494,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16853932584269662,
+          "jointExact": 0.15580524344569288,
+          "jointLogloss": 2.151022657936614,
+          "name": "FACT-FROZEN",
+          "rawDirectionBA": 0.4794027712920723
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15897425837507595,
+          "directionBA": 0.4911399026545494,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16853932584269662,
+          "jointExact": 0.15730337078651685,
+          "jointLogloss": 2.1509585603042587,
+          "logGainVsFactor": 0.00006409763235498709,
+          "logLowerVsFactor": -0.0003333181433540211,
+          "name": "SHR25-FROZEN",
+          "rawDirectionBA": 0.4794027712920723,
+          "vsFactor": {
+            "D": 65,
+            "R": 67,
+            "delta": 0.00149812734082397,
+            "lower": -0.011235955056179775
+          }
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15897425837507595,
+          "directionBA": 0.4911399026545494,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16853932584269662,
+          "jointExact": 0.14606741573033707,
+          "jointLogloss": 2.150993543118315,
+          "logGainVsFactor": 0.00002911481829891273,
+          "logLowerVsFactor": -0.0007636286636541472,
+          "name": "SHR50-FROZEN",
+          "rawDirectionBA": 0.4794027712920723,
+          "vsFactor": {
+            "D": 93,
+            "R": 80,
+            "delta": -0.009737827715355805,
+            "lower": -0.024719101123595506
+          }
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15897425837507595,
+          "directionBA": 0.4911399026545494,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16853932584269662,
+          "jointExact": 0.14606741573033707,
+          "jointLogloss": 2.1513619990937887,
+          "logGainVsFactor": -0.0003393411571749827,
+          "logLowerVsFactor": -0.0019242347675600638,
+          "name": "JOINT-FROZEN",
+          "rawDirectionBA": 0.4794027712920723,
+          "vsFactor": {
+            "D": 93,
+            "R": 80,
+            "delta": -0.009737827715355805,
+            "lower": -0.024719101123595506
+          }
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15843064633267498,
+          "directionBA": 0.4803311002550379,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16853932584269662,
+          "jointExact": 0.15730337078651685,
+          "jointLogloss": 2.1476066584385314,
+          "name": "FACT-ONLINE",
+          "rawDirectionBA": 0.4962530083695535
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15843064633267498,
+          "directionBA": 0.4803311002550379,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16853932584269662,
+          "jointExact": 0.15655430711610488,
+          "jointLogloss": 2.1476034136784827,
+          "logGainVsFactor": 0.0000032447600487436256,
+          "logLowerVsFactor": -0.0003844145029649593,
+          "name": "SHR25-ONLINE",
+          "rawDirectionBA": 0.4962530083695535,
+          "vsFactor": {
+            "D": 1,
+            "R": 0,
+            "delta": -0.000749063670411985,
+            "lower": -0.0022471910112359553
+          }
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15843064633267498,
+          "directionBA": 0.4803311002550379,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16853932584269662,
+          "jointExact": 0.1550561797752809,
+          "jointLogloss": 2.147686740457338,
+          "logGainVsFactor": -0.00008008201880573462,
+          "logLowerVsFactor": -0.0008616934457420077,
+          "name": "SHR50-ONLINE",
+          "rawDirectionBA": 0.4962530083695535,
+          "vsFactor": {
+            "D": 3,
+            "R": 0,
+            "delta": -0.0022471910112359553,
+            "lower": -0.0044943820224719105
+          }
+        },
+        {
+          "amplitudeExact": 0.3161048689138577,
+          "brier": 0.15843064633267498,
+          "directionBA": 0.4803311002550379,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16853932584269662,
+          "jointExact": 0.14681647940074907,
+          "jointLogloss": 2.1481146486473657,
+          "logGainVsFactor": -0.0005079902088340027,
+          "logLowerVsFactor": -0.0020719417423091086,
+          "name": "JOINT-ONLINE",
+          "rawDirectionBA": 0.4962530083695535,
+          "vsFactor": {
+            "D": 27,
+            "R": 13,
+            "delta": -0.010486891385767791,
+            "lower": -0.017977528089887642
+          }
+        },
+        {
+          "amplitudeExact": 0.2853932584269663,
+          "brier": 0.1574312505539275,
+          "directionBA": 0.49885726858004953,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16404494382022472,
+          "jointExact": 0.14382022471910114,
+          "jointLogloss": 2.1482334987368583,
+          "name": "FACT-ROLL720",
+          "rawDirectionBA": 0.4953572326592191
+        },
+        {
+          "amplitudeExact": 0.2853932584269663,
+          "brier": 0.1574312505539275,
+          "directionBA": 0.49885726858004953,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.1647940074906367,
+          "jointExact": 0.13258426966292136,
+          "jointLogloss": 2.149345526527841,
+          "logGainVsFactor": -0.0011120277909828634,
+          "logLowerVsFactor": -0.002443734417783249,
+          "name": "SHR25-ROLL720",
+          "rawDirectionBA": 0.4953572326592191,
+          "vsFactor": {
+            "D": 55,
+            "R": 40,
+            "delta": -0.011235955056179775,
+            "lower": -0.02397003745318352
+          }
+        },
+        {
+          "amplitudeExact": 0.2861423220973783,
+          "brier": 0.1574312505539275,
+          "directionBA": 0.49885726858004953,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.1647940074906367,
+          "jointExact": 0.13782771535580524,
+          "jointLogloss": 2.1515522828061378,
+          "logGainVsFactor": -0.0033187840692796666,
+          "logLowerVsFactor": -0.00596041423566992,
+          "name": "SHR50-ROLL720",
+          "rawDirectionBA": 0.4953572326592191,
+          "vsFactor": {
+            "D": 73,
+            "R": 65,
+            "delta": -0.00599250936329588,
+            "lower": -0.020973782771535582
+          }
+        },
+        {
+          "amplitudeExact": 0.2853932584269663,
+          "brier": 0.1574312505539275,
+          "directionBA": 0.49885726858004953,
+          "fixedLAST": 0.5701937928804914,
+          "fixedLASTJointExact": 0.16404494382022472,
+          "jointExact": 0.13333333333333333,
+          "jointLogloss": 2.159993107609115,
+          "logGainVsFactor": -0.011759608872256879,
+          "logLowerVsFactor": -0.017600312284793584,
+          "name": "JOINT-ROLL720",
+          "rawDirectionBA": 0.4953572326592191,
+          "vsFactor": {
+            "D": 100,
+            "R": 86,
+            "delta": -0.010486891385767791,
+            "lower": -0.027715355805243445
+          }
+        }
+      ],
+      "window": "2019NovDec"
+    }
+  ]
+}
