@@ -6654,3 +6654,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Multi-actifs : concordances de mots ordonnés
 
 - [64 évaluations/rejeux](../results/experiments/20261231_world_relation_order_match/REPORT.md),16/16 parent,48 autres. BTC JOINT55,487 vsLAST57,362 COUNT57,365,b−4,757/−4,623 ; BAG54,481 vs retard49,527,b+1,421 mais−5,771 LAST. REVERSE exact LAST. LTC JOINT54,436 vsLAST53,245 mais−2,352. 0/48 b posLAST,2 COUNT,0 conjoint,3/24 pos retard,24 alias,0 BA≥60,1 oracle. **846 lots,104 287 évaluations/rejeux (267 H1,579 autres),6 901 historiques relus,1 473 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 245
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_245.md) : facteur d'échelle ridge .60364→.49012 à info identique, taux répétition97,92% vs contenu50%, vitesse trop stricte46 faux silencieux, édition atomique2000 états fictifs, phases et rotation alias, cycle quantifié. **846 lots,104 287 évaluations/rejeux (267 H1,579 autres),6 921 historiques relus,1 453 restant.** Réserve fermée, aucun nouveau backtest.
