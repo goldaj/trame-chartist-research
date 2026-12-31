@@ -1,0 +1,32 @@
+# Lot 254 — lecture de 20 rapports historiques
+
+Positions 5061–5080 de la file figée; textes intégralement lus, octets et SHA Git blob vérifiés 20/20. Aucun nouveau backtest.
+
+| Position et rapport | SHA | Observation |
+|---|---|---|
+| 5061 [20261215_h1_recurrence_crossday_sign](../../../results/experiments/20261215_h1_recurrence_crossday_sign/REPORT.md) | `ab71c9452ecc95bf5ae59b127746463f564f16fd` | Récurrence même phase 55,158 contre55,308 CUT; 138R164D, rotation partout dans tokens mais224 décisions seulement. |
+| 5062 [20261215_h1_recurrence_neighbor_decoder](../../../results/experiments/20261215_h1_recurrence_neighbor_decoder/REPORT.md) | `6c699e637142c822f609507e64443fc71d5b1e93` | 24 origines, non journées, 3227 changements vs302 ridge; baisse1,07pp CUT et .92 ridge, Brier dégrade. |
+| 5063 [20261215_h1_relative_funding_clock](../../../results/experiments/20261215_h1_relative_funding_clock/REPORT.md) | `182c270589beecd603b5c5c257c2537e2c993ac2` | Funding relatif ETH/BTC 540/549 éditions réelles; retards témoins comparables et pas de gains CUT. |
+| 5064 [20261215_h1_relative_range_geometry](../../../results/experiments/20261215_h1_relative_range_geometry/REPORT.md) | `d8e6e456f992df0296ca0f0e1224ba0d6c490e4d` | Mèches normalisées par ouverture propre ; 71R89D puis102R105D, pas d'avantage sur retards. |
+| 5065 [20261215_h1_reversal_run_age](../../../results/experiments/20261215_h1_reversal_run_age/REPORT.md) | `a2e366f3f7936b2f76e07aa7ef218956f9ca8c76` | Inclure mouvement pivot améliore propriété de subdivision; 97R108D puis98R166D, négatif2021. |
+| 5066 [20261215_h1_revisit_neural_capacity](../../../results/experiments/20261215_h1_revisit_neural_capacity/REPORT.md) | `e47206df6d235ca4180aa96b029b1ba618ea24d4` | Réseaux 4/24 unités,30/180 pas: tous récents IC négatifs vs CUT; capacité seule non suffisante. |
+| 5067 [20261215_h1_revisit_run_clock](../../../results/experiments/20261215_h1_revisit_run_clock/REPORT.md) | `8fdfe27c4cef96873bad0f6595060e6e117db710` | Récence de retour et séjour : 856 décisions, −.42pp récent; rotation non distinguée. |
+| 5068 [20261215_h1_run_constraint_gate](../../../results/experiments/20261215_h1_run_constraint_gate/REPORT.md) | `802db71ad20259716a7cf406f1934c494c2fbee1` | Contraintes de mot enfreintes après émission 249/763,314/854; reconnaître mot passé ≠ prédiction. |
+| 5069 [20261215_h1_run_return_observability](../../../results/experiments/20261215_h1_run_return_observability/REPORT.md) | `06a76db60ca097abb0b157b88364a2d49fa32efe` | Retour interpolé et proximité M5 divergent : 3886/4554 seulement continu, 138/87 seulement bande; sous CUT. |
+| 5070 [20261215_h1_signed_amplitude_cancellation](../../../results/experiments/20261215_h1_signed_amplitude_cancellation/REPORT.md) | `24de8af5bcea865854a9cd76fe3497e3bdc1859b` | Orienter amplitude par CUT = renommage lorsque sens déjà conditionné; aucune cellule qualifiée; aucun flip. |
+| 5071 [20261215_h1_signed_energy_clusters](../../../results/experiments/20261215_h1_signed_energy_clusters/REPORT.md) | `4d4d8fa6114c9cb9859870d836a97613beb87c24` | Chocs regroupés par signe : +.002pp 2020, moins bon2021 et rendement seul supérieur; pas de valeur prédictive. |
+| 5072 [20261215_h1_signed_haar_tree](../../../results/experiments/20261215_h1_signed_haar_tree/REPORT.md) | `da8818776764a3046677c328f5816e60076fdb7e` | Rotation6h change coefficients partout, zéro décision; max proba .000131, contrôle non informatif au seuil. |
+| 5073 [20261215_h1_signed_quantile_transfer](../../../results/experiments/20261215_h1_signed_quantile_transfer/REPORT.md) | `460e167a3d7f69c24ea0ad0f99d1d2bfd07cdb6e` | 5 symboles signés vs globaux −.007pp,9 +.012, les deux IC contiennent zéro; transfert J1 vers H1 échoue. |
+| 5074 [20261215_h1_signed_run_normal_form](../../../results/experiments/20261215_h1_signed_run_normal_form/REPORT.md) | `9852f36449a6409665cad6bcad7a909c026df654` | Réduction des runs préserve masses, rotation aussi bonne ; 179R206D puis154R215D. |
+| 5075 [20261215_h1_signed_tail_attribution](../../../results/experiments/20261215_h1_signed_tail_attribution/REPORT.md) | `2f3e42378e4659fcafe58b63a9870b0693f82c44` | Noyau/queue opposés 52.998/54.835%; somme algébrique dérive nette; attribution signe négative vs CUT. |
+| 5076 [20261215_h1_signed_ternary_circulation](../../../results/experiments/20261215_h1_signed_ternary_circulation/REPORT.md) | `9bd4bef8a19e4bf21fe39c81a3df91dcb53e5c32` | Circulations ternaires signées moins bonnes que CUT; 112R130D/103R140D, absolu témoin meilleur. |
+| 5077 [20261215_h1_signed_volume_displacement](../../../results/experiments/20261215_h1_signed_volume_displacement/REPORT.md) | `835561079bd102b5d89044a4da6f8a1beb20adfb` | Volume calé donne Brier −.00048/−.00009 mais direction sous CUT et ordre inversé; ne prouve pas flux agressif. |
+| 5078 [20261215_h1_silver_gold_dated_ratio](../../../results/experiments/20261215_h1_silver_gold_dated_ratio/REPORT.md) | `1052f70056c147b0ee39483126d4332ff4e514fe` | SLV NAV et GLD clôture non simultanés ;253/252 séances malgré 8759h; ratio vs CUT négatif récent. |
+| 5079 [20261215_h1_stack_queue_market](../../../results/experiments/20261215_h1_stack_queue_market/REPORT.md) | `565dbfc71de70dfd22adeb9ccf4de3239d46728b` | Pile+file reconstruction complémentaire mais fusion change53 décisions vs tri; −.063pp CUT, Brier gain minime. |
+| 5080 [20261215_h1_tips_curve_word](../../../results/experiments/20261215_h1_tips_curve_word/REPORT.md) | `6a90cec9341ff42b8185bdc5ed85f147a67d4e29` | TIPS 251/252 éditions et garde7j, pas mesure réception; −.41/−.37pp vs CUT, permutation devant. |
+
+## Patterns vérifiables
+
+- La diversité des décisions n'est pas leur qualité : les voisins analogues changent 3 227 décisions contre 302 pour ridge, mais font moins bien et dégradent le Brier. L'augmentation de capacité des réseaux testés ne corrige pas ce déficit.
+- Contrôler réellement la représentation : orientation par CUT peut n'être qu'un renommage, rotation des contrastes change toutes les valeurs sans changer une décision, reconstruction pile/file d'un motif passé ne prouve pas la valeur H+1. Tester observabilité et classe des corrections avant capacité.
+- Le vrai retour observé ne se confond pas avec interpolation ; les contraintes violées après émission doivent rester des erreurs. Les séries exogènes répétées ne créent pas de nouvelles éditions indépendantes. Aucun gain directionnel robuste dans ce lot.

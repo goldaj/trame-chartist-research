@@ -6790,3 +6790,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 253
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_253.md) : **ancien feedback H1 exact +3,08/+0,83pp contre gel ; 3 amplitudes comptées +.63/+1,15pp fréquence roulante, ordre dégrade ; retard entrée +3,08→+.49pp**, direction sous CUT ou fixe. Témoin cellule de réception inverse CUT, exclu oracle. **867 lots,107 731 évaluations/rejeux (274 H1,593 autres),7 081 historiques relus,1 293 restant.** Réserve fermée, aucun nouveau backtest.
+
+
+### 31 décembre 2026 · Inventaire historique 254
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_254.md) : voisins 3 227 changements vs302 ridge mais −1,07pp CUT, plus de capacité réseau sans gain. Rotation change coefficients sans décision, orientation CUT simple renommage; contraintes post-émission et retours interpolés distincts. **867 lots,107 731 évaluations/rejeux (274 H1,593 autres),7 101 historiques relus,1 273 restant.** Réserve fermée, aucun nouveau backtest.
