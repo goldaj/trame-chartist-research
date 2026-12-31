@@ -6554,3 +6554,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Multi-actifs : rang de trajectoire relatif
 
 - [64 évaluations/rejeux](../results/experiments/20261231_world_ordinal_path_concordance/REPORT.md),16/16 parents exacts,48 autres. BTC TAIL récent56,492 vsLAST57,362 COUNT57,365 LAG54,438,48R52D,b−3,040/−3,698/+.027,438/731 support cap57,362. ETH TAIL récent alias LAST mais b+4,076 vs retard.0/48 b positive LAST,2 COUNT alias ETH2019,0 conjoint,4/24 vs retard,10 alias,0 ≥60.16SHA,1225 géom,6561 mots,188 préfixes,deux reprises. **834 lots,103 715 évaluations/rejeux (264 H1,570 autres),6 681 historiques relus,1 693 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 234
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_234.md) : certificat conjoint10pb9/50 vs28 isolés ; H4/H12 corrélés63,2/78,5 sans gain ; NFCI cap60,691 vs61,181/61,336 placebo ; vote demi-journée signes égaux sur support commun ; certificat/marge587→285 activations sans changer direction. **834 lots,103 715 évaluations/rejeux (264 H1,570 autres),6 701 historiques relus,1 673 restant.** Aucun nouveau backtest, réserve fermée.
