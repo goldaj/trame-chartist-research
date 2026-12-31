@@ -6360,3 +6360,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Profondeur du prix dans les intervalles historiques H1
 
 - [160 évaluations/rejeux](../results/experiments/20261231_h1_price_depth/REPORT.md),148/148 agrégats parent exacts,12 nouveaux,16 SHA/1024 fixtures/456–691–609 distinctions/364 préfixes/deux reprises. DEPTH-RANGE55,326→57,288 vsLAST54,954/57,019 COUNT55,268/57,022,14R cl0 et8/10D cl1,b−.065/−.218 LAST,−.507/−.230 COUNT ; décalé exact LAST. Cap double56,237/57,916 (1335/1335). Corps exact LAST ; différence sans transport.8/12 alias,0 b posLAST ou COUNT,0 BA/cap≥60. **802 lots,98 583 évaluations/rejeux (256 H1,546 autres),6 401 historiques relus,1 973 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Alignement flexible des demi-mots J1
+
+- [468 évaluations/rejeux](../results/experiments/20261231_gram_d1_half_lcs/REPORT.md),432/432 agrégats parent exacts,36 nouveaux,6561 mots/1776–1776–3828 distinctions,3792 alignements non triviaux,116 préfixes/deux reprises. EXCESS2015 53,850 vs LAST44,059 perm48,628 b+5,521/+.264 mais COUNT55,274 b−7,301. Récent50,765 vsLAST57,362 COUNT52,992 perm51,800,180R229D,b−11,133/−5,380/−4,517. Tous caps récents = LAST. Max54,699 cap58,563 placebo2018.7/36 b posLAST,1 COUNT,0 conjointes,2 alias,0 BA/cap≥60. **803 lots,99 051 évaluations/rejeux (256 H1,547 autres),6 401 historiques relus,1 973 restant.** Réserve fermée.
