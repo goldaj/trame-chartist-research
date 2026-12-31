@@ -6820,3 +6820,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : mélange adaptatif amplitude
 
 - [48 scores](../results/experiments/20261231_d1_amplitude_adaptive_mixture/REPORT.md),24/24 parents,24 nouveaux. 19/24 bornes positives Brier vs CTX,2/24 FREQ (2016),0 les deux ; HEDGE 3/12 vs MIX. Récent90 FREQ .186916,MIX .188022,HEDGE .187114,b+.000253 MIX/−.000742 FREQ. Conjoint MIX15,048 vs FREQ13,817 et HEDGE14,227 sans borne. Direction fixe. **871 lots,107 891 évaluations/rejeux (275 H1,596 autres),7 121 historiques relus,1 253 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Multi-actifs : contexte des pairs amplitude exponentielle
+
+- [64 scores](../results/experiments/20261231_world_amplitude_peer_decay/REPORT.md),32/32 parents,32 nouveaux,16 SHA,188 préfixes. 0/48 bornes Brier vs FREQ,0/32 PEER/LAG vs LOCAL. BTC récent90 FREQ .192786/16,963% conjoint vs PEER .196141/18,741 sans borne exact, LAG .198547/17,510 ; XRP FREQ meilleur Brier. Direction fixe. **872 lots,107 955 évaluations/rejeux (275 H1,597 autres),7 121 historiques relus,1 253 restant.** Réserve fermée.
