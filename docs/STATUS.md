@@ -6478,3 +6478,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Retour causal H1, profondeur du prix
 
 - [80 évaluations/rejeux](../results/experiments/20261231_h1_depth_prequential_isolation/REPORT.md),16/16 parent,64 autres politiques,0 alphabet. DEPTH-RANGE récent57,288→57,288→57,377,6R5D,b−.277 feedback,−.336 LAST,−.283 COUNT ; seul b pos feedback 1/32 contrôle LAG-BODY ROLL720 (55,202→56,893,b+.522),0/12 réelle. 12 alias,10 gains ponctuels,0 conjointes/≥60. 16 SHA,1024 fixtures/364 parités préfixées,2 reprises. **821 lots,102 667 évaluations/rejeux (261 H1,560 autres),6 561 historiques relus,1 813 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 228
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_228.md) : WEI âge égal,45/80 inversions si maturités mélangées,85 révisions de même samedi ; XAU extension H1 surtout effet TRAIN (+.813pp simple), J1 −7.709pp ; VXHYG recalcul post-arrêt, VXTLT calendriers et WTI éditions en lot. **821 lots,102 667 évaluations/rejeux (261 H1,560 autres),6 581 historiques relus,1 793 restant.** Aucun nouveau backtest, réserve fermée.
