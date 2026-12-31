@@ -6815,3 +6815,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 255
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_255.md) : oracle couverture fraîche TIPS55,273%, BoE56,799% ; ancien préquentiel 6 stratégies H1 frontière+.126pp cumul sous CUT, J1 tronc−2,58pp. Multinomial quatre tokens H1 mouvement32,93→33,56%, IC+.07/+1,22 surtout2021 ; pas gain directionnel ni comparaison directe au nouvel alphabet. **870 lots,107 843 évaluations/rejeux (275 H1,595 autres),7 121 historiques relus,1 253 restant.** Réserve fermée, aucun nouveau backtest.
+
+
+### 31 décembre 2026 · J+1 : mélange adaptatif amplitude
+
+- [48 scores](../results/experiments/20261231_d1_amplitude_adaptive_mixture/REPORT.md),24/24 parents,24 nouveaux. 19/24 bornes positives Brier vs CTX,2/24 FREQ (2016),0 les deux ; HEDGE 3/12 vs MIX. Récent90 FREQ .186916,MIX .188022,HEDGE .187114,b+.000253 MIX/−.000742 FREQ. Conjoint MIX15,048 vs FREQ13,817 et HEDGE14,227 sans borne. Direction fixe. **871 lots,107 891 évaluations/rejeux (275 H1,596 autres),7 121 historiques relus,1 253 restant.** Réserve fermée.
