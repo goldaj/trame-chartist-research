@@ -6642,3 +6642,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · GRAM : ordre des relations à couverture égale
 
 - [54 évaluations/rejeux](../results/experiments/20261231_gram_relation_order_ablation/REPORT.md),18/18 témoins exacts,36 autres. JOINT récent49,907 vsBAG49,521,b−2,089,70R64D. Support commun515/731 et repli identique : JOINT54,356 vsBAG52,619,58R43D,b−.443, sousLAST57,362 ; 0/6 borne ordre>0. REV exact JOINT. 5/36 b pos LAST,0 COUNT,0 conjoint,0 BA≥60. **845 lots,104 223 évaluations/rejeux (267 H1,578 autres),6 881 historiques relus,1 493 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 244
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_244.md) : pondération classe72/361 décisions opposées seuil brut, réinsertion prior ; FIFO810/4374 confirmations mal liées, 2490 trajectoires différentes malgré50% agrégé ; rétractions seuil11184/15625, budget connu et horizon causal, hystérésis ne certifie pas date, 3288 rotations alias4 champs. **845 lots,104 223 évaluations/rejeux (267 H1,578 autres),6 901 historiques relus,1 473 restant.** Réserve fermée, aucun nouveau backtest.
