@@ -6835,3 +6835,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : mélange adaptatif amplitude
 
 - [16 scores](../results/experiments/20261231_h1_amplitude_adaptive_mixture/REPORT.md),8/8 parents,8 nouveaux. 8/8 mélanges Brier positifs vs FREQ,0/8 vs CTX,0/4 HEDGE vs MIX. Récent2160 MIX .155278 vs FREQ .159267 (−2,50%,b+.002312),CTX .156080 (b−.000777), conjoint17,603% vs17,079/16,629 sans borne exact. Direction fixe. **873 lots,107 971 évaluations/rejeux (276 H1,597 autres),7 141 historiques relus,1 233 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 257
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_257.md) : **J1 8 désaccords 60,075% en 2020 (borne57,07)→52,13%2021**, 27R14D→6R19D. ETH retardé60,549% (borne57,804) non transporté. Décomposition paire oracle60,455→budget27 57,725→quota57,120→causal55,398. Audit labels accords nécessaire. **873 lots,107 971 évaluations/rejeux (276 H1,597 autres),7 161 historiques relus,1 213 restant.** Réserve fermée, aucun nouveau backtest.
