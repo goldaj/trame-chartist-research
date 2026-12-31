@@ -6474,3 +6474,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Retour causal GRAM et nul apparié
 
 - [240 évaluations/rejeux](../results/experiments/20261231_gram_barrier_prequential_isolation/REPORT.md),48/48 parent exactes,192 autres politiques,0 alphabet. 16/96 bornes feedback positives,8/36 réelles ;0/36 conjointes LAST/COUNT,1/36 contre nul. SURVIVORS-ROLL365 récent47,954→55,131,b+2,684 gel mais−2,998 LAST/−.787 nul. EXCESS récent49,603→53,623,b+1,373 ; nul48,251→52,964,b+2,087, réel b−.912 nul et−6,194 LAST. 0 ≥60. 6561 fixtures/116 préfixes+96 égalités/labels/préfixes,deux reprises. **820 lots,102 587 évaluations/rejeux (260 H1,560 autres),6 561 historiques relus,1 813 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Retour causal H1, profondeur du prix
+
+- [80 évaluations/rejeux](../results/experiments/20261231_h1_depth_prequential_isolation/REPORT.md),16/16 parent,64 autres politiques,0 alphabet. DEPTH-RANGE récent57,288→57,288→57,377,6R5D,b−.277 feedback,−.336 LAST,−.283 COUNT ; seul b pos feedback 1/32 contrôle LAG-BODY ROLL720 (55,202→56,893,b+.522),0/12 réelle. 12 alias,10 gains ponctuels,0 conjointes/≥60. 16 SHA,1024 fixtures/364 parités préfixées,2 reprises. **821 lots,102 667 évaluations/rejeux (261 H1,560 autres),6 561 historiques relus,1 813 restant.** Réserve fermée.
