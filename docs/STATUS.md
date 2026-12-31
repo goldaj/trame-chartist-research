@@ -6658,3 +6658,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 245
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_245.md) : facteur d'échelle ridge .60364→.49012 à info identique, taux répétition97,92% vs contenu50%, vitesse trop stricte46 faux silencieux, édition atomique2000 états fictifs, phases et rotation alias, cycle quantifié. **846 lots,104 287 évaluations/rejeux (267 H1,579 autres),6 921 historiques relus,1 453 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · J+1 : contrôle unités du décodeur
+
+- [66 évaluations/rejeux](../results/experiments/20261231_d1_decoder_scale_control/REPORT.md),36/36 témoins exacts,30 autres. 12/12 SMALL=LAST ; récent RAW54,408→57,362 par multiplication .01 (119R99D,b−.240 vsRAW,0 gain vsLAST), 2018 46,118→55,632 b+5,022 mais aliasLAST. STD/STD-SMALL probabilités égales à 1e−10 et décisions exactes, récent54,408. 0/30 b pos LAST,4 COUNT,0 conjoint,12 alias,0 BA≥60. **847 lots,104 353 évaluations/rejeux (267 H1,580 autres),6 921 historiques relus,1 453 restant.** Réserve fermée.
