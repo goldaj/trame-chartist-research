@@ -1,0 +1,5 @@
+# H+1 · Transfert de la part de run terminal
+
+[Protocole](PROTOCOL.md) fixé à `cefe4af54e4411fb89eac7da2381909718228c4d`; [code](check.py), [agrégats](metrics.json). 8/8 témoins parent exacts, 8 nouveaux scores,16 SHA,225 géométries,6561 mots dont3784 différences de masse sous renversement,364 préfixes; deux exécutions 1,091/1,136s identiques SHA256 `b4b05f64e1ab6b6e16d4b193f536ba7505ec811358979928ca9d5b5cf22f7850`.
+
+Les quatre bras sont exactement LAST sur les deux fenêtres (54,954% et57,019%). Malgré 553/515 codes de masse différents vs renversé, 785/752 de longueur, **zéro décision changée**. Plafond double de masse et longueur réelles exactement LAST sur les deux périodes ; seul témoin inversé masse atteint 57,603% de plafond récent, tout de même inférieur à60. 0/8 borne positive LAST, COUNT ou témoin apparié, 8/8 alias, 0 BA ou plafond≥60. Le faible gain récent du bras masse J+1 (57,797%, non robuste vs LAST) ne se transfère pas ici. Aucun intérêt démontré à retuner cette famille. Réserve fermée.

@@ -6682,3 +6682,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · GRAM : part de run terminal
 
 - [78 évaluations/rejeux](../results/experiments/20261231_gram_terminal_run_share/REPORT.md),54/54 parent,24 autres. Masse récente57,797 vsLAST57,362 COUNT52,992 inversion52,009,19Rcl1/13Dcl0,b−.729/+1,606/+2,697; plafond double57,797,2019 50,406. Longueur53,191. 3/24 posLAST,3 COUNT,1 conjoint (inversé),1/12 réels pos inversion,0 BA≥60. **850 lots,104 559 évaluations/rejeux (268 H1,582 autres),6 961 historiques relus,1 413 restant.** Réserve fermée.
+
+### 31 décembre 2026 · H+1 : part de run terminal
+
+- [16 évaluations/rejeux](../results/experiments/20261231_h1_terminal_run_share/REPORT.md),8/8 parent,8 autres. 8/8 aliasLAST (54,954/57,019),553/515 codes masse et785/752 longueur changés contre inversion mais zéro décision. Plafond réel double exactement LAST, témoin inversion max57,603. 0/8 b pos LAST,COUNT ou inversion,0 BA/plafond≥60. **851 lots,104 575 évaluations/rejeux (269 H1,582 autres),6 961 historiques relus,1 413 restant.** Réserve fermée.
