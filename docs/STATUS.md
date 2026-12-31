@@ -6765,3 +6765,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : transfert de la direction ancrée
 
 - [18 scores](../results/experiments/20261231_h1_direction_anchored_amplitude/REPORT.md),16SHA,364 préfixes,0/12 gain exact ni amplitude en borne. Six CONDITION inférieurs MARGINAL ; récent ONLINE16,854→16,330,b−2,097 ; roulant16,554→16,030 inverse17,528,b−.674. Direction LAST inchangée. **863 lots,107 555 évaluations/rejeux (273 H1,590 autres),7 061 historiques relus,1 313 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · H+1 : mémoire exponentielle de l'amplitude
+
+- [16 scores](../results/experiments/20261231_h1_amplitude_decay_memory/REPORT.md),4/4 parité parent,8/8 gains Brier positifs face au roulant même N. FREQ720 .163471→.162137/.161132→.159073 ; CTX720 .160898→.159250/.157339→.155226, −1,02/−1,34%, mais conjoint récent16,554→16,330. Direction fixe. **864 lots,107 571 évaluations/rejeux (274 H1,590 autres),7 061 historiques relus,1 313 restant.** Réserve fermée, gain amplitude descriptif.
