@@ -6530,3 +6530,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · WORLD : mélange probabiliste équilibré de quatre experts
 
 - [120 évaluations/rejeux](../results/experiments/20261231_world_balanced_probability_mixture/REPORT.md),96/96 parents exacts,24 politiques nouvelles,0 alphabet. BTC récent uniforme/eta2 58,361 vs LAST57,362 COUNT58,637/étendu59,011,14 flips10R4D,b+.222 LAST/−1,344 COUNT ; 2019 49,974. Brier .245380 vs.245653/.244949,0/24 bornes positives Brier LAST ou COUNT,0 logloss LAST,3 COUNT LTC2019. 3/24 bornes BA LAST toutes BTC récent,0 COUNT,0 ≥60. Poids eta8 proches 25%.16 SHA,175 géométries,6561 mots,188 préfixes et60 contrôles mélange,2 reprises. **830 lots,103 445 évaluations/rejeux (263 H1,567 autres),6 641 historiques relus,1 733 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 232
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_232.md) : 98,03 % ordres extrema certifiés sans gain, premier seuil futur associé28,4/55/77,6 mais prédiction auxiliaire échoue ; funding router aucun fit6R19D, cap58,29 ; G19 cap63,75 contre placebo64,11,21/70 réétiquetés par révision. **830 lots,103 445 évaluations/rejeux (263 H1,567 autres),6 661 historiques relus,1 713 restant.** Aucun nouveau backtest, réserve fermée.
