@@ -6780,3 +6780,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : mémoire exponentielle amplitude
 
 - [48 scores](../results/experiments/20261231_d1_amplitude_decay_memory/REPORT.md),12/12 parité roulant30,116 préfixes,21/24 gains Brier ponctuels,13 positifs en borne, FREQ/CTX90 chacun5/6. Récent FREQ90 .188558→.186916,b+.000435,conjoint12,722→13,817 ; FREQ30 Brier quasi égal mais exact14,364→15,185. Direction LAST fixe. **866 lots,107 683 évaluations/rejeux (274 H1,592 autres),7 061 historiques relus,1 313 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Grammaire : quartile amplitude avec mémoire exponentielle
+
+- [48 scores](../results/experiments/20261231_gram_amplitude_last_quartile_decay/REPORT.md),24/24 parents,24 nouveaux ;0/36 contexte b positif fréquence,0/24 quartile vs CTX. Récent90 FREQ .186916,CTX .191115,LASTQ .189872,LAG .191967 ; exact LASTQ15,048 vsFREQ13,817 mais Brier b−.006432. Direction fixe. **867 lots,107 731 évaluations/rejeux (274 H1,593 autres),7 061 historiques relus,1 313 restant.** Réserve fermée.
