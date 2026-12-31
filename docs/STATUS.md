@@ -6865,3 +6865,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 260
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_260.md) : **GLD budget187 couvre164 corrections, oracle75,107% inchangé, causal90R97D ; fit époque ancienne +4,54pp à taille1005 égale.** Filtre âge60j efface gain BTC2020 sans restaurer2021 ; 5/7 Brier meilleur deux plis, 0/7 borne BA positive deux. XAU synchrone100% fuite. **875 lots,108 091 évaluations/rejeux (276 H1,599 autres),7 221 historiques relus,1 153 restant.** Réserve fermée, aucun nouveau backtest.
+
+
+### 31 décembre 2026 · H+1 : transfert routeur pondéré J1
+
+- [16 scores](../results/experiments/20261231_h1_disagreement_weighted_bound/REPORT.md),4/4 parents,12 nouveaux dont9 alias LAST,16 SHA,364 préfixes,16 troncatures/mutations, deux replays CPU exacts. CAL6 désaccords même côté ; récent COUNT8 2 bascules1R1D, tous routeurs exact LAST57,019 ; ancien SIDE/GLOBAL/SHRINK55,111 vs COUNT8 55,268. 0/12 bornes positives contre les deux, aucun60. **876 lots,108 107 évaluations/rejeux (277 H1,599 autres),7 221 historiques relus,1 153 restant.** Réserve fermée.
