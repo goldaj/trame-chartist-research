@@ -6450,3 +6450,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Retour causal J1 à état initial identique
 
 - [120 évaluations/rejeux](../results/experiments/20261231_d1_prequential_same_initial_state/REPORT.md),72/72 parent exactes,48 nouveaux gels témoins,0 alphabet. **OPEN récent47,951→54,310 gel étendu→54,877 online**, +6,359pp initialisation puis+.567,b−.540. ROLL365 gel54,304→55,208,b−.896 ; CLOSE-ROLL2019 54,064→57,022,b−.273, puis récent53,103,b−1,360. 4/48 bornes positives online vs même gel (2017–18 seulement),21 gains ponctuels,9 alias,7/48 nouveaux gels positifs vs TRAIN. Max57,934,0 ≥60. **816 lots,101 993 évaluations/rejeux (259 H1,557 autres),6 521 historiques relus,1 853 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Retour causal H1 à état initial identique
+
+- [60 évaluations/rejeux](../results/experiments/20261231_h1_prequential_same_initial_state/REPORT.md),20/20 parent exactes,40 autres politiques évaluées,0 alphabet. **19/20 online = gel étendu**, COUNT8 récent57,022→56,870→56,946,1R0D feedback,b0, LAST57,019 ; 0/20 bornes positives feedback ou extension,0 ≥60. 16 SHA,364 préfixes,8 préfixes décisions/2 premiers labels,deux reprises. **817 lots,102 053 évaluations/rejeux (260 H1,557 autres),6 521 historiques relus,1 853 restant.** Réserve fermée.
