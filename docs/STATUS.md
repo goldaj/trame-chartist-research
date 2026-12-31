@@ -6870,3 +6870,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : transfert routeur pondéré J1
 
 - [16 scores](../results/experiments/20261231_h1_disagreement_weighted_bound/REPORT.md),4/4 parents,12 nouveaux dont9 alias LAST,16 SHA,364 préfixes,16 troncatures/mutations, deux replays CPU exacts. CAL6 désaccords même côté ; récent COUNT8 2 bascules1R1D, tous routeurs exact LAST57,019 ; ancien SIDE/GLOBAL/SHRINK55,111 vs COUNT8 55,268. 0/12 bornes positives contre les deux, aucun60. **876 lots,108 107 évaluations/rejeux (277 H1,599 autres),7 221 historiques relus,1 153 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 261
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_261.md) : **mémoire croissante H1 améliore token exact +0,90/+1,10pp vs gel ; oubli à poids égal non confirmé, sens fixe.** 7 sorties oracle80,54% vs vote54,91%, CUT55,31 ; porte 33 bascules et plafond55,43 ; calendrier a posteriori60,59 mais 123/128 rotations ≥60. Labels inter-places 3,90% divergent, même choix a posteriori plafond57,20. **876 lots,108 107 évaluations/rejeux (277 H1,599 autres),7 241 historiques relus,1 133 restant.** Réserve fermée, aucun nouveau backtest.
