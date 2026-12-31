@@ -6518,3 +6518,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 230
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_230.md) : ancre UTC+8 change479/1824 cibles, CFNAI 36 blocs et oracle7j proche placebo, CFTC TWIN conditionnel60,789 sans gain ajouté ; certificats précoces, excursions ordonnées, DTW, annulations et vote non transportés. **828 lots,103 305 évaluations/rejeux (262 H1,566 autres),6 621 historiques relus,1 753 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 231
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_231.md) : résumé BTC+ETH marginal gain vs BTC seul non TWIN ; retard ETH60,549 ponctuel ; couverture native complète sans transfert, marge1h non robuste ; 730/730 voisins changés sans gain, effacement extrema42/39 ordres mais4/0 décisions. **828 lots,103 305 évaluations/rejeux (262 H1,566 autres),6 641 historiques relus,1 733 restant.** Aucun nouveau backtest, réserve fermée.
