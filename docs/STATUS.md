@@ -6506,3 +6506,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J1 : mélange probabiliste des mémoires sur extrema
 
 - [150 évaluations/rejeux](../results/experiments/20261231_d1_extrema_memory_mixture/REPORT.md),60/60 parents,90 autres,0 alphabet. ORDER2019 .25 57,487,b+1,316 LAST/+1,259 COUNT ; Brier/logloss bornes positives vs deux témoins, 4 configurations toutes2019. Même règle récent54,993,b+2,388 expansion mais−4,769 LAST/−1,647 COUNT. 2/90 bornes positives vs deux mémoires (COUNT2015 et LOW2017),0 proper loss vs deux,0 ≥60. 116 préfixes,60 contrôles premier label et préfixes,deux reprises. **827 lots,103 257 évaluations/rejeux (262 H1,565 autres),6 581 historiques relus,1 793 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 229
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_229.md) : courbure réelle 415→57 oppositions certifiées, ZEC 4R0D devient5R5D, amplitude marginale et priors non transportés, ancre mobile188 mots/0 réparations, Brent éditions et forme vs calendrier. **827 lots,103 257 évaluations/rejeux (262 H1,565 autres),6 601 historiques relus,1 773 restant.** Aucun nouveau backtest, réserve fermée.
