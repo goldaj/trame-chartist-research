@@ -6606,3 +6606,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : dispersion des âges annulés
 
 - [48 évaluations/rejeux](../results/experiments/20261231_d1_cancel_age_dispersion/REPORT.md),12/12 témoins exacts,36 autres. 530/1106 mots soldés seconds moments distincts ; VAR-LIFO récent50,166 vsLAST57,362 COUNT52,992,380 décisions (35R144D cl0/137R64D cl1),b−11,174 pp LAST. GAP51,369 vsROT52,092,b−3,434,273 codes/176 décisions ; 0 gain conjoint et 0 BA≥60. 6561 fixtures,116 préfixes,deux reprises. **840 lots,104 009 évaluations/rejeux (265 H1,575 autres),6 821 historiques relus,1 553 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Ablation moyenne/variance des masses annulées
+
+- [Diagnostic](../research/glass_ceiling/20261231_cancel_age_dispersion_ablation/REPORT.md),48/48 agrégats parent exacts,12 comparaisons supplémentaires, aucune nouvelle tête. 0/12 bornes positives VAR vs MEAN,5 gains ponctuels,2 043 bascules. FIFO récent −1,686pp malgré244R234D (42/162 non-hausses,202/72 hausses), oracle union84,158% mais BA réelles50,789/52,475. 8/12 oracles≥60, non causaux. **840 lots,104 009 évaluations/rejeux,6 821 historiques relus,1 553 restant**, compteur inchangé (diagnostic). Réserve fermée.
