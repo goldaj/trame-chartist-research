@@ -1,0 +1,7 @@
+# Multi-actifs — largeur des erreurs passées des pairs
+
+[Protocole](PROTOCOL.md) 75b8a0a2e17203cf5bc390de25c8bdc8d5e16144. 64 évaluations, 16 SHA, 188 préfixes, 64 troncatures et perturbations de la réponse actuelle. LAST 8/8 parité parent. Deux rejeux identiques 0,573/0,574 s, SHA256 fb135c62cec323d7b0502d61bbffc973e1353910ee9e80330e0acc1354952904. Le signe et l'erreur résolue de la dernière bougie sont connus à l'origine; le classifieur LAST est ajusté sur TRAIN, les compteurs conditionnels sur CAL puis gelés ou actualisés après révélation. Bootstrap 1000 blocs 30 jours avec poids de classe de la fenêtre, bornes descriptives.
+
+**0/48** bras enrichis à borne positive vs CAL-LAST ou LAST TRAIN. 21/64 alias exact LAST (dont 16 témoins CAL-LAST). Aucun 60%. Le menu PEER/LAST possède pourtant 14/16 oracles rétrospectifs ≥60 ; ce n'est pas leur détectabilité.
+
+BTC 2020/21 : LAST 57,362%, OWN gelé 52,881, PEER 52,671 (83 réparations/118 dégradations, borne −7,553pp), LAG54,031. Après feedback périodique quotidien, OWN57,212 (0R/1D), PEER55,832 (46R/49D, borne −4,008pp), LAG55,631. Oracle du menu PEER/LAST descend 68,696→63,141 lorsque PEER est actualisé: moins de diversité d'erreurs, pas preuve de progrès. BTC 2019 PEER49,110 online contre LAST51,005. Meilleur gain ponctuel LTC 2019 PEER55,173 vsLAST53,709 (borne −2,410), ne se transporte pas. Aucune conclusion de rentabilité. Réserve fermée, [agrégats](metrics.json), données natives non redistribuées. Rejeu avec six racines Bitstamp épinglées du parent amplitude monde.
