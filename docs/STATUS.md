@@ -6875,3 +6875,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 261
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_261.md) : **mémoire croissante H1 améliore token exact +0,90/+1,10pp vs gel ; oubli à poids égal non confirmé, sens fixe.** 7 sorties oracle80,54% vs vote54,91%, CUT55,31 ; porte 33 bascules et plafond55,43 ; calendrier a posteriori60,59 mais 123/128 rotations ≥60. Labels inter-places 3,90% divergent, même choix a posteriori plafond57,20. **876 lots,108 107 évaluations/rejeux (277 H1,599 autres),7 241 historiques relus,1 133 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · Inventaire historique 262
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_262.md) : **quota quotidien de hausses CUT identique, oracle trio 68,68/65,46 %, besoin 140/271 paires parfaites sur 519/510 ; quatre familles oracle55,763 %, déficit au moins366 nouvelles erreurs.** Mémoire 8 désaccords augmente bascules mais non gain transférable ; petit gain Brier sans décision changée. Priorité capacité hors union et contrôle de propension avant routeur. **876 lots,108 107 évaluations/rejeux (277 H1,599 autres),7 261 historiques relus,1 113 restant.** Réserve fermée, aucun nouveau backtest.
