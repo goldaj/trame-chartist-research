@@ -6414,3 +6414,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Projection ordinale de la clôture précédente et pairs
 
 - [64 évaluations/rejeux](../results/experiments/20261231_world_prior_close_projection/REPORT.md),16/16 témoins BA exacts,48 nouvelles,16 SHA/175 géométries/6561 mots/188 préfixes/deux reprises. BTC ORIGIN-RANK 50,222→56,106 vsLAST51,005/57,362,41R59D récent,b−3,155/−3,718/−2,512 lag. OUTSIDE exact LAST BTC,14/365 puis15/731 codes distincts vs lag géométriquement valide, le témoin et réel ont mêmes décisions sur les quatre actifs. Fixture complémentaire 2608/6561 sans fit. 18 alias,0 b posLAST,2 COUNT alias ETH,0 conjointes ; cap max58,778. **811 lots,101 619 évaluations/rejeux (258 H1,553 autres),6 461 historiques relus,1 913 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 223
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_223.md). H.10 éditions groupées, H.15 exception et fériés, H.4.1 52 éditions 55/204 signes opposés sans erreur de rapprochement, M2 changement de cadence, provision/Main Street et lignes retirées non assimilables à des flux. Horloge de programmation ≠ réception, sources simultanées non indépendantes. Aucun nouveau backtest. **811 lots,101 619 évaluations/rejeux (258 H1,553 autres),6 481 historiques relus,1 893 restant.** Réserve fermée.
