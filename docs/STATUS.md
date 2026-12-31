@@ -6855,3 +6855,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : désaccord pondéré et marge conservatrice
 
 - [48 scores](../results/experiments/20261231_d1_disagreement_weighted_bound/REPORT.md),12/12 parents,36 nouveaux,116 préfixes,48 troncatures/mutations, deux replays V8. 2/36 bornes positives LAST et COUNT8, toutes 2019 (SIDE32 55,109; SHRINK32 54,610). Récent GLOBAL32 56,712 vs LAST57,362,30R34D,b−2,332pp ; BOUND32 et délai sans bascule en2018 et2020–21. Aucune atteinte60. **875 lots,108 091 évaluations/rejeux (276 H1,599 autres),7 181 historiques relus,1 193 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 259
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_259.md) : **oracle LZ97,75 %, 243/305 réparations partagées, histogramme35 uniques ; 84 triplets oracle>60 mais aucun vote bat TWIN. Quorum prix/volume limité59,902% même voix parfaite.** Cible minuit parfaite sur08h73,589%, axe PCA restitue interaction sans gain robuste. **875 lots,108 091 évaluations/rejeux (276 H1,599 autres),7 201 historiques relus,1 173 restant.** Réserve fermée, aucun nouveau backtest.
