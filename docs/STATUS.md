@@ -6722,3 +6722,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : token conjoint contre produit des marginales
 
 - [12 scores](../results/experiments/20261231_h1_joint_amplitude_direction/REPORT.md),6 paires marginales exactes à 1e−12 ; correction tolérance égalité seuil sans modification du token ni logloss. 6/6 JOINT exactitude inférieure FACT, récent online15,730→14,682%,13R27D,b−1,798; logloss2.147607→2.148115. Direction marginale BA≤52,145/49,886 vsLAST54,954/57,019. **857 lots,107 259 évaluations/rejeux (271 H1,586 autres),7 021 historiques relus,1 353 restant.** Réserve fermée ; correction numérique non comptée comme nouvelle stratégie.
+
+
+### 31 décembre 2026 · J+1 : dépendance jointe rétrécie
+
+- [72 scores](../results/experiments/20261231_d1_joint_token_shrinkage/REPORT.md),116 préfixes,54 paires à marginales égales ; 1/54 borne exacte positive,6/54 logloss,0 les deux. Récent roulant FACT11,902→SHR25/50 12,859→JOINT12,175 %, logloss2.355676→2.355782/2.367111/2.435501,BA48,537 identique, LAST57,362. **858 lots,107 331 évaluations/rejeux (271 H1,587 autres),7 021 historiques relus,1 353 restant.** Réserve fermée.
