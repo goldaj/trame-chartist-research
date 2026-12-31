@@ -6364,3 +6364,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Alignement flexible des demi-mots J1
 
 - [468 évaluations/rejeux](../results/experiments/20261231_gram_d1_half_lcs/REPORT.md),432/432 agrégats parent exacts,36 nouveaux,6561 mots/1776–1776–3828 distinctions,3792 alignements non triviaux,116 préfixes/deux reprises. EXCESS2015 53,850 vs LAST44,059 perm48,628 b+5,521/+.264 mais COUNT55,274 b−7,301. Récent50,765 vsLAST57,362 COUNT52,992 perm51,800,180R229D,b−11,133/−5,380/−4,517. Tous caps récents = LAST. Max54,699 cap58,563 placebo2018.7/36 b posLAST,1 COUNT,0 conjointes,2 alias,0 BA/cap≥60. **803 lots,99 051 évaluations/rejeux (256 H1,547 autres),6 401 historiques relus,1 973 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Dominance inter-actifs des excursions depuis O
+
+- [568 évaluations/rejeux](../results/experiments/20261231_world_open_excursion_dominance/REPORT.md),520/520 agrégats parent exacts,48 nouveaux,16 SHA/6561 fixtures/4170–3874–2922 distinctions/188 préfixes/deux reprises. BTC DIRECTION50,939→53,575 vsLAST51,005/57,362 COUNT51,651/57,365,72R100D récent,b−7,400/−7,597/−3,420 rot. ONE-SIDE54,168,69R cl1/79D cl0,b−5,689 LAST. EXPAND exact LAST 1096 origines, positif vs rotation seule car témoin se dégrade. Max57,362 alias, cap59,193 XRP placebo joué50,271.2 alias,0/48 b positive LAST ou COUNT,0 BA/cap≥60. **804 lots,99 619 évaluations/rejeux (256 H1,548 autres),6 401 historiques relus,1 973 restant.** Réserve fermée.
