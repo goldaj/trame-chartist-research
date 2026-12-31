@@ -6825,3 +6825,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Multi-actifs : contexte des pairs amplitude exponentielle
 
 - [64 scores](../results/experiments/20261231_world_amplitude_peer_decay/REPORT.md),32/32 parents,32 nouveaux,16 SHA,188 préfixes. 0/48 bornes Brier vs FREQ,0/32 PEER/LAG vs LOCAL. BTC récent90 FREQ .192786/16,963% conjoint vs PEER .196141/18,741 sans borne exact, LAG .198547/17,510 ; XRP FREQ meilleur Brier. Direction fixe. **872 lots,107 955 évaluations/rejeux (275 H1,597 autres),7 121 historiques relus,1 253 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 256
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_256.md) : **oracle compact H1 76,50 % → porte oracle58,05 → causal53,27, seulement374/1992 réparations couvertes ; précision brute47,34≈47,38 menu.** CENSOR cible50% bonnes, tolère12,31% mauvaises récent. Brier J1 stable positif, bascules peuvent dégrader (ordinal2021 15R35D). OI, calendrier, dépendance temporelle. **872 lots,107 955 évaluations/rejeux (275 H1,597 autres),7 141 historiques relus,1 233 restant.** Réserve fermée, aucun nouveau backtest.
