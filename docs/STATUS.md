@@ -6348,3 +6348,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Recouvrement signé des intervalles H1
 
 - [148 évaluations/rejeux](../results/experiments/20261231_h1_signed_interval_iou/REPORT.md),136/136 BA parent,12 nouveaux,16 SHA/729 triplets/360–296–344 distinctions brutes/364 préfixes/deux reprises. Les trois vrais codes alias exact LAST 2 670 h chacun, corps retardé aussi (8/12 alias). RANGE retardé55,255 puis56,625 vsLAST54,954/57,019,24R18D puis5R10D, b−.285/−.880. DIFF réel cap récent57,195 mais alias LAST.0/12 b positives LAST ou COUNT,0 BA/cap≥60. **800 lots,97 883 évaluations/rejeux (255 H1,545 autres),6 361 historiques relus,2 013 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Stabilité des moitiés TRAIN J1
+
+- [540 évaluations/rejeux](../results/experiments/20261231_d1_train_half_stability_gate/REPORT.md),468/468 agrégats parent exacts,72 nouvelles politiques/0 nouvel alphabet,116 préfixes/deux reprises. TAIL-REUSE récent : 471/681 désaccords directionnels entre cellules soutenues des deux moitiés (69,16 %), support210 puis29 CAL; parent49,391→54,760→56,479 vsLAST57,362 COUNT52,992,5R cl0/13D cl1,b−1,458 LAST/−.007 COUNT/−2,437 rot. LEADS380/717 et NET-GAP351/552 désaccords. Maximum57,607 placebo,25 alias,2 b posLAST,7 COUNT,0 conjointes et0 BA≥60. **801 lots,98 423 évaluations/rejeux (255 H1,546 autres),6 361 historiques relus,2 013 restant.** Réserve fermée.
