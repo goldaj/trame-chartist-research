@@ -6755,3 +6755,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Grammaire : amplitude conditionnée sur direction prévue
 
 - [54 évaluations de décodage](../results/experiments/20261231_gram_direction_anchored_amplitude/REPORT.md),116 préfixes,1/36 borne exact positive,0/36 amplitude. 2019 roulant7,945→11,233,b+1,644,19R7D ; inverse8,219 ; récent12,859→13,406,b−1,368 et amplitude seule22,709→21,204. Direction LAST inchangée. **862 lots,107 537 évaluations/rejeux (272 H1,590 autres),7 041 historiques relus,1 333 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Inventaire historique 252
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_252.md) : fréquence d'amplitude roulante90j top-1 conjoint +13,37/+8,55pp contre gel TRAIN sur anciennes cohortes, direction CUT inchangée ; gate d'amplitude aucune bascule ; horloges mobiles83/93% des frontières mais peu de décisions, oracle NFCI12h<60, 24h exige68,37% erreurs sans dégâts. **862 lots,107 537 évaluations/rejeux (272 H1,590 autres),7 061 historiques relus,1 313 restant.** Réserve fermée, aucun nouveau backtest.
