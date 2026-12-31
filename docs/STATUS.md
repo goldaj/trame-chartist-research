@@ -6470,3 +6470,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Retour causal J1, horloges des extrêmes
 
 - [150 évaluations/rejeux](../results/experiments/20261231_d1_extrema_prequential_isolation/REPORT.md),30/30 parent exactes,120 autres politiques,0 alphabet. **HIGH récent58,244 TRAIN→48,625 gel étendu→56,393 online**,139R100D,b+4,681 contre même gel mais−3,099 LAST. ORDER-EXPAND2019 54,261→52,418→56,572,b+1,878 feedback/+0,050/+1,375 témoins online, seul conjoint puis 50,139 récent. 9/60 b positives à même init,36 gains,8 alias,0 ≥60. 116 préfixes+60 premiers labels/égalités/préfixes,deux reprises. **819 lots,102 347 évaluations/rejeux (260 H1,559 autres),6 561 historiques relus,1 813 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Retour causal GRAM et nul apparié
+
+- [240 évaluations/rejeux](../results/experiments/20261231_gram_barrier_prequential_isolation/REPORT.md),48/48 parent exactes,192 autres politiques,0 alphabet. 16/96 bornes feedback positives,8/36 réelles ;0/36 conjointes LAST/COUNT,1/36 contre nul. SURVIVORS-ROLL365 récent47,954→55,131,b+2,684 gel mais−2,998 LAST/−.787 nul. EXCESS récent49,603→53,623,b+1,373 ; nul48,251→52,964,b+2,087, réel b−.912 nul et−6,194 LAST. 0 ≥60. 6561 fixtures/116 préfixes+96 égalités/labels/préfixes,deux reprises. **820 lots,102 587 évaluations/rejeux (260 H1,560 autres),6 561 historiques relus,1 813 restant.** Réserve fermée.
