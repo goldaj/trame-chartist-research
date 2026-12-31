@@ -6674,3 +6674,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 247
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_247.md) : M5 tokens−21% mais1,096 bit vs Markov1,027, coupe H1 alternée 92% sans gain ; état reçu synthétique79,87% vs67,67 retard67,73 ; ZEC seuil modifié −2,217pp au même fit court ; dates volume et éditions. **848 lots,104 385 évaluations/rejeux (268 H1,580 autres),6 961 historiques relus,1 413 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · Multi-actifs : groupes directionnels appariés
+
+- [96 évaluations/rejeux](../results/experiments/20261231_world_relation_sign_matched/REPORT.md),64/64 parent,32 autres. BTC récent SAME55,079 vsLAST57,362, borne−4,430 et−4,891 COUNT,447 codes diff retard aliasLAST ; XRP2019 51,848 vs58,100 alias. 0/32 posLAST,3 COUNT,0 conjoint,24 alias,0/16 réels pos retard,0 BA≥60. **849 lots,104 481 évaluations/rejeux (268 H1,581 autres),6 961 historiques relus,1 413 restant.** Réserve fermée.
