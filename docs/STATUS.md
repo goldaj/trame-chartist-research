@@ -6542,3 +6542,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 233
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_233.md) : grammaire intervalles60,095 égale tronc2020 malgré 20 décisions distinctes, borne56,79 ; rythme ancien à taille égale meilleur mais cumul sous TWIN, effet H1 inverse ; coupe adaptative−3,615 contre grille ; 207 émissions hystérésis pour25 décisions. **831 lots,103 583 évaluations/rejeux (263 H1,568 autres),6 681 historiques relus,1 693 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · J+1 : concordance ordinale des clôtures et extrêmes
+
+- [48 évaluations/rejeux](../results/experiments/20261231_d1_ordinal_rank_concordance/REPORT.md),12/12 parents exacts,36 nouvelles fenêtres/bras incluant témoins et TAIL-ROT alias. CONCORD récent53,715 vsLAST57,362 COUNT52,992 ROT52,241 ;129R135D (10/128 non-hausse,119/7 hausse),b−6,669/−2,048/−.462,692/731 soutien double cap57,362. 4/36 b posLAST,0 COUNT,0 conjoint,2/18 vs rotation,0 ≥60. TAIL invariant, aucun gain. 1225 géométries,6561 fixtures,116 préfixes,deux reprises. **832 lots,103 631 évaluations/rejeux (263 H1,569 autres),6 681 historiques relus,1 693 restant.** Réserve fermée.
