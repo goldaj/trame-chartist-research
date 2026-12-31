@@ -6805,3 +6805,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : stress de réception amplitude exponentielle
 
 - [48 scores](../results/experiments/20261231_d1_amplitude_receipt_decay/REPORT.md),12/12 parents,36 nouveaux,116préfixes,2/36 bornes Brier positives uniquement 2015. Récent CTX90 NOW .191115/13,817%, INPUT .189954/13,680,UPDATE .191512/14,911,BOTH .189794/13,953; bornes négatives, direction fixe, pas de délai réel. **869 lots,107 795 évaluations/rejeux (275 H1,594 autres),7 101 historiques relus,1 273 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Grammaire : lissage hiérarchique amplitude EMA
+
+- [48 scores](../results/experiments/20261231_gram_amplitude_hierarchical_decay/REPORT.md),24/24 parents,24 nouveaux. Bug de lecture N du premier essai corrigé et brut exclu. **22/24 bornes Brier positives vs CTX,2/24 vs FREQ (2016),0/24 les deux.** Récent90 CTX .191115→SHR20 .188102,b+.002028 ; FREQ .186916,b−.002269 ; exact conjoint13,817→15,458 sans borne. Direction fixe. **870 lots,107 843 évaluations/rejeux (275 H1,595 autres),7 101 historiques relus,1 273 restant.** Réserve fermée.
