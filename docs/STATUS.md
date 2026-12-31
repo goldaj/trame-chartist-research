@@ -6429,3 +6429,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Apprentissage préquentiel, migration ordinale J1
 
 - [72 évaluations/rejeux](../results/experiments/20261231_d1_prequential_ordinal_migration/REPORT.md),24/24 statiques exactes,48 nouvelles politiques,0 nouvel alphabet ; 116 préfixes+48 tests label/préfixe,2 reprises. ORIGIN-OPEN récent47,951→54,877 EXPAND/55,208 ROLL,b+2,851/+2,847 vs propre gel mais−3,648/−3,917 LAST57,362. CLOSE-ROLL2019 57,022,62R40D vsLAST-ROLL,b+2,715/+1,650 vs témoins en ligne ; récent53,103,b−5,593/−2,054. 6/48 b positive vs propre statique,1 conjointe vs témoins online,0 vs statiques,0 BA≥60. Effet initial CAL non isolé. **813 lots,101 711 évaluations/rejeux (259 H1,554 autres),6 481 historiques relus,1 893 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Isolation du retour de réponse monde
+
+- [96 évaluations/rejeux](../results/experiments/20261231_world_projection_prequential_isolation/REPORT.md),32/32 BA exactes,64 nouvelles évaluations de politiques dont témoins historiques,0 nouvel alphabet. **0/32 bornes positives ONLINE vs gel étendu à même état initial**,7 gains ponctuels,8 alias ;4/32 extension avant DEV vs gel148. BTC COUNT57,365→59,011 à extension332, puis58,637 online,b−1,170 contre gel étendu ; témoins déjà observés, pas réplication indépendante. ORIGIN-RANK56,106→56,106→55,808. Aucun conjoint ni score≥60. **814 lots,101 807 évaluations/rejeux (259 H1,555 autres),6 481 historiques relus,1 893 restant.** Réserve fermée.
