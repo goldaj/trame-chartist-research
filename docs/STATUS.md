@@ -6710,3 +6710,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 249
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_249.md) : transferts H1/D1 et ETH sans gain, concordance ETH/BTC83,58% TRAIN ; flux réel bat retard+.62pp mais CUT−.76, ordre dette601 décisions sans gain, horloges activité/volume et macro non robustes. **855 lots,107 183 évaluations/rejeux (270 H1,585 autres),7 001 historiques relus,1 373 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · Multi-actifs : feedback d'amplitude
+
+- [64 scores](../results/experiments/20261231_world_amplitude_feedback/REPORT.md),16SHA,188 préfixes,32 états init égaux. 19/32 b feedback positifs ; LOCAL4/16,PEER3/16,LAG0/16 b positifs vs fréquence, XRP seulement. BTC récent PEER .197881→.195834,b+.000392 feedback mais−.002652 fréquence online, token18,057 vs18,741. XRP LOCAL .164193/.186075 vs fréquence .174121/.195040,b+.004570/+.003899,token18,630/17,237 vs16,438/13,953. Direction fixe. **856 lots,107 247 évaluations/rejeux (270 H1,586 autres),7 001 historiques relus,1 373 restant.** Réserve fermée.
