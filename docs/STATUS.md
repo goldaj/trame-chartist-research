@@ -6630,3 +6630,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : budget du décodeur des relations
 
 - [54 évaluations/rejeux](../results/experiments/20261231_d1_interval_decoder_budget/REPORT.md),12/12 témoins exacts,42 autres dont6 permutations catégorie exactes. Code numérique récent52,919→57,362 par réétiquetage (alias LAST,278 décisions,156R122D,b+.183 ; Brier se dégrade). JOINT49,907,725/731 support,cap58,296. À six coeff RAW54,408 CROSS53,954,b−3,126 RAW,99R103D ; 0/6 b pos,0/42 gain conjoint,0 BA≥60.225 géom,25 codes,116 préfixes,2 reprises. **843 lots,104 147 évaluations/rejeux (266 H1,577 autres),6 861 historiques relus,1 513 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 243
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_243.md) : routeur synthétique utile blocs32 mais pas2, délai d'adaptation et témoin stationnaire ; seuil incluant cible59,08→74,68% invalide ; récence43,16% nul vs43,12% H1, masque exact et coûts joints, dates extrêmes vs signatures, budget erreur par classe. **843 lots,104 147 évaluations/rejeux (266 H1,577 autres),6 881 historiques relus,1 493 restant.** Réserve fermée, aucun nouveau backtest.
