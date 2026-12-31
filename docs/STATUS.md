@@ -6702,3 +6702,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : feedback d'amplitude à état initial égal
 
 - [16 scores](../results/experiments/20261231_h1_amplitude_context_feedback/REPORT.md),16 SHA,364 préfixes,8/8 bornes de gain Brier après feedback positives. CTX .164330→.163771 et .158975→.158431 (−.34% deux lots, token exact inchangé). CTX roulant720 .174284→.160898 et .177783→.157339 (−7,68%/−11,50%) mais token conjoint17,004→16,479 et17,453→16,554. BA direction inchangée54,954/57,019. **854 lots,107 135 évaluations/rejeux (270 H1,584 autres),6 981 historiques relus,1 393 restant.** Réserve fermée, score amplitude distinct.
+
+### 31 décembre 2026 · J+1 : feedback d'amplitude à état égal
+
+- [48 scores](../results/experiments/20261231_d1_amplitude_context_feedback/REPORT.md),116 préfixes,24 états initiaux identiques. 18/24 gains Brier feedback positifs en borne,0/6 contexte rolling pos fréquence rolling. Récent fréquence30 .206600→.188406,−8,81%,token conjoint11,081→14,364%; CTX .223166→.195071,−12,59%,mais sous fréquence,conjoint9,439→12,859. BA LAST57,362 inchangée. **855 lots,107 183 évaluations/rejeux (270 H1,585 autres),6 981 historiques relus,1 393 restant.** Réserve fermée.
