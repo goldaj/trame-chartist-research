@@ -1,0 +1,3 @@
+# Préprotocole · Transfert H+1 de concordance ordinale
+
+Transférer exactement les trois termes, le codage et la rotation conjointe de sept barres du [J+1](../20261231_d1_ordinal_rank_concordance/PROTOCOL.md) sans réglage. TAIL invariant volontairement. Les mêmes quatre témoins LAST, COUNT8, SIGNED et ABS, données BTC/USD horaires Bitstamp déjà qualifiées, 16 SHA, TRAIN 4215, CAL 4416, deux fenêtres DEV 1335 chacune en 2019, 1000 rotations bootstrap blocs24h, soutien minimal5 par classe et double soutien CAL, préfixes et géométrie. Deux reprises, comparer 8 témoins parents au lot enveloppe H1. 12 évaluations nouvelles incluant contrôles, pas 12 modèles indépendants. Aucun accès réserve ni nouvel historique. 
