@@ -6419,3 +6419,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 223
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_223.md). H.10 éditions groupées, H.15 exception et fériés, H.4.1 52 éditions 55/204 signes opposés sans erreur de rapprochement, M2 changement de cadence, provision/Main Street et lignes retirées non assimilables à des flux. Horloge de programmation ≠ réception, sources simultanées non indépendantes. Aucun nouveau backtest. **811 lots,101 619 évaluations/rejeux (258 H1,553 autres),6 481 historiques relus,1 893 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Audit probabiliste du bloc terminal H1
+
+- [20 rejeux diagnostiques](../research/glass_ceiling/20261231_h1_terminal_run_probability/REPORT.md),20/20 BA exactes et aucun nouveau classifieur. 12/12 scores alias LAST malgré toutes les probabilités changées,6/6 réelles sans désaccord direction CAL. Aucun gain de Brier/logloss borne positive vsLAST/COUNT ; seule rotation EXCESS gagne contre réel première fenêtre sans transport. SLOPE déplacement moyen3,479/3,512 points, Brier gain+.385/−.171 ×10⁻³,b−1.501/−1.745. 364 préfixes,deux reprises. **812 lots,101 639 évaluations/rejeux (259 H1,553 autres),6 481 historiques relus,1 893 restant.** Réserve fermée.
