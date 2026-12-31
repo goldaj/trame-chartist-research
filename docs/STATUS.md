@@ -6586,3 +6586,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Multi-actifs : contacts relatifs de niveaux médians
 
 - [64 évaluations/rejeux](../results/experiments/20261231_world_relative_midpoint_level_contacts/REPORT.md),16/16 parents exacts,48 autres. BTC MID-BODY récent57,362 alias LAST vs CLOSE53,936,125R95D,b+.618 vs témoin ; MID-WICK54,984,48R56D,b−4,560 LAST. XRP MID-BODY alias LAST deux périodes mais bat niveau témoin en baisse.6/24 réel b pos témoin dont4 alias LAST,0/48 LAST,2 COUNT,0 conjoint,12 alias,0 BA≥60 ; cap BTC CLOSE-WICK2019 60,595 rétrospectif seul.16SHA,945 géom,6561 mots,188 préfixes,deux reprises. **838 lots,103 913 évaluations/rejeux (265 H1,573 autres),6 761 historiques relus,1 613 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 238
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_238.md) : alphabet changé après cible renomme14,81% et transition7,41% ; expiration85,19% brut BA33,33% ; close24/24, extrêmes16/24, volume12/24 ; curseur192/192 stable ; ordre des extrêmes non universel, certificat perturbation conjointe. Deux études marché négatives,17 synthétiques/1 audit calendrier. **838 lots,103 913 évaluations/rejeux (265 H1,573 autres),6 781 historiques relus,1 593 restant.** Aucun nouveau backtest, réserve fermée.
