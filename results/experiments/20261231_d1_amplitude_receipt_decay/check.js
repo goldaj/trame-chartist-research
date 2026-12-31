@@ -1,0 +1,25 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)},eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+let hash=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)hash=((hash^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(hash.toString(16)==="8bc16902c74ab2e0","hash");
+const rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),o:Math.round(Number(a[1])*100),h:Math.round(Number(a[2])*100),l:Math.round(Number(a[3])*100),c:Math.round(Number(a[4])*100)}});
+A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>Number.isSafeInteger(r.c)&&r.c>0&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+const sum=x=>x.reduce((a,b)=>a+b,0),ret=(rs,i)=>{let diff=rs[i].c-rs[i-1].c,q=Math.round(Math.abs(diff)*1e6/rs[i-1].c);return Math.sign(diff)*Math.max(diff===0?0:1,q)};
+const names=[30,90].flatMap(N=>["NOW","INPUT","UPDATE","BOTH"].map(k=>"CTX-"+k+N));
+let cases=[],prefix=0;for(let i=32;i<rows.length-1;i++){let v=[i-2,i-1,i].map(k=>Math.abs(ret(rows,k)));if(i%31===0){A(eq(v,[i-2,i-1,i].map(k=>Math.abs(ret(rows.slice(0,i+1),k)))),"prefix");prefix++}cases.push({d:rows[i+1].d,y:+(rows[i+1].c>rows[i].c),s:+(rows[i].c>rows[i-1].c),a:Math.abs(ret(rows,i+1)),v,prev:[i-3,i-2,i-1].map(k=>Math.abs(ret(rows,k)))})}
+function rng(seed){return()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}}
+let windows=[];
+for(let lo=2015;lo<=2020;lo++){
+ const hi=lo===2020?2022:lo+1,bound=Date.UTC(lo-1,0,1),start=Date.UTC(lo,0,1),end=Date.UTC(hi,0,1),tr=cases.filter(x=>x.d<bound),cal=cases.filter(x=>x.d>=bound&&x.d<start),te=cases.filter(x=>x.d>=start&&x.d<end);A(tr.at(-1).d<cal[0].d&&cal.at(-1).d<te[0].d,"split");
+ let vals=tr.map(x=>x.a).sort((a,b)=>a-b),cuts=[1,2,3,4].map(k=>vals[Math.floor(vals.length*k/5)]),med=vals[Math.floor(vals.length/2)];A(new Set(cuts).size===4,"cuts");
+ const encode=z=>[sum(z.v.map(x=>+(x>med))),sum(cuts.map(x=>+(z.a>=x)))];
+ let cs=Array.from({length:2},()=>[0,0]);for(let z of tr)cs[z.y][z.s]++;
+ let d=cs[0].map((x,k)=>+((cs[1][k]+2)/(sum(cs[1])+4)>(x+2)/(sum(cs[0])+4)));
+ let y=te.map(z=>encode(z)[1]),sy=te.map(z=>z.y),pr=te.map(z=>d[z.s]),n=te.length;
+ function predict(history,test,name){let N=+name.match(/\d+/)[0],alpha=2/(N+1),cm=Array.from({length:4},()=>[0,0,0,0,0]),lag=name.includes("INPUT")||name.includes("BOTH"),delay=name.includes("UPDATE")||name.includes("BOTH");let upd=z=>{let [k,y]=encode(z);cm=cm.map(x=>x.map(v=>v*(1-alpha)));cm[k][y]+=alpha*N};for(let z of history)upd(z);let mul=N/sum(cm.flat());cm=cm.map(x=>x.map(v=>v*mul));let out=[],pending=null;for(let z of test){let k=sum((lag?z.prev:z.v).map(x=>+(x>med))),t=sum(cm[k]);out.push(cm[k].map(x=>(x+.5)/(t+2.5)));if(delay){if(pending)upd(pending);pending=z}else upd(z);A(cm.every(x=>x.every(v=>v>=-1e-12))&&Math.abs(sum(cm.flat())-N)<1e-8,"mass")}return out}
+ const rd=rng(20261230+lo),ix=Array.from({length:1000},()=>{let a=[];while(a.length<n){let k=Math.floor(rd()*n);for(let j=0;j<30&&a.length<n;j++)a.push((k+j)%n)}return a});
+ const gain=(a,b)=>{let diff=a.map((v,i)=>v-b[i]);return {gain:sum(diff)/n,lower:ix.map(v=>sum(v.map(i=>diff[i]))/n).sort((a,b)=>a-b)[50]}};
+ let history=tr.concat(cal),scores=[],probs=[],losses=[];for(let k=0;k<names.length;k++){let name=names[k],p=predict(history,te,name);A(p.every(x=>Math.abs(sum(x)-1)<1e-12&&x.every(y=>y>0)),"prob");A(eq(p.slice(0,25),predict(history,te.slice(0,25),name)),"prefix decisions");A(eq(p[0],predict(history,[{...te[0],a:te[0].a+1000000}],name)[0]),"current label");let loss=p.map((q,i)=>sum([0,1,2,3].map(k=>(sum(q.slice(0,k+1))- +(y[i]<=k))**2))/4),log=p.map((q,i)=>-Math.log(q[y[i]])),token=p.map((q,i)=>+(q.findIndex(v=>v>=Math.max(...q)-1e-12)===y[i])),ba=.5*[0,1].map(k=>sum(pr.map((v,i)=>+(v===sy[i]&&sy[i]===k)))/sy.filter(x=>x===k).length).reduce((a,b)=>a+b);let r={name,brier:sum(loss)/n,logloss:sum(log)/n,amplitudeExact:sum(token)/n,jointExact:sum(token.map((x,i)=>x*+(pr[i]===sy[i])))/n,directionBA:ba};if(k%4)r.vsNow=gain(losses[k-k%4],loss);probs.push(p);losses.push(loss);scores.push(r)}
+ windows.push({lo,hi,n,train:tr.length,cal:cal.length,results:scores})
+}
+return {prefix,windows}}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
