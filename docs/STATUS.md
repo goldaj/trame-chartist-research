@@ -6409,3 +6409,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Volume dans le bloc terminal H1, rotation conditionnelle
 
 - [20 évaluations/rejeux](../results/experiments/20261231_h1_terminal_run_volume/REPORT.md),8/8 témoins exacts,12 nouvelles,6 561 fixtures/2 568–1 084–2 002 distinctions/364 préfixes/deux reprises. **12/12 alias LAST**, 54,954 puis57,019 %, support double1335, cap récent exactement LAST ; rotation conserve le volume dans chaque classe de signe. 0 gain contre les témoins, aucune promotion. **810 lots,101 555 évaluations/rejeux (258 H1,552 autres),6 461 historiques relus,1 913 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · Projection ordinale de la clôture précédente et pairs
+
+- [64 évaluations/rejeux](../results/experiments/20261231_world_prior_close_projection/REPORT.md),16/16 témoins BA exacts,48 nouvelles,16 SHA/175 géométries/6561 mots/188 préfixes/deux reprises. BTC ORIGIN-RANK 50,222→56,106 vsLAST51,005/57,362,41R59D récent,b−3,155/−3,718/−2,512 lag. OUTSIDE exact LAST BTC,14/365 puis15/731 codes distincts vs lag géométriquement valide, le témoin et réel ont mêmes décisions sur les quatre actifs. Fixture complémentaire 2608/6561 sans fit. 18 alias,0 b posLAST,2 COUNT alias ETH,0 conjointes ; cap max58,778. **811 lots,101 619 évaluations/rejeux (258 H1,553 autres),6 461 historiques relus,1 913 restant.** Réserve fermée.
