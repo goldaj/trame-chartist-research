@@ -6775,3 +6775,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Multi-actifs : mémoire exponentielle amplitude
 
 - [64 scores](../results/experiments/20261231_world_amplitude_decay_memory/REPORT.md),16SHA,188 préfixes,29/32 gains Brier ponctuels,14/32 positifs en borne. BTC FREQ90 −4,51/−1,21%, exact conjoint baisse21,918→20,548 et17,784→16,963. XRP FREQ30 .167756→.163688/.184750→.182091, conjoint20,274→20,822 et14,774→15,321. Direction fixe. **865 lots,107 635 évaluations/rejeux (274 H1,591 autres),7 061 historiques relus,1 313 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · J+1 : mémoire exponentielle amplitude
+
+- [48 scores](../results/experiments/20261231_d1_amplitude_decay_memory/REPORT.md),12/12 parité roulant30,116 préfixes,21/24 gains Brier ponctuels,13 positifs en borne, FREQ/CTX90 chacun5/6. Récent FREQ90 .188558→.186916,b+.000435,conjoint12,722→13,817 ; FREQ30 Brier quasi égal mais exact14,364→15,185. Direction LAST fixe. **866 lots,107 683 évaluations/rejeux (274 H1,592 autres),7 061 historiques relus,1 313 restant.** Réserve fermée.
