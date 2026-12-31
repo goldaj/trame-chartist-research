@@ -6800,3 +6800,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : stress de réception amplitude exponentielle
 
 - [16 scores](../results/experiments/20261231_h1_amplitude_receipt_decay/REPORT.md),4/4 parents à parité,12 nouveaux,364 préfixes. 0/12 borne positive Brier vs NOW ; tous les exacts conjoints ponctuels montent, ex. récent CTX2160 BOTH16,629→18,127% mais Brier .156080→.157124. Direction fixe ; pas de borne exact ni délai réel. **868 lots,107 747 évaluations/rejeux (275 H1,593 autres),7 101 historiques relus,1 273 restant.** Réserve fermée.
+
+
+### 31 décembre 2026 · J+1 : stress de réception amplitude exponentielle
+
+- [48 scores](../results/experiments/20261231_d1_amplitude_receipt_decay/REPORT.md),12/12 parents,36 nouveaux,116préfixes,2/36 bornes Brier positives uniquement 2015. Récent CTX90 NOW .191115/13,817%, INPUT .189954/13,680,UPDATE .191512/14,911,BOTH .189794/13,953; bornes négatives, direction fixe, pas de délai réel. **869 lots,107 795 évaluations/rejeux (275 H1,594 autres),7 101 historiques relus,1 273 restant.** Réserve fermée.
