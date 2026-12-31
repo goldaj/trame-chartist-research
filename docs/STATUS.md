@@ -6376,3 +6376,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Horloge des extrêmes de clôtures et fourchettes J1
 
 - [576 évaluations/rejeux](../results/experiments/20261231_d1_close_extrema_clock/REPORT.md),540/540 parent exact,36 nouveaux,6561 fixtures/4917–5069–3205 distinctions/116 préfixes/deux reprises. LOW2019 58,153 vsLAST48,995 COUNT50,239 b+3,711/+2,609 mais b−3,492 ROT et récent51,916. HIGH récent58,244 vsLAST57,362 COUNT52,992 ROT52,412,34R26D,b−.482/+1,367/+2,264,borne absolue55,117. Cap double57,362, support689/731. Maximum cap59,913 placebo2015.7/36 b posLAST,4 COUNT,2 conjointes,0 alias,0 BA/cap≥60. **805 lots,100 195 évaluations/rejeux (256 H1,549 autres),6 421 historiques relus,1 953 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Volume conditionné par les retournements H1
+
+- [172 évaluations/rejeux](../results/experiments/20261231_h1_turn_volume_context/REPORT.md),160/160 agrégats parents exacts,12 nouveaux,16 SHA/6561 fixtures/3934–4222–3194 distinctions/364 préfixes/deux reprises. CONT/REV et rotations exact LAST ; GAP54,962→56,844 vsLAST54,954/57,019 COUNT55,268/57,022,10R/9D puis9R/11D,b−.452/−.635 LAST ; rotation exact LAST. Tous supports doubles1335,cap maximal57,147.10/12 alias,0 b posLAST ou COUNT,0 BA/cap≥60. **806 lots,100 367 évaluations/rejeux (257 H1,549 autres),6 421 historiques relus,1 953 restant.** Réserve fermée.
