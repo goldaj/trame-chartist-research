@@ -6610,3 +6610,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Ablation moyenne/variance des masses annulées
 
 - [Diagnostic](../research/glass_ceiling/20261231_cancel_age_dispersion_ablation/REPORT.md),48/48 agrégats parent exacts,12 comparaisons supplémentaires, aucune nouvelle tête. 0/12 bornes positives VAR vs MEAN,5 gains ponctuels,2 043 bascules. FIFO récent −1,686pp malgré244R234D (42/162 non-hausses,202/72 hausses), oracle union84,158% mais BA réelles50,789/52,475. 8/12 oracles≥60, non causaux. **840 lots,104 009 évaluations/rejeux,6 821 historiques relus,1 553 restant**, compteur inchangé (diagnostic). Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 241
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_241.md) : feedback mauvais contexte20736 labels, anticipation41472, double édition213408 proba et rétroédition89088, ordre réception≠origine ; duplication vote600/4374, identité0, Haar rotations3 alias ; GLD139/783 oppositions anciennes, FX CHF/USD34/35 ambiguïtés malgré jambes certifiées. **840 lots,104 009 évaluations/rejeux (265 H1,575 autres),6 841 historiques relus,1 533 restant.** Aucun nouveau backtest, réserve fermée.
