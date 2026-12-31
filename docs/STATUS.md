@@ -6686,3 +6686,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : part de run terminal
 
 - [16 évaluations/rejeux](../results/experiments/20261231_h1_terminal_run_share/REPORT.md),8/8 parent,8 autres. 8/8 aliasLAST (54,954/57,019),553/515 codes masse et785/752 longueur changés contre inversion mais zéro décision. Plafond réel double exactement LAST, témoin inversion max57,603. 0/8 b pos LAST,COUNT ou inversion,0 BA/plafond≥60. **851 lots,104 575 évaluations/rejeux (269 H1,582 autres),6 961 historiques relus,1 413 restant.** Réserve fermée.
+
+### 31 décembre 2026 · J+1 : masques appariés de la part de run
+
+- [Diagnostic par 2 388 rotations](../results/experiments/20261231_d1_run_share_matched_flip_null/REPORT.md),78/78 parent exacts,0 nouveau fit. Masse récente57,797%,32 flips;82/199 témoins≥réel,médiane57,521 Q95 58,900. 2019 14/199 mais BA50,406.0/12 strictement au-dessus Q95;4 rotations≥60. **852 lots,107 041 évaluations/rejeux (269 H1,583 autres),6 961 historiques relus,1 413 restant.** Dont2 388 rotations appariées, pas nouvelles stratégies. Réserve fermée.
