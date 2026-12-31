@@ -6598,3 +6598,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 239
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_239.md) : FIFO/LIFO premier moment identique sur soldés mais4164/8134 seconds moments différents ; seuil ratio2 horloge active alias ; variance locale perd moyennes, recadrage 28 bascules à fréquence égale ; BoJ9768 shifts horaires et Brent1281/259, clôture nominale12/16 fausses admissions. **839 lots,103 961 évaluations/rejeux (265 H1,574 autres),6 801 historiques relus,1 573 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 240
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_240.md) : support joint38/168, opposition rapide/lente impossible sur6452 paires ; calendrier actions/or1055/1096, fermeture multicapteur anticipée2073/4374 sans erreur synthétique, imputation790 erreurs ; conditionnel/marginal inversions140/972, double confirmation couverture et délai. **839 lots,103 961 évaluations/rejeux (265 H1,574 autres),6 821 historiques relus,1 553 restant.** Aucun nouveau backtest, réserve fermée.
