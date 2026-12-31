@@ -1,0 +1,2371 @@
+{
+  "fixtures": 6561,
+  "dist": [
+    1780,
+    2076,
+    1876
+  ],
+  "settled": 1106,
+  "settledDifferent": 530,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.44058781103498007
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281279
+        },
+        {
+          "name": "VAR-LIFO",
+          "ba": 0.48909123692751455,
+          "absoluteLower": 0.4540681230065595,
+          "vsLAST": {
+            "delta": 0.04850342589253522,
+            "lower": 0.020463007446552967,
+            "repairs": 36,
+            "harms": 20,
+            "flips": 56,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 20
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.06364947710061306,
+            "lower": -0.11458646616541357,
+            "repairs": 84,
+            "harms": 107,
+            "flips": 191,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 54
+              },
+              {
+                "R": 45,
+                "D": 53
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.024537203990864294,
+            "lower": -0.010360360360360353,
+            "repairs": 68,
+            "harms": 63,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 68,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 63
+              }
+            ]
+          },
+          "cover": 355,
+          "coverDual": 346,
+          "oracle": 0.5712074768601996,
+          "dual": 0.5677214809472292,
+          "differentCodeFromMoment": 146,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-FIFO",
+          "ba": 0.46455403293665143,
+          "absoluteLower": 0.42653885573039063,
+          "vsLAST": {
+            "delta": 0.02396622190167089,
+            "lower": -0.00415712736474275,
+            "repairs": 45,
+            "harms": 34,
+            "flips": 79,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 33
+              },
+              {
+                "R": 44,
+                "D": 1
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.08818668109147736,
+            "lower": -0.13832487309644667,
+            "repairs": 104,
+            "harms": 132,
+            "flips": 236,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 106
+              },
+              {
+                "R": 81,
+                "D": 26
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.024537203990864294,
+            "lower": -0.059299313170261436,
+            "repairs": 63,
+            "harms": 68,
+            "flips": 131,
+            "byClass": [
+              {
+                "R": 0,
+                "D": 68
+              },
+              {
+                "R": 63,
+                "D": 0
+              }
+            ]
+          },
+          "cover": 354,
+          "coverDual": 352,
+          "oracle": 0.5786903473975238,
+          "dual": 0.5785250631085467,
+          "differentCodeFromMoment": 146,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-LIFO",
+          "ba": 0.544326241134752,
+          "absoluteLower": 0.5096846846846842,
+          "vsLAST": {
+            "delta": 0.10373843009977161,
+            "lower": 0.05277143886620223,
+            "repairs": 104,
+            "harms": 64,
+            "flips": 168,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 46
+              },
+              {
+                "R": 74,
+                "D": 18
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.008414472893376589,
+            "lower": -0.0582956259426848,
+            "repairs": 102,
+            "harms": 101,
+            "flips": 203,
+            "byClass": [
+              {
+                "R": 14,
+                "D": 81
+              },
+              {
+                "R": 88,
+                "D": 20
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.06453600192330802,
+            "lower": 0.021524771524771547,
+            "repairs": 76,
+            "harms": 49,
+            "flips": 125,
+            "byClass": [
+              {
+                "R": 3,
+                "D": 47
+              },
+              {
+                "R": 73,
+                "D": 2
+              }
+            ]
+          },
+          "cover": 364,
+          "coverDual": 362,
+          "oracle": 0.5668650078134392,
+          "dual": 0.5666997235244621,
+          "differentCodeFromMoment": 160,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-FIFO",
+          "ba": 0.4797902392114429,
+          "absoluteLower": 0.4473484848484848,
+          "vsLAST": {
+            "delta": 0.03920242817646354,
+            "lower": -0.012539137764932578,
+            "repairs": 80,
+            "harms": 67,
+            "flips": 147,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 19
+              },
+              {
+                "R": 33,
+                "D": 48
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07295047481668472,
+            "lower": -0.12463638051618493,
+            "repairs": 73,
+            "harms": 99,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 51
+              },
+              {
+                "R": 45,
+                "D": 48
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.06453600192330802,
+            "lower": -0.11019171640441312,
+            "repairs": 49,
+            "harms": 76,
+            "flips": 125,
+            "byClass": [
+              {
+                "R": 47,
+                "D": 3
+              },
+              {
+                "R": 2,
+                "D": 73
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 363,
+          "oracle": 0.5647163120567377,
+          "dual": 0.5645510277677606,
+          "differentCodeFromMoment": 160,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-DIFF",
+          "ba": 0.4508504627960081,
+          "absoluteLower": 0.40726339178477033,
+          "vsLAST": {
+            "delta": 0.010262651761028946,
+            "lower": -0.030422552436861715,
+            "repairs": 57,
+            "harms": 56,
+            "flips": 113,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 3
+              },
+              {
+                "R": 8,
+                "D": 53
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.10189025123211926,
+            "lower": -0.16364810476362102,
+            "repairs": 73,
+            "harms": 111,
+            "flips": 184,
+            "byClass": [
+              {
+                "R": 43,
+                "D": 48
+              },
+              {
+                "R": 30,
+                "D": 63
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.010097367472051906,
+            "lower": -0.030820663125114472,
+            "repairs": 56,
+            "harms": 55,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 48,
+                "D": 3
+              },
+              {
+                "R": 8,
+                "D": 52
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 363,
+          "oracle": 0.5621168409664623,
+          "dual": 0.5619515566774852,
+          "differentCodeFromMoment": 134,
+          "unseen": 0
+        },
+        {
+          "name": "ROT-VAR-DIFF",
+          "ba": 0.44075309532395707,
+          "absoluteLower": 0.3998468652414124,
+          "vsLAST": {
+            "delta": 0.00016528428897704056,
+            "lower": -0.0004511278195488723,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2,
+            "byClass": [
+              {
+                "R": 1,
+                "D": 0
+              },
+              {
+                "R": 0,
+                "D": 1
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.11198761870417122,
+            "lower": -0.17402402402402403,
+            "repairs": 99,
+            "harms": 138,
+            "flips": 237,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 87
+              },
+              {
+                "R": 62,
+                "D": 51
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.010097367472051906,
+            "lower": -0.05135711283252271,
+            "repairs": 55,
+            "harms": 56,
+            "flips": 111,
+            "byClass": [
+              {
+                "R": 3,
+                "D": 48
+              },
+              {
+                "R": 52,
+                "D": 8
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 363,
+          "oracle": 0.5692691429258325,
+          "dual": 0.5691038586368554,
+          "differentCodeFromMoment": 134,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "cal": 365,
+      "cls": [
+        156,
+        210
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.46932234432234327
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421231
+        },
+        {
+          "name": "VAR-LIFO",
+          "ba": 0.4765567765567754,
+          "absoluteLower": 0.4333313047711784,
+          "vsLAST": {
+            "delta": 0.007234432234432226,
+            "lower": -0.019291134611282106,
+            "repairs": 33,
+            "harms": 40,
+            "flips": 73,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 0
+              },
+              {
+                "R": 4,
+                "D": 40
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.07298534798534802,
+            "lower": -0.12311343719571573,
+            "repairs": 77,
+            "harms": 108,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 40
+              },
+              {
+                "R": 36,
+                "D": 68
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.02793040293040296,
+            "lower": -0.06734693877551022,
+            "repairs": 65,
+            "harms": 84,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 23
+              },
+              {
+                "R": 21,
+                "D": 61
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 351,
+          "oracle": 0.5408424908424908,
+          "dual": 0.5225274725274726,
+          "differentCodeFromMoment": 142,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-FIFO",
+          "ba": 0.5044871794871782,
+          "absoluteLower": 0.46850036310820653,
+          "vsLAST": {
+            "delta": 0.03516483516483517,
+            "lower": -0.0028571428571428593,
+            "repairs": 81,
+            "harms": 69,
+            "flips": 150,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 31
+              },
+              {
+                "R": 42,
+                "D": 38
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.045054945054945054,
+            "lower": -0.08707865168539324,
+            "repairs": 81,
+            "harms": 93,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 47
+              },
+              {
+                "R": 54,
+                "D": 46
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.02793040293040296,
+            "lower": -0.013010142477662402,
+            "repairs": 84,
+            "harms": 65,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 44
+              },
+              {
+                "R": 61,
+                "D": 21
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 348,
+          "oracle": 0.5345238095238095,
+          "dual": 0.5242673992673993,
+          "differentCodeFromMoment": 142,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-LIFO",
+          "ba": 0.4975274725274713,
+          "absoluteLower": 0.4528331257783308,
+          "vsLAST": {
+            "delta": 0.028205128205128223,
+            "lower": -0.018411120316671283,
+            "repairs": 86,
+            "harms": 70,
+            "flips": 156,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 38
+              },
+              {
+                "R": 60,
+                "D": 32
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05201465201465211,
+            "lower": -0.08665772712034864,
+            "repairs": 80,
+            "harms": 88,
+            "flips": 168,
+            "byClass": [
+              {
+                "R": 16,
+                "D": 56
+              },
+              {
+                "R": 64,
+                "D": 32
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.004120879120879094,
+            "lower": -0.04981684981684982,
+            "repairs": 92,
+            "harms": 74,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 7,
+                "D": 64
+              },
+              {
+                "R": 85,
+                "D": 10
+              }
+            ]
+          },
+          "cover": 362,
+          "coverDual": 360,
+          "oracle": 0.5338827838827838,
+          "dual": 0.5186813186813186,
+          "differentCodeFromMoment": 159,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-FIFO",
+          "ba": 0.5016483516483504,
+          "absoluteLower": 0.4723737543046965,
+          "vsLAST": {
+            "delta": 0.03232600732600736,
+            "lower": 0.0030378348522507566,
+            "repairs": 72,
+            "harms": 74,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 55,
+                "D": 10
+              },
+              {
+                "R": 17,
+                "D": 64
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.047893772893772855,
+            "lower": -0.08834337349397596,
+            "repairs": 76,
+            "harms": 102,
+            "flips": 178,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 29
+              },
+              {
+                "R": 30,
+                "D": 73
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.004120879120879094,
+            "lower": -0.044159327095968016,
+            "repairs": 74,
+            "harms": 92,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 64,
+                "D": 7
+              },
+              {
+                "R": 10,
+                "D": 85
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 363,
+          "oracle": 0.5378205128205128,
+          "dual": 0.529029304029304,
+          "differentCodeFromMoment": 159,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-DIFF",
+          "ba": 0.49075091575091456,
+          "absoluteLower": 0.4466028528528521,
+          "vsLAST": {
+            "delta": 0.021428571428571484,
+            "lower": -0.04137973438268567,
+            "repairs": 109,
+            "harms": 100,
+            "flips": 209,
+            "byClass": [
+              {
+                "R": 44,
+                "D": 44
+              },
+              {
+                "R": 65,
+                "D": 56
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.05879120879120883,
+            "lower": -0.0962880565629476,
+            "repairs": 78,
+            "harms": 93,
+            "flips": 171,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 53
+              },
+              {
+                "R": 53,
+                "D": 40
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.008150183150183147,
+            "lower": -0.06708066896212492,
+            "repairs": 91,
+            "harms": 92,
+            "flips": 183,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 45
+              },
+              {
+                "R": 53,
+                "D": 47
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 341,
+          "oracle": 0.534157509157509,
+          "dual": 0.5253663003663003,
+          "differentCodeFromMoment": 136,
+          "unseen": 0
+        },
+        {
+          "name": "ROT-VAR-DIFF",
+          "ba": 0.4989010989010977,
+          "absoluteLower": 0.45430402930402874,
+          "vsLAST": {
+            "delta": 0.029578754578754616,
+            "lower": -0.011900611669254916,
+            "repairs": 78,
+            "harms": 68,
+            "flips": 146,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 27
+              },
+              {
+                "R": 44,
+                "D": 41
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.050641025641025676,
+            "lower": -0.0944821347806422,
+            "repairs": 70,
+            "harms": 84,
+            "flips": 154,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 44
+              },
+              {
+                "R": 47,
+                "D": 40
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.008150183150183147,
+            "lower": -0.056552037570065106,
+            "repairs": 92,
+            "harms": 91,
+            "flips": 183,
+            "byClass": [
+              {
+                "R": 45,
+                "D": 38
+              },
+              {
+                "R": 47,
+                "D": 53
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 363,
+          "oracle": 0.5533882783882784,
+          "dual": 0.5445970695970697,
+          "differentCodeFromMoment": 136,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "cal": 366,
+      "cls": [
+        148,
+        217
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953665
+        },
+        {
+          "name": "VAR-LIFO",
+          "ba": 0.5329742184580891,
+          "absoluteLower": 0.4988584474885836,
+          "vsLAST": {
+            "delta": -0.001058662348984928,
+            "lower": -0.03413028413028415,
+            "repairs": 80,
+            "harms": 73,
+            "flips": 153,
+            "byClass": [
+              {
+                "R": 25,
+                "D": 41
+              },
+              {
+                "R": 55,
+                "D": 32
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.041178851662722636,
+            "lower": -0.010375709916994314,
+            "repairs": 84,
+            "harms": 61,
+            "flips": 145,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 35
+              },
+              {
+                "R": 60,
+                "D": 26
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.0055424087682152245,
+            "lower": -0.04247135842880524,
+            "repairs": 84,
+            "harms": 76,
+            "flips": 160,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 42
+              },
+              {
+                "R": 54,
+                "D": 34
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 351,
+          "oracle": 0.5553618134263295,
+          "dual": 0.5393884668078216,
+          "differentCodeFromMoment": 144,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-FIFO",
+          "ba": 0.5274318096898744,
+          "absoluteLower": 0.49398252890899835,
+          "vsLAST": {
+            "delta": -0.006601071117200149,
+            "lower": -0.039749157376199114,
+            "repairs": 64,
+            "harms": 65,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 28
+              },
+              {
+                "R": 40,
+                "D": 37
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03563644289450742,
+            "lower": -0.014898943640471396,
+            "repairs": 90,
+            "harms": 75,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 31
+              },
+              {
+                "R": 58,
+                "D": 44
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.0055424087682152245,
+            "lower": -0.056692242114237006,
+            "repairs": 76,
+            "harms": 84,
+            "flips": 160,
+            "byClass": [
+              {
+                "R": 42,
+                "D": 30
+              },
+              {
+                "R": 34,
+                "D": 54
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 351,
+          "oracle": 0.5463164777680907,
+          "dual": 0.5340328808070743,
+          "differentCodeFromMoment": 144,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-LIFO",
+          "ba": 0.5249875451488349,
+          "absoluteLower": 0.49200913242009103,
+          "vsLAST": {
+            "delta": -0.009045335658238889,
+            "lower": -0.041477650759087874,
+            "repairs": 74,
+            "harms": 70,
+            "flips": 144,
+            "byClass": [
+              {
+                "R": 24,
+                "D": 41
+              },
+              {
+                "R": 50,
+                "D": 29
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.03319217835346868,
+            "lower": -0.018451684224216402,
+            "repairs": 84,
+            "harms": 64,
+            "flips": 148,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 35
+              },
+              {
+                "R": 61,
+                "D": 29
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.01144289450741065,
+            "lower": -0.026489202061721145,
+            "repairs": 119,
+            "harms": 80,
+            "flips": 199,
+            "byClass": [
+              {
+                "R": 2,
+                "D": 75
+              },
+              {
+                "R": 117,
+                "D": 5
+              }
+            ]
+          },
+          "cover": 359,
+          "coverDual": 357,
+          "oracle": 0.5495236019429568,
+          "dual": 0.5415369286337028,
+          "differentCodeFromMoment": 169,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-FIFO",
+          "ba": 0.5135446506414256,
+          "absoluteLower": 0.48188872530977767,
+          "vsLAST": {
+            "delta": -0.020488230165649535,
+            "lower": -0.06219681219681221,
+            "repairs": 85,
+            "harms": 120,
+            "flips": 205,
+            "byClass": [
+              {
+                "R": 68,
+                "D": 12
+              },
+              {
+                "R": 17,
+                "D": 108
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.02174928384605803,
+            "lower": -0.0207936507936508,
+            "repairs": 82,
+            "harms": 101,
+            "flips": 183,
+            "byClass": [
+              {
+                "R": 69,
+                "D": 8
+              },
+              {
+                "R": 13,
+                "D": 93
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.01144289450741065,
+            "lower": -0.04775193798449608,
+            "repairs": 80,
+            "harms": 119,
+            "flips": 199,
+            "byClass": [
+              {
+                "R": 75,
+                "D": 2
+              },
+              {
+                "R": 5,
+                "D": 117
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 363,
+          "oracle": 0.541988416988417,
+          "dual": 0.5352316602316602,
+          "differentCodeFromMoment": 169,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-DIFF",
+          "ba": 0.4925270893012831,
+          "absoluteLower": 0.4582949308755762,
+          "vsLAST": {
+            "delta": -0.04150579150579141,
+            "lower": -0.08295377608173807,
+            "repairs": 111,
+            "harms": 143,
+            "flips": 254,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 35
+              },
+              {
+                "R": 46,
+                "D": 108
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.0007317225059160493,
+            "lower": -0.04294078388545082,
+            "repairs": 69,
+            "harms": 85,
+            "flips": 154,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 14
+              },
+              {
+                "R": 20,
+                "D": 71
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.008936355710549269,
+            "lower": -0.04116059379217271,
+            "repairs": 59,
+            "harms": 75,
+            "flips": 134,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 13
+              },
+              {
+                "R": 20,
+                "D": 62
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 363,
+          "oracle": 0.5628969983808694,
+          "dual": 0.5561402416241126,
+          "differentCodeFromMoment": 121,
+          "unseen": 0
+        },
+        {
+          "name": "ROT-VAR-DIFF",
+          "ba": 0.501463445011832,
+          "absoluteLower": 0.465257388921511,
+          "vsLAST": {
+            "delta": -0.03256943579524224,
+            "lower": -0.07339449541284405,
+            "repairs": 79,
+            "harms": 95,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 32
+              },
+              {
+                "R": 43,
+                "D": 63
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.009668078216465313,
+            "lower": -0.04721030042918456,
+            "repairs": 77,
+            "harms": 77,
+            "flips": 154,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 28
+              },
+              {
+                "R": 40,
+                "D": 49
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.008936355710549269,
+            "lower": -0.03162757640369581,
+            "repairs": 75,
+            "harms": 59,
+            "flips": 134,
+            "byClass": [
+              {
+                "R": 13,
+                "D": 39
+              },
+              {
+                "R": 62,
+                "D": 20
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 363,
+          "oracle": 0.5559689874206004,
+          "dual": 0.5492122306638436,
+          "differentCodeFromMoment": 121,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "cal": 365,
+      "cls": [
+        186,
+        179
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150308
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568756
+        },
+        {
+          "name": "VAR-LIFO",
+          "ba": 0.5131405057968416,
+          "absoluteLower": 0.47473925363236197,
+          "vsLAST": {
+            "delta": -0.04317594761818947,
+            "lower": -0.09882214724665625,
+            "repairs": 81,
+            "harms": 98,
+            "flips": 179,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 71
+              },
+              {
+                "R": 51,
+                "D": 27
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0003303898600348623,
+            "lower": -0.041275853775853764,
+            "repairs": 74,
+            "harms": 76,
+            "flips": 150,
+            "byClass": [
+              {
+                "R": 11,
+                "D": 61
+              },
+              {
+                "R": 63,
+                "D": 15
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.028608758334835085,
+            "lower": -0.02818826214933622,
+            "repairs": 100,
+            "harms": 91,
+            "flips": 191,
+            "byClass": [
+              {
+                "R": 32,
+                "D": 65
+              },
+              {
+                "R": 68,
+                "D": 26
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 349,
+          "oracle": 0.5647564125668288,
+          "dual": 0.5647564125668288,
+          "differentCodeFromMoment": 151,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-FIFO",
+          "ba": 0.4845317474620059,
+          "absoluteLower": 0.4412056226347091,
+          "vsLAST": {
+            "delta": -0.07178470595302454,
+            "lower": -0.12971342383107087,
+            "repairs": 92,
+            "harms": 118,
+            "flips": 210,
+            "byClass": [
+              {
+                "R": 49,
+                "D": 57
+              },
+              {
+                "R": 43,
+                "D": 61
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.02893914819486996,
+            "lower": -0.0707957957957958,
+            "repairs": 89,
+            "harms": 100,
+            "flips": 189,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 58
+              },
+              {
+                "R": 48,
+                "D": 42
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.028608758334835085,
+            "lower": -0.08178371547210692,
+            "repairs": 91,
+            "harms": 100,
+            "flips": 191,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 32
+              },
+              {
+                "R": 26,
+                "D": 68
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 353,
+          "oracle": 0.5697573136300835,
+          "dual": 0.5563164534150298,
+          "differentCodeFromMoment": 151,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-LIFO",
+          "ba": 0.5431308944554589,
+          "absoluteLower": 0.511250976386469,
+          "vsLAST": {
+            "delta": -0.0131855589595723,
+            "lower": -0.05985660923002772,
+            "repairs": 91,
+            "harms": 97,
+            "flips": 188,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 68
+              },
+              {
+                "R": 57,
+                "D": 29
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.029659998798582315,
+            "lower": -0.006127230131555247,
+            "repairs": 88,
+            "harms": 79,
+            "flips": 167,
+            "byClass": [
+              {
+                "R": 18,
+                "D": 61
+              },
+              {
+                "R": 70,
+                "D": 18
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.028338439358442942,
+            "lower": -0.026647839932704427,
+            "repairs": 83,
+            "harms": 75,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 11,
+                "D": 68
+              },
+              {
+                "R": 72,
+                "D": 7
+              }
+            ]
+          },
+          "cover": 360,
+          "coverDual": 360,
+          "oracle": 0.5748783564606237,
+          "dual": 0.5667087162852167,
+          "differentCodeFromMoment": 149,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-FIFO",
+          "ba": 0.514792455097015,
+          "absoluteLower": 0.46805380411937786,
+          "vsLAST": {
+            "delta": -0.041523998318015246,
+            "lower": -0.09570406445406446,
+            "repairs": 62,
+            "harms": 76,
+            "flips": 138,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 23
+              },
+              {
+                "R": 16,
+                "D": 53
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.0013215594401393667,
+            "lower": -0.057323596586128144,
+            "repairs": 71,
+            "harms": 70,
+            "flips": 141,
+            "byClass": [
+              {
+                "R": 38,
+                "D": 24
+              },
+              {
+                "R": 33,
+                "D": 46
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.028338439358442942,
+            "lower": -0.077756734006734,
+            "repairs": 75,
+            "harms": 83,
+            "flips": 158,
+            "byClass": [
+              {
+                "R": 68,
+                "D": 11
+              },
+              {
+                "R": 7,
+                "D": 72
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 365,
+          "oracle": 0.5675346909353036,
+          "dual": 0.5675346909353036,
+          "differentCodeFromMoment": 149,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-DIFF",
+          "ba": 0.4725626238961984,
+          "absoluteLower": 0.42887400108153634,
+          "vsLAST": {
+            "delta": -0.08375382951883219,
+            "lower": -0.13930437916741756,
+            "repairs": 77,
+            "harms": 108,
+            "flips": 185,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 63
+              },
+              {
+                "R": 41,
+                "D": 45
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.04090827176067761,
+            "lower": -0.08587557050204177,
+            "repairs": 70,
+            "harms": 86,
+            "flips": 156,
+            "byClass": [
+              {
+                "R": 22,
+                "D": 58
+              },
+              {
+                "R": 48,
+                "D": 28
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.012284495704931819,
+            "lower": -0.04412206403556198,
+            "repairs": 52,
+            "harms": 57,
+            "flips": 109,
+            "byClass": [
+              {
+                "R": 15,
+                "D": 31
+              },
+              {
+                "R": 37,
+                "D": 26
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 349,
+          "oracle": 0.5597404937826636,
+          "dual": 0.5597404937826636,
+          "differentCodeFromMoment": 122,
+          "unseen": 0
+        },
+        {
+          "name": "ROT-VAR-DIFF",
+          "ba": 0.48484711960113,
+          "absoluteLower": 0.4497380780346823,
+          "vsLAST": {
+            "delta": -0.07146933381390037,
+            "lower": -0.12395249291613916,
+            "repairs": 89,
+            "harms": 115,
+            "flips": 204,
+            "byClass": [
+              {
+                "R": 50,
+                "D": 61
+              },
+              {
+                "R": 39,
+                "D": 54
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.028623776055745787,
+            "lower": -0.07096318981564882,
+            "repairs": 73,
+            "harms": 84,
+            "flips": 157,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 51
+              },
+              {
+                "R": 42,
+                "D": 33
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.012284495704931819,
+            "lower": -0.015532055518836744,
+            "repairs": 57,
+            "harms": 52,
+            "flips": 109,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 15
+              },
+              {
+                "R": 26,
+                "D": 37
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 345,
+          "oracle": 0.5570523217396528,
+          "dual": 0.5570523217396528,
+          "differentCodeFromMoment": 122,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130433
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679392
+        },
+        {
+          "name": "VAR-LIFO",
+          "ba": 0.5120807789397761,
+          "absoluteLower": 0.4721270585406897,
+          "vsLAST": {
+            "delta": 0.022133068878470965,
+            "lower": -0.02938256002888608,
+            "repairs": 91,
+            "harms": 81,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 55
+              },
+              {
+                "R": 63,
+                "D": 26
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.009691669671835565,
+            "lower": -0.036512802019473545,
+            "repairs": 98,
+            "harms": 91,
+            "flips": 189,
+            "byClass": [
+              {
+                "R": 21,
+                "D": 75
+              },
+              {
+                "R": 77,
+                "D": 16
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.007452818848419274,
+            "lower": -0.05137444505260599,
+            "repairs": 76,
+            "harms": 77,
+            "flips": 153,
+            "byClass": [
+              {
+                "R": 23,
+                "D": 52
+              },
+              {
+                "R": 53,
+                "D": 25
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 350,
+          "oracle": 0.5121859598509436,
+          "dual": 0.49872280322154094,
+          "differentCodeFromMoment": 127,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-FIFO",
+          "ba": 0.5195335977881946,
+          "absoluteLower": 0.47644180464085634,
+          "vsLAST": {
+            "delta": 0.029585887726890216,
+            "lower": -0.027402402402402395,
+            "repairs": 76,
+            "harms": 65,
+            "flips": 141,
+            "byClass": [
+              {
+                "R": 39,
+                "D": 37
+              },
+              {
+                "R": 37,
+                "D": 28
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.01714448852025484,
+            "lower": -0.039842013576019714,
+            "repairs": 87,
+            "harms": 79,
+            "flips": 166,
+            "byClass": [
+              {
+                "R": 28,
+                "D": 53
+              },
+              {
+                "R": 59,
+                "D": 26
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.007452818848419274,
+            "lower": -0.04782791564020909,
+            "repairs": 77,
+            "harms": 76,
+            "flips": 153,
+            "byClass": [
+              {
+                "R": 52,
+                "D": 23
+              },
+              {
+                "R": 25,
+                "D": 53
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 355,
+          "oracle": 0.5424780622670994,
+          "dual": 0.5396532035100372,
+          "differentCodeFromMoment": 127,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-LIFO",
+          "ba": 0.5257092198581557,
+          "absoluteLower": 0.4880845053492005,
+          "vsLAST": {
+            "delta": 0.03576150979685054,
+            "lower": -0.023646565544456783,
+            "repairs": 90,
+            "harms": 75,
+            "flips": 165,
+            "byClass": [
+              {
+                "R": 30,
+                "D": 55
+              },
+              {
+                "R": 60,
+                "D": 20
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.023320110590215173,
+            "lower": -0.012629903285877306,
+            "repairs": 100,
+            "harms": 88,
+            "flips": 188,
+            "byClass": [
+              {
+                "R": 20,
+                "D": 72
+              },
+              {
+                "R": 80,
+                "D": 16
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.015656929919461472,
+            "lower": -0.04667931117533723,
+            "repairs": 91,
+            "harms": 83,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 29,
+                "D": 63
+              },
+              {
+                "R": 62,
+                "D": 20
+              }
+            ]
+          },
+          "cover": 359,
+          "coverDual": 358,
+          "oracle": 0.5317195576391394,
+          "dual": 0.5288946988820772,
+          "differentCodeFromMoment": 142,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-FIFO",
+          "ba": 0.5100522899386938,
+          "absoluteLower": 0.46152073732718907,
+          "vsLAST": {
+            "delta": 0.020104579877389096,
+            "lower": -0.04607843137254902,
+            "repairs": 68,
+            "harms": 61,
+            "flips": 129,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 26
+              },
+              {
+                "R": 33,
+                "D": 35
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": 0.00766318067075371,
+            "lower": -0.04620789047018559,
+            "repairs": 103,
+            "harms": 99,
+            "flips": 202,
+            "byClass": [
+              {
+                "R": 41,
+                "D": 59
+              },
+              {
+                "R": 62,
+                "D": 40
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.015656929919461472,
+            "lower": -0.07852852852852853,
+            "repairs": 83,
+            "harms": 91,
+            "flips": 174,
+            "byClass": [
+              {
+                "R": 63,
+                "D": 29
+              },
+              {
+                "R": 20,
+                "D": 62
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 364,
+          "oracle": 0.52249368914533,
+          "dual": 0.5196688303882678,
+          "differentCodeFromMoment": 142,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-DIFF",
+          "ba": 0.4813078495011412,
+          "absoluteLower": 0.44914563458519474,
+          "vsLAST": {
+            "delta": -0.008639860560163488,
+            "lower": -0.05505279034690802,
+            "repairs": 73,
+            "harms": 76,
+            "flips": 149,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 39
+              },
+              {
+                "R": 38,
+                "D": 37
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.02108125976679888,
+            "lower": -0.06075637325637326,
+            "repairs": 82,
+            "harms": 88,
+            "flips": 170,
+            "byClass": [
+              {
+                "R": 27,
+                "D": 58
+              },
+              {
+                "R": 55,
+                "D": 30
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.017445005409304007,
+            "lower": -0.04645977429923553,
+            "repairs": 46,
+            "harms": 52,
+            "flips": 98,
+            "byClass": [
+              {
+                "R": 17,
+                "D": 26
+              },
+              {
+                "R": 29,
+                "D": 26
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 364,
+          "oracle": 0.5290149056376968,
+          "dual": 0.5261900468806346,
+          "differentCodeFromMoment": 139,
+          "unseen": 0
+        },
+        {
+          "name": "ROT-VAR-DIFF",
+          "ba": 0.498752854910445,
+          "absoluteLower": 0.46066654624277575,
+          "vsLAST": {
+            "delta": 0.00880514484914051,
+            "lower": -0.037752083081753415,
+            "repairs": 62,
+            "harms": 59,
+            "flips": 121,
+            "byClass": [
+              {
+                "R": 34,
+                "D": 29
+              },
+              {
+                "R": 28,
+                "D": 30
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.0036362543574948707,
+            "lower": -0.044570135746606315,
+            "repairs": 86,
+            "harms": 86,
+            "flips": 172,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 53
+              },
+              {
+                "R": 55,
+                "D": 33
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.017445005409304007,
+            "lower": -0.0099835134640044,
+            "repairs": 52,
+            "harms": 46,
+            "flips": 98,
+            "byClass": [
+              {
+                "R": 26,
+                "D": 17
+              },
+              {
+                "R": 26,
+                "D": 29
+              }
+            ]
+          },
+          "cover": 365,
+          "coverDual": 364,
+          "oracle": 0.5430941218896501,
+          "dual": 0.5402692631325879,
+          "differentCodeFromMoment": 139,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "cal": 365,
+      "cls": [
+        333,
+        398
+      ],
+      "result": [
+        {
+          "name": "LAST",
+          "ba": 0.5736188449756288
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585683
+        },
+        {
+          "name": "VAR-LIFO",
+          "ba": 0.5016637240255317,
+          "absoluteLower": 0.4762191450933174,
+          "vsLAST": {
+            "delta": -0.07195512095009592,
+            "lower": -0.11173716012084596,
+            "repairs": 172,
+            "harms": 208,
+            "flips": 380,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 144
+              },
+              {
+                "R": 137,
+                "D": 64
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.028260672733034595,
+            "lower": -0.06146281974096549,
+            "repairs": 180,
+            "harms": 182,
+            "flips": 362,
+            "byClass": [
+              {
+                "R": 31,
+                "D": 136
+              },
+              {
+                "R": 149,
+                "D": 46
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.006224817782606711,
+            "lower": -0.039934931036062875,
+            "repairs": 158,
+            "harms": 153,
+            "flips": 311,
+            "byClass": [
+              {
+                "R": 40,
+                "D": 91
+              },
+              {
+                "R": 118,
+                "D": 62
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 699,
+          "oracle": 0.573618844975629,
+          "dual": 0.573618844975629,
+          "differentCodeFromMoment": 276,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-FIFO",
+          "ba": 0.5078885418081396,
+          "absoluteLower": 0.4800731192522233,
+          "vsLAST": {
+            "delta": -0.06573030316748915,
+            "lower": -0.11129708708250718,
+            "repairs": 200,
+            "harms": 241,
+            "flips": 441,
+            "byClass": [
+              {
+                "R": 67,
+                "D": 125
+              },
+              {
+                "R": 133,
+                "D": 116
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.022035854950427817,
+            "lower": -0.05908882783882786,
+            "repairs": 174,
+            "harms": 181,
+            "flips": 355,
+            "byClass": [
+              {
+                "R": 54,
+                "D": 108
+              },
+              {
+                "R": 120,
+                "D": 73
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.006224817782606711,
+            "lower": -0.0331813576494428,
+            "repairs": 153,
+            "harms": 158,
+            "flips": 311,
+            "byClass": [
+              {
+                "R": 91,
+                "D": 40
+              },
+              {
+                "R": 62,
+                "D": 118
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 699,
+          "oracle": 0.5806660932289074,
+          "dual": 0.573618844975629,
+          "differentCodeFromMoment": 276,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-LIFO",
+          "ba": 0.4999170024295642,
+          "absoluteLower": 0.4774497915877247,
+          "vsLAST": {
+            "delta": -0.07370184254606371,
+            "lower": -0.1129864732109121,
+            "repairs": 171,
+            "harms": 208,
+            "flips": 379,
+            "byClass": [
+              {
+                "R": 36,
+                "D": 147
+              },
+              {
+                "R": 135,
+                "D": 61
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.030007394329002516,
+            "lower": -0.05800626399564256,
+            "repairs": 188,
+            "harms": 191,
+            "flips": 379,
+            "byClass": [
+              {
+                "R": 35,
+                "D": 142
+              },
+              {
+                "R": 153,
+                "D": 49
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.02483513664418187,
+            "lower": -0.05392083025802471,
+            "repairs": 207,
+            "harms": 193,
+            "flips": 400,
+            "byClass": [
+              {
+                "R": 12,
+                "D": 185
+              },
+              {
+                "R": 195,
+                "D": 8
+              }
+            ]
+          },
+          "cover": 727,
+          "coverDual": 721,
+          "oracle": 0.5761314077896993,
+          "dual": 0.573618844975629,
+          "differentCodeFromMoment": 283,
+          "unseen": 0
+        },
+        {
+          "name": "MEAN-FIFO",
+          "ba": 0.5247521390737488,
+          "absoluteLower": 0.49635759087130793,
+          "vsLAST": {
+            "delta": -0.04886670590188159,
+            "lower": -0.08203515305659011,
+            "repairs": 113,
+            "harms": 164,
+            "flips": 277,
+            "byClass": [
+              {
+                "R": 92,
+                "D": 30
+              },
+              {
+                "R": 21,
+                "D": 134
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.005172257684820407,
+            "lower": -0.039522240276997314,
+            "repairs": 136,
+            "harms": 153,
+            "flips": 289,
+            "byClass": [
+              {
+                "R": 92,
+                "D": 26
+              },
+              {
+                "R": 44,
+                "D": 127
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.02483513664418187,
+            "lower": -0.0059607346039506435,
+            "repairs": 193,
+            "harms": 207,
+            "flips": 400,
+            "byClass": [
+              {
+                "R": 185,
+                "D": 12
+              },
+              {
+                "R": 8,
+                "D": 195
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 727,
+          "oracle": 0.573618844975629,
+          "dual": 0.573618844975629,
+          "differentCodeFromMoment": 283,
+          "unseen": 0
+        },
+        {
+          "name": "VAR-DIFF",
+          "ba": 0.51368705388806,
+          "absoluteLower": 0.4886786435633033,
+          "vsLAST": {
+            "delta": -0.05993179108756988,
+            "lower": -0.09228851963746228,
+            "repairs": 90,
+            "harms": 142,
+            "flips": 232,
+            "byClass": [
+              {
+                "R": 55,
+                "D": 33
+              },
+              {
+                "R": 35,
+                "D": 109
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.016237342870508698,
+            "lower": -0.048503200985843514,
+            "repairs": 124,
+            "harms": 142,
+            "flips": 266,
+            "byClass": [
+              {
+                "R": 74,
+                "D": 48
+              },
+              {
+                "R": 50,
+                "D": 94
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": -0.007232106478337629,
+            "lower": -0.034340095737405964,
+            "repairs": 86,
+            "harms": 90,
+            "flips": 176,
+            "byClass": [
+              {
+                "R": 37,
+                "D": 46
+              },
+              {
+                "R": 49,
+                "D": 44
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 727,
+          "oracle": 0.5736188449756289,
+          "dual": 0.5736188449756289,
+          "differentCodeFromMoment": 273,
+          "unseen": 0
+        },
+        {
+          "name": "ROT-VAR-DIFF",
+          "ba": 0.5209191603663977,
+          "absoluteLower": 0.49051155115511696,
+          "vsLAST": {
+            "delta": -0.052699684609232224,
+            "lower": -0.09071067602735566,
+            "repairs": 103,
+            "harms": 151,
+            "flips": 254,
+            "byClass": [
+              {
+                "R": 65,
+                "D": 34
+              },
+              {
+                "R": 38,
+                "D": 117
+              }
+            ]
+          },
+          "vsCOUNT": {
+            "delta": -0.009005236392171077,
+            "lower": -0.03840256167410812,
+            "repairs": 125,
+            "harms": 139,
+            "flips": 264,
+            "byClass": [
+              {
+                "R": 75,
+                "D": 40
+              },
+              {
+                "R": 50,
+                "D": 99
+              }
+            ]
+          },
+          "vsMatchedMoment": {
+            "delta": 0.007232106478337629,
+            "lower": -0.021640826873385005,
+            "repairs": 90,
+            "harms": 86,
+            "flips": 176,
+            "byClass": [
+              {
+                "R": 46,
+                "D": 37
+              },
+              {
+                "R": 44,
+                "D": 49
+              }
+            ]
+          },
+          "cover": 731,
+          "coverDual": 727,
+          "oracle": 0.573618844975629,
+          "dual": 0.573618844975629,
+          "differentCodeFromMoment": 273,
+          "unseen": 0
+        }
+      ]
+    }
+  ]
+}
