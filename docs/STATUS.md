@@ -6574,3 +6574,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · J+1 : contacts avec les niveaux médians antérieurs
 
 - [48 évaluations/rejeux](../results/experiments/20261231_d1_prior_midpoint_level_contacts/REPORT.md),12/12 parents exacts,36 autres. MID-BODY récent55,354 vs CLOSE-BODY55,688 LAST57,362 COUNT52,992 ;88R87D vsLAST tous R hausse/D non-hausse, b−4,731 ;288 codes103 décisions vs témoin. MID-RANGE51,329 vs CLOSE55,426, b−7,552 ; MID-WICK54,386 cap58,943. 2/18 réels b positive vs clôtures (2015/16),0 conjoint LAST/COUNT,0 BA/cap≥60.945 géom,6561 fixtures,116 préfixes,deux reprises. **836 lots,103 829 évaluations/rejeux (264 H1,572 autres),6 741 historiques relus,1 633 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 237
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_237.md) : recodage sans changement de token 60,055→59,022 avec4 dégâts et Brier meilleur ;157/162 non-résolutions même heure ;290/287 coupes distinctes mais décisions identiques ; contenu online Brier −2,69 % sans gain BA, profondeur TRAIN inverse selon période. **836 lots,103 829 évaluations/rejeux (264 H1,572 autres),6 761 historiques relus,1 613 restant.** Aucun nouveau backtest, réserve fermée.
