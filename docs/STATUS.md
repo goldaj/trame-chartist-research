@@ -6510,3 +6510,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 229
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_229.md) : courbure réelle 415→57 oppositions certifiées, ZEC 4R0D devient5R5D, amplitude marginale et priors non transportés, ancre mobile188 mots/0 réparations, Brent éditions et forme vs calendrier. **827 lots,103 257 évaluations/rejeux (262 H1,565 autres),6 601 historiques relus,1 773 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · J1 : enveloppe causale trois séances
+
+- [48 évaluations/rejeux](../results/experiments/20261231_d1_three_day_envelope/REPORT.md),12/12 témoins exacts,36 nouveaux (18 réels/18 nuls). REJECT récent53,228 vs LAST57,362 COUNT52,992,159R180D,b−7,933/−3,503/−.475 nul,649/731 cap57,420. ACCEPT2017 53,894 b+3,173 nul mais−4,356 LAST/−2,570 COUNT. PRESSURE récente731/731 mais cap LAST. 4/36 b positives LAST,0 COUNT,0 conjointes,0 alias,0 BA/cap double≥60.525 géométries/6561 fixtures/116 préfixes/deux reprises. **828 lots,103 305 évaluations/rejeux (262 H1,566 autres),6 601 historiques relus,1 773 restant.** Réserve fermée.
