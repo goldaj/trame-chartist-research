@@ -7,3 +7,8 @@ Protocole [préenregistré](PROTOCOL.md), commit a9b1c814e7dd3c8edbf19deba6d5a8f
 ## Reproduction
 
 `node check.js <fichier pré-2022 exactement épinglé par le parent D1 amplitude>`. Voir [sortie agrégée](metrics.json), sans observations brutes ni décisions par origine.
+
+
+## Correctif du départage numérique — contrôle du 31 décembre
+
+Le contrôle multi-actifs a révélé que des sommes de probabilités mathématiquement égales peuvent produire des argmax différents à cause de l'arrondi. [Code corrigé](check_fixed.js) : première classe à moins de 1e-12 du maximum pour tous les bras, sans modifier les probabilités, le seuil directionnel ou les paramètres. [Agrégats corrigés](metrics_fixed.json), deux exécutions identiques, 7/72 scores exactitude modifiés; résultats initiaux conservés. Borne positive exacte toujours 1/54 et logloss 6/54, aucune simultanée. Exemple 2015 roulant FACT 8,219→7,945% uniquement par départage, JOINT reste 10,959%, borne maintenant +0,548pp (18R/7D), mais logloss dégrade. Fenêtre récente et conclusion inchangées. Les champs R/D des différences de logloss ne sont pas interprétables comme décomptes de réparations; utiliser uniquement leur gain et borne. Ce correctif n'est pas une nouvelle grammaire ni une nouvelle simulation comptabilisée.

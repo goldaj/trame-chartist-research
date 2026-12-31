@@ -6747,3 +6747,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Multi-actifs : erreurs passées des pairs
 
 - [64 scores](../results/experiments/20261231_world_peer_error_breadth/REPORT.md),16SHA,188 préfixes,8/8 LAST,0/48 bornes positives LAST/CAL-LAST,21 alias,14/16 oracles PEER≥60,0 score≥60. BTC récent PEER52,671→55,832 online,46R49D,b−4,008 vsLAST57,362, LAG55,631 ; menu oracle68,696→63,141. **861 lots,107 483 évaluations/rejeux (272 H1,589 autres),7 041 historiques relus,1 333 restant.** Réserve fermée.
+
+
+- Correctif de départage J+1 [token conjoint](../results/experiments/20261231_d1_joint_token_shrinkage/REPORT.md#correctif-du-départage-numérique--contrôle-du-31-décembre) : 7/72 exactitudes changées, aucune probabilité ou BA changée ; 1/54 exact positif et 6/54 logloss,0 les deux. 2015 roulant7,945→10,959%,b+.548pp après égalités ; récent inchangé. **861 lots,107 483 évaluations/rejeux (272 H1,589 autres),7 041 historiques relus,1 333 restant.** Pas de nouvelle simulation comptée, réserve fermée.
