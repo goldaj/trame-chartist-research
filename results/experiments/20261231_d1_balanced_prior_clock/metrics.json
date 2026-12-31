@@ -1,0 +1,3752 @@
+{
+  "pairs": 225,
+  "codes": 25,
+  "perms": 25,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LINEAR-LAST",
+          "ba": 0.44058781103498007,
+          "balancedBrier": 0.25287171096627203,
+          "prior": 0.5802292263610315,
+          "calPrior": 0.4520547945205479,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25294520735002773,
+              "logloss": 0.6990416413966855,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.44058781103498007,
+              "naiveBA": 0.44058781103498007,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4410958904109589,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.256476780196924,
+              "logloss": 0.7063823413098046,
+              "priorOnlyBrier": 0.25401886166667736,
+              "priorOnlyLogloss": 0.7013113756060699,
+              "ba": 0.44058781103498007,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.059412188965019715,
+                "lower": 0.016779130015664553,
+                "repairs": 102,
+                "harms": 75,
+                "flips": 177,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 75
+                  },
+                  {
+                    "R": 102,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.25688066374761637,
+              "logloss": 0.7070301788828678,
+              "priorOnlyBrier": 0.25374366672921844,
+              "priorOnlyLogloss": 0.7006646879049264,
+              "ba": 0.44058781103498007,
+              "naiveBA": 0.49999999999999784,
+              "naiveAgainstBalanced": {
+                "delta": 0.05941218896501994,
+                "lower": 0.016779130015664535,
+                "repairs": 102,
+                "harms": 86,
+                "flips": 188,
+                "byClass": [
+                  {
+                    "R": 102,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 86
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4849315068493151,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2540977275479692,
+              "logloss": 0.7014112295687344,
+              "priorOnlyBrier": 0.2509215700054626,
+              "priorOnlyLogloss": 0.6950013650884239,
+              "ba": 0.44058781103498007,
+              "naiveBA": 0.5254537805024633,
+              "naiveAgainstBalanced": {
+                "delta": 0.08486596946748416,
+                "lower": 0.04829460157329006,
+                "repairs": 79,
+                "harms": 52,
+                "flips": 131,
+                "byClass": [
+                  {
+                    "R": 79,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 52
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5095890410958904
+            }
+          ]
+        },
+        {
+          "name": "RAW4",
+          "ba": 0.476634811876427,
+          "balancedBrier": 0.25364825258201956,
+          "prior": 0.5802292263610315,
+          "calPrior": 0.4520547945205479,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.253861436754593,
+              "logloss": 0.7008885977959718,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.476634811876427,
+              "naiveBA": 0.476634811876427,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.473972602739726,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.2566326275805579,
+              "logloss": 0.7067236811151331,
+              "priorOnlyBrier": 0.25401886166667736,
+              "priorOnlyLogloss": 0.7013113756060699,
+              "ba": 0.476634811876427,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.023365188123572564,
+                "lower": -0.013196214051692757,
+                "repairs": 115,
+                "harms": 100,
+                "flips": 215,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 100
+                  },
+                  {
+                    "R": 115,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2581945464980815,
+              "logloss": 0.7097483999980282,
+              "priorOnlyBrier": 0.25374366672921844,
+              "priorOnlyLogloss": 0.7006646879049264,
+              "ba": 0.476634811876427,
+              "naiveBA": 0.49999999999999784,
+              "naiveAgainstBalanced": {
+                "delta": 0.023365188123572692,
+                "lower": -0.013196214051692738,
+                "repairs": 77,
+                "harms": 73,
+                "flips": 150,
+                "byClass": [
+                  {
+                    "R": 77,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 73
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4849315068493151,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2553472212441739,
+              "logloss": 0.7039802679180331,
+              "priorOnlyBrier": 0.2509215700054626,
+              "priorOnlyLogloss": 0.6950013650884239,
+              "ba": 0.476634811876427,
+              "naiveBA": 0.5081740593821363,
+              "naiveAgainstBalanced": {
+                "delta": 0.03153924750570986,
+                "lower": -0.00046540956041316375,
+                "repairs": 49,
+                "harms": 40,
+                "flips": 89,
+                "byClass": [
+                  {
+                    "R": 49,
+                    "D": 3
+                  },
+                  {
+                    "R": 0,
+                    "D": 37
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4986301369863014,
+              "priorOnlyAccuracy": 0.5095890410958904
+            }
+          ]
+        },
+        {
+          "name": "CROSS4",
+          "ba": 0.4658312297151095,
+          "balancedBrier": 0.2532353178392113,
+          "prior": 0.5802292263610315,
+          "calPrior": 0.4520547945205479,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25338435222964023,
+              "logloss": 0.6999281439458561,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.4658312297151095,
+              "naiveBA": 0.4658312297151095,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.46301369863013697,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.2565042579747295,
+              "logloss": 0.7064514081150429,
+              "priorOnlyBrier": 0.25401886166667736,
+              "priorOnlyLogloss": 0.7013113756060699,
+              "ba": 0.4658312297151095,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.034168770284889995,
+                "lower": -0.003535170413343048,
+                "repairs": 118,
+                "harms": 99,
+                "flips": 217,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 99
+                  },
+                  {
+                    "R": 118,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.25753040303478697,
+              "logloss": 0.7083856175654866,
+              "priorOnlyBrier": 0.25374366672921844,
+              "priorOnlyLogloss": 0.7006646879049264,
+              "ba": 0.4658312297151095,
+              "naiveBA": 0.49999999999999784,
+              "naiveAgainstBalanced": {
+                "delta": 0.03416877028489011,
+                "lower": -0.003535170413342982,
+                "repairs": 78,
+                "harms": 70,
+                "flips": 148,
+                "byClass": [
+                  {
+                    "R": 78,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 70
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4849315068493151,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2547710785792402,
+              "logloss": 0.7027987323185582,
+              "priorOnlyBrier": 0.2509215700054626,
+              "priorOnlyLogloss": 0.6950013650884239,
+              "ba": 0.4658312297151095,
+              "naiveBA": 0.5030201947349432,
+              "naiveAgainstBalanced": {
+                "delta": 0.03718896501983412,
+                "lower": -0.0062530062530062585,
+                "repairs": 58,
+                "harms": 47,
+                "flips": 105,
+                "byClass": [
+                  {
+                    "R": 54,
+                    "D": 6
+                  },
+                  {
+                    "R": 4,
+                    "D": 41
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4931506849315068,
+              "priorOnlyAccuracy": 0.5095890410958904
+            }
+          ]
+        },
+        {
+          "name": "SCALAR",
+          "ba": 0.44291681692511115,
+          "balancedBrier": 0.2521747762410838,
+          "prior": 0.5802292263610315,
+          "calPrior": 0.4520547945205479,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2521830375166676,
+              "logloss": 0.6975181283010461,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.44291681692511115,
+              "naiveBA": 0.44291681692511115,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4438356164383562,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.2560662184611852,
+              "logloss": 0.7055548646174652,
+              "priorOnlyBrier": 0.25401886166667736,
+              "priorOnlyLogloss": 0.7013113756060699,
+              "ba": 0.44291681692511115,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.05708318307488869,
+                "lower": 0.01732598747591522,
+                "repairs": 99,
+                "harms": 73,
+                "flips": 172,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 73
+                  },
+                  {
+                    "R": 99,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.25590843209525355,
+              "logloss": 0.7050803253464921,
+              "priorOnlyBrier": 0.25374366672921844,
+              "priorOnlyLogloss": 0.7006646879049264,
+              "ba": 0.44291681692511115,
+              "naiveBA": 0.49999999999999784,
+              "naiveAgainstBalanced": {
+                "delta": 0.05708318307488896,
+                "lower": 0.01732598747591525,
+                "repairs": 104,
+                "harms": 89,
+                "flips": 193,
+                "byClass": [
+                  {
+                    "R": 104,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 89
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4849315068493151,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.25317257116767544,
+              "logloss": 0.6995640847995311,
+              "priorOnlyBrier": 0.2509215700054626,
+              "priorOnlyLogloss": 0.6950013650884239,
+              "ba": 0.44291681692511115,
+              "naiveBA": 0.5149957927635526,
+              "naiveAgainstBalanced": {
+                "delta": 0.07207897583844221,
+                "lower": 0.038571428571428555,
+                "repairs": 73,
+                "harms": 50,
+                "flips": 123,
+                "byClass": [
+                  {
+                    "R": 68,
+                    "D": 2
+                  },
+                  {
+                    "R": 5,
+                    "D": 48
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5068493150684932,
+              "priorOnlyAccuracy": 0.5095890410958904
+            }
+          ]
+        },
+        {
+          "name": "PERM-SCALAR",
+          "ba": 0.44058781103498007,
+          "balancedBrier": 0.2529465930684671,
+          "prior": 0.5802292263610315,
+          "calPrior": 0.4520547945205479,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2530786723728326,
+              "logloss": 0.699310813209014,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.44058781103498007,
+              "naiveBA": 0.44058781103498007,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4410958904109589,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.256307552672973,
+              "logloss": 0.7060293986692883,
+              "priorOnlyBrier": 0.25401886166667736,
+              "priorOnlyLogloss": 0.7013113756060699,
+              "ba": 0.44058781103498007,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.059412188965019715,
+                "lower": 0.016779130015664553,
+                "repairs": 102,
+                "harms": 75,
+                "flips": 177,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 75
+                  },
+                  {
+                    "R": 102,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2571914422828642,
+              "logloss": 0.7076688254701136,
+              "priorOnlyBrier": 0.25374366672921844,
+              "priorOnlyLogloss": 0.7006646879049264,
+              "ba": 0.44058781103498007,
+              "naiveBA": 0.49999999999999784,
+              "naiveAgainstBalanced": {
+                "delta": 0.05941218896501994,
+                "lower": 0.016779130015664535,
+                "repairs": 102,
+                "harms": 86,
+                "flips": 188,
+                "byClass": [
+                  {
+                    "R": 102,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 86
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4849315068493151,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2543588658696093,
+              "logloss": 0.7019459940554799,
+              "priorOnlyBrier": 0.2509215700054626,
+              "priorOnlyLogloss": 0.6950013650884239,
+              "ba": 0.44058781103498007,
+              "naiveBA": 0.5199693472773159,
+              "naiveAgainstBalanced": {
+                "delta": 0.0793815362423369,
+                "lower": 0.04271771771771771,
+                "repairs": 79,
+                "harms": 54,
+                "flips": 133,
+                "byClass": [
+                  {
+                    "R": 78,
+                    "D": 0
+                  },
+                  {
+                    "R": 1,
+                    "D": 54
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5095890410958904,
+              "priorOnlyAccuracy": 0.5095890410958904
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        0.44058781103498007,
+        0.5527407140281279,
+        0.45337480466402164
+      ],
+      "distinctJoint": 18
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "cal": 365,
+      "cls": [
+        156,
+        210
+      ],
+      "result": [
+        {
+          "name": "LINEAR-LAST",
+          "ba": 0.46932234432234327,
+          "balancedBrier": 0.2516092599421636,
+          "prior": 0.5362182502351834,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2513479092560209,
+              "logloss": 0.6958450592505101,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599468,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.46932234432234327,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4808743169398907,
+              "priorOnlyAccuracy": 0.4262295081967213
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24742660697531488,
+              "logloss": 0.6879963136202955,
+              "priorOnlyBrier": 0.24596808538589116,
+              "priorOnlyLogloss": 0.6850715069630826,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.4999999999999988,
+              "naiveAgainstBalanced": {
+                "delta": 0.0306776556776557,
+                "lower": -0.004720406681191025,
+                "repairs": 95,
+                "harms": 61,
+                "flips": 156,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 61
+                  },
+                  {
+                    "R": 95,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5737704918032787,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24940118369812475,
+              "logloss": 0.6919470029441009,
+              "priorOnlyBrier": 0.24800383918491017,
+              "priorOnlyLogloss": 0.6891537184026947,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.46932234432234327,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4808743169398907,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2472321765669817,
+              "logloss": 0.6876523347919655,
+              "priorOnlyBrier": 0.2457105088926371,
+              "priorOnlyLogloss": 0.6845619295556576,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.5196886446886435,
+              "naiveAgainstBalanced": {
+                "delta": 0.05036630036630029,
+                "lower": 0.019948659264528535,
+                "repairs": 75,
+                "harms": 40,
+                "flips": 115,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 40
+                  },
+                  {
+                    "R": 75,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5765027322404371,
+              "priorOnlyAccuracy": 0.5737704918032787
+            }
+          ]
+        },
+        {
+          "name": "RAW4",
+          "ba": 0.45851648351648244,
+          "balancedBrier": 0.2511769786717731,
+          "prior": 0.5362182502351834,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25085325935120184,
+              "logloss": 0.6948545475785556,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599468,
+              "ba": 0.45851648351648244,
+              "naiveBA": 0.45851648351648244,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.45901639344262296,
+              "priorOnlyAccuracy": 0.4262295081967213
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24695432556665498,
+              "logloss": 0.6870664151864897,
+              "priorOnlyBrier": 0.24596808538589116,
+              "priorOnlyLogloss": 0.6850715069630826,
+              "ba": 0.45851648351648244,
+              "naiveBA": 0.5260073260073247,
+              "naiveAgainstBalanced": {
+                "delta": 0.06749084249084242,
+                "lower": 0.022685185185185152,
+                "repairs": 97,
+                "harms": 51,
+                "flips": 148,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 51
+                  },
+                  {
+                    "R": 97,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5846994535519126,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24891607305683908,
+              "logloss": 0.6909822638550949,
+              "priorOnlyBrier": 0.24800383918491017,
+              "priorOnlyLogloss": 0.6891537184026947,
+              "ba": 0.45851648351648244,
+              "naiveBA": 0.5149267399267387,
+              "naiveAgainstBalanced": {
+                "delta": 0.05641025641025629,
+                "lower": 0.026774933590920064,
+                "repairs": 56,
+                "harms": 24,
+                "flips": 80,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 24
+                  },
+                  {
+                    "R": 56,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.546448087431694,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24683487962813558,
+              "logloss": 0.686874521985428,
+              "priorOnlyBrier": 0.2457105088926371,
+              "priorOnlyLogloss": 0.6845619295556576,
+              "ba": 0.45851648351648244,
+              "naiveBA": 0.5236263736263723,
+              "naiveAgainstBalanced": {
+                "delta": 0.06510989010988995,
+                "lower": 0.030057692920664264,
+                "repairs": 96,
+                "harms": 51,
+                "flips": 147,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 51
+                  },
+                  {
+                    "R": 96,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5819672131147541,
+              "priorOnlyAccuracy": 0.5737704918032787
+            }
+          ]
+        },
+        {
+          "name": "CROSS4",
+          "ba": 0.4409340659340649,
+          "balancedBrier": 0.25109356410996647,
+          "prior": 0.5362182502351834,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25052517438797817,
+              "logloss": 0.6941973879527894,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599468,
+              "ba": 0.4409340659340649,
+              "naiveBA": 0.4409340659340649,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4426229508196721,
+              "priorOnlyAccuracy": 0.4262295081967213
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.2467498188675349,
+              "logloss": 0.6866523958060058,
+              "priorOnlyBrier": 0.24596808538589116,
+              "priorOnlyLogloss": 0.6850715069630826,
+              "ba": 0.4409340659340649,
+              "naiveBA": 0.5219780219780207,
+              "naiveAgainstBalanced": {
+                "delta": 0.08104395604395612,
+                "lower": 0.04025589015447027,
+                "repairs": 100,
+                "harms": 49,
+                "flips": 149,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 49
+                  },
+                  {
+                    "R": 100,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5819672131147541,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2486389833109914,
+              "logloss": 0.6904261120632748,
+              "priorOnlyBrier": 0.24800383918491017,
+              "priorOnlyLogloss": 0.6891537184026947,
+              "ba": 0.4409340659340649,
+              "naiveBA": 0.514285714285713,
+              "naiveAgainstBalanced": {
+                "delta": 0.07335164835164834,
+                "lower": 0.032469969969969974,
+                "repairs": 86,
+                "harms": 41,
+                "flips": 127,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 41
+                  },
+                  {
+                    "R": 86,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5655737704918032,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24664143125214905,
+              "logloss": 0.6864756359282895,
+              "priorOnlyBrier": 0.2457105088926371,
+              "priorOnlyLogloss": 0.6845619295556576,
+              "ba": 0.4409340659340649,
+              "naiveBA": 0.5130952380952368,
+              "naiveAgainstBalanced": {
+                "delta": 0.07216117216117202,
+                "lower": 0.03711311110414248,
+                "repairs": 103,
+                "harms": 54,
+                "flips": 157,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 54
+                  },
+                  {
+                    "R": 103,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5765027322404371,
+              "priorOnlyAccuracy": 0.5737704918032787
+            }
+          ]
+        },
+        {
+          "name": "SCALAR",
+          "ba": 0.46932234432234327,
+          "balancedBrier": 0.2513909108568988,
+          "prior": 0.5362182502351834,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2510484755585325,
+              "logloss": 0.6952461341634889,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599468,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.46932234432234327,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4808743169398907,
+              "priorOnlyAccuracy": 0.4262295081967213
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24717496754172683,
+              "logloss": 0.6874848004237573,
+              "priorOnlyBrier": 0.24596808538589116,
+              "priorOnlyLogloss": 0.6850715069630826,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.4999999999999988,
+              "naiveAgainstBalanced": {
+                "delta": 0.0306776556776557,
+                "lower": -0.004720406681191025,
+                "repairs": 95,
+                "harms": 61,
+                "flips": 156,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 61
+                  },
+                  {
+                    "R": 95,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5737704918032787,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24912161657086226,
+              "logloss": 0.6913846330752698,
+              "priorOnlyBrier": 0.24800383918491017,
+              "priorOnlyLogloss": 0.6891537184026947,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.4863553113553102,
+              "naiveAgainstBalanced": {
+                "delta": 0.017032967032967042,
+                "lower": -0.007848699763593378,
+                "repairs": 26,
+                "harms": 14,
+                "flips": 40,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 14
+                  },
+                  {
+                    "R": 26,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5136612021857924,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24697146722200078,
+              "logloss": 0.6871213478784828,
+              "priorOnlyBrier": 0.2457105088926371,
+              "priorOnlyLogloss": 0.6845619295556576,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.52124542124542,
+              "naiveAgainstBalanced": {
+                "delta": 0.051923076923076815,
+                "lower": 0.017858786707171132,
+                "repairs": 77,
+                "harms": 41,
+                "flips": 118,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 41
+                  },
+                  {
+                    "R": 77,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5792349726775956,
+              "priorOnlyAccuracy": 0.5737704918032787
+            }
+          ]
+        },
+        {
+          "name": "PERM-SCALAR",
+          "ba": 0.46932234432234327,
+          "balancedBrier": 0.2527856176916514,
+          "prior": 0.5362182502351834,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2525323538387593,
+              "logloss": 0.6982188859023989,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599468,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.46932234432234327,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4808743169398907,
+              "priorOnlyAccuracy": 0.4262295081967213
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24858651653426886,
+              "logloss": 0.6903361239277311,
+              "priorOnlyBrier": 0.24596808538589116,
+              "priorOnlyLogloss": 0.6850715069630826,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.4984432234432222,
+              "naiveAgainstBalanced": {
+                "delta": 0.029120879120879142,
+                "lower": -0.007721046077210404,
+                "repairs": 93,
+                "harms": 60,
+                "flips": 153,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 60
+                  },
+                  {
+                    "R": 93,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5710382513661202,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2505773168394385,
+              "logloss": 0.6943069656441527,
+              "priorOnlyBrier": 0.24800383918491017,
+              "priorOnlyLogloss": 0.6891537184026947,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.4725274725274714,
+              "naiveAgainstBalanced": {
+                "delta": 0.0032051282051282267,
+                "lower": -0.03888290229885057,
+                "repairs": 35,
+                "harms": 25,
+                "flips": 60,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 25
+                  },
+                  {
+                    "R": 35,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5081967213114754,
+              "priorOnlyAccuracy": 0.5737704918032787
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24840581849798687,
+              "logloss": 0.6900131629089239,
+              "priorOnlyBrier": 0.2457105088926371,
+              "priorOnlyLogloss": 0.6845619295556576,
+              "ba": 0.46932234432234327,
+              "naiveBA": 0.5060439560439548,
+              "naiveAgainstBalanced": {
+                "delta": 0.03672161172161172,
+                "lower": -0.0009929078014184194,
+                "repairs": 76,
+                "harms": 45,
+                "flips": 121,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 45
+                  },
+                  {
+                    "R": 76,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5655737704918032,
+              "priorOnlyAccuracy": 0.5737704918032787
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        0.46932234432234327,
+        0.5495421245421231,
+        0.5289377289377276
+      ],
+      "distinctJoint": 15
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "cal": 366,
+      "cls": [
+        148,
+        217
+      ],
+      "result": [
+        {
+          "name": "LINEAR-LAST",
+          "ba": 0.5340328808070743,
+          "balancedBrier": 0.24994364636643082,
+          "prior": 0.530812324929972,
+          "calPrior": 0.5737704918032787,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.24992520675894198,
+              "logloss": 0.692997593972222,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.5340328808070743,
+              "naiveBA": 0.5340328808070743,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5506849315068493,
+              "priorOnlyAccuracy": 0.4054794520547945
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24505675186042483,
+              "logloss": 0.6832489806644909,
+              "priorOnlyBrier": 0.24512460369589675,
+              "priorOnlyLogloss": 0.6833852220300071,
+              "ba": 0.5340328808070743,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": -0.03403288080707434,
+                "lower": -0.06168554378273049,
+                "repairs": 82,
+                "harms": 66,
+                "flips": 148,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 66
+                  },
+                  {
+                    "R": 82,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24143889156573056,
+              "logloss": 0.6759375344548323,
+              "priorOnlyBrier": 0.2414964308460324,
+              "priorOnlyLogloss": 0.6760551875421241,
+              "ba": 0.5340328808070743,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": -0.03403288080707434,
+                "lower": -0.06168554378273049,
+                "repairs": 82,
+                "harms": 66,
+                "flips": 148,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 66
+                  },
+                  {
+                    "R": 82,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24146017071636788,
+              "logloss": 0.6759910858409186,
+              "priorOnlyBrier": 0.2415079406165213,
+              "priorOnlyLogloss": 0.6760914157941419,
+              "ba": 0.5340328808070743,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": -0.03403288080707434,
+                "lower": -0.06168554378273049,
+                "repairs": 82,
+                "harms": 66,
+                "flips": 148,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 66
+                  },
+                  {
+                    "R": 82,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            }
+          ]
+        },
+        {
+          "name": "RAW4",
+          "ba": 0.4619971353842319,
+          "balancedBrier": 0.2510252077580464,
+          "prior": 0.530812324929972,
+          "calPrior": 0.5737704918032787,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25053778047859643,
+              "logloss": 0.6942232273618788,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.4619971353842319,
+              "naiveBA": 0.4619971353842319,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.473972602739726,
+              "priorOnlyAccuracy": 0.4054794520547945
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.2458088440024153,
+              "logloss": 0.6847566806102524,
+              "priorOnlyBrier": 0.24512460369589675,
+              "priorOnlyLogloss": 0.6833852220300071,
+              "ba": 0.4619971353842319,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.03800286461576765,
+                "lower": 0.0061904761904762184,
+                "repairs": 103,
+                "harms": 59,
+                "flips": 162,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 59
+                  },
+                  {
+                    "R": 103,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24236522993765974,
+              "logloss": 0.677834127876166,
+              "priorOnlyBrier": 0.2414964308460324,
+              "priorOnlyLogloss": 0.6760551875421241,
+              "ba": 0.4619971353842319,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.03800286461576765,
+                "lower": 0.0061904761904762184,
+                "repairs": 103,
+                "harms": 59,
+                "flips": 162,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 59
+                  },
+                  {
+                    "R": 103,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2425167110864993,
+              "logloss": 0.6782354498329004,
+              "priorOnlyBrier": 0.2415079406165213,
+              "priorOnlyLogloss": 0.6760914157941419,
+              "ba": 0.4619971353842319,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.03800286461576765,
+                "lower": 0.0061904761904762184,
+                "repairs": 103,
+                "harms": 59,
+                "flips": 162,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 59
+                  },
+                  {
+                    "R": 103,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            }
+          ]
+        },
+        {
+          "name": "CROSS4",
+          "ba": 0.4656868850417235,
+          "balancedBrier": 0.2504540822934357,
+          "prior": 0.530812324929972,
+          "calPrior": 0.5737704918032787,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.250157509749958,
+              "logloss": 0.6934619682347691,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.4656868850417235,
+              "naiveBA": 0.4656868850417235,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4821917808219178,
+              "priorOnlyAccuracy": 0.4054794520547945
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24537659471143453,
+              "logloss": 0.6838855112915511,
+              "priorOnlyBrier": 0.24512460369589675,
+              "priorOnlyLogloss": 0.6833852220300071,
+              "ba": 0.4656868850417235,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.03431311495827613,
+                "lower": -0.00171484566389024,
+                "repairs": 97,
+                "harms": 56,
+                "flips": 153,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 56
+                  },
+                  {
+                    "R": 97,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "CAL",
+              "brier": 0.241868939141132,
+              "logloss": 0.6768106225250049,
+              "priorOnlyBrier": 0.2414964308460324,
+              "priorOnlyLogloss": 0.6760551875421241,
+              "ba": 0.4656868850417235,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.03431311495827613,
+                "lower": -0.00171484566389024,
+                "repairs": 97,
+                "harms": 56,
+                "flips": 153,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 56
+                  },
+                  {
+                    "R": 97,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24197411569125105,
+              "logloss": 0.6770717570818511,
+              "priorOnlyBrier": 0.2415079406165213,
+              "priorOnlyLogloss": 0.6760914157941419,
+              "ba": 0.4656868850417235,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.03431311495827613,
+                "lower": -0.00171484566389024,
+                "repairs": 97,
+                "harms": 56,
+                "flips": 153,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 56
+                  },
+                  {
+                    "R": 97,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            }
+          ]
+        },
+        {
+          "name": "SCALAR",
+          "ba": 0.5275407896375645,
+          "balancedBrier": 0.24923061699314886,
+          "prior": 0.530812324929972,
+          "calPrior": 0.5737704918032787,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.24960121022587062,
+              "logloss": 0.6923491538882071,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.5275407896375645,
+              "naiveBA": 0.5275407896375645,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4931506849315068,
+              "priorOnlyAccuracy": 0.4054794520547945
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24461801966701704,
+              "logloss": 0.6823649599989204,
+              "priorOnlyBrier": 0.24512460369589675,
+              "priorOnlyLogloss": 0.6833852220300071,
+              "ba": 0.5275407896375645,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": -0.02754078963756381,
+                "lower": -0.06471852036368173,
+                "repairs": 142,
+                "harms": 105,
+                "flips": 247,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 105
+                  },
+                  {
+                    "R": 142,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24084580178457188,
+              "logloss": 0.6747226812088893,
+              "priorOnlyBrier": 0.2414964308460324,
+              "priorOnlyLogloss": 0.6760551875421241,
+              "ba": 0.5275407896375645,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": -0.02754078963756381,
+                "lower": -0.06471852036368173,
+                "repairs": 142,
+                "harms": 105,
+                "flips": 247,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 105
+                  },
+                  {
+                    "R": 142,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24074453206396806,
+              "logloss": 0.6744958463586364,
+              "priorOnlyBrier": 0.2415079406165213,
+              "priorOnlyLogloss": 0.6760914157941419,
+              "ba": 0.5275407896375645,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": -0.02754078963756381,
+                "lower": -0.06471852036368173,
+                "repairs": 142,
+                "harms": 105,
+                "flips": 247,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 105
+                  },
+                  {
+                    "R": 142,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            }
+          ]
+        },
+        {
+          "name": "PERM-SCALAR",
+          "ba": 0.49409951426080434,
+          "balancedBrier": 0.25033072385591354,
+          "prior": 0.530812324929972,
+          "calPrior": 0.5737704918032787,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2501027550230033,
+              "logloss": 0.6933527495535224,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.49409951426080434,
+              "naiveBA": 0.49409951426080434,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5095890410958904,
+              "priorOnlyAccuracy": 0.4054794520547945
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.245298432937983,
+              "logloss": 0.6837325894392803,
+              "priorOnlyBrier": 0.24512460369589675,
+              "priorOnlyLogloss": 0.6833852220300071,
+              "ba": 0.49409951426080434,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.005900485739195424,
+                "lower": -0.040320121951219506,
+                "repairs": 92,
+                "harms": 61,
+                "flips": 153,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 61
+                  },
+                  {
+                    "R": 92,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24176216591062377,
+              "logloss": 0.6765983408972932,
+              "priorOnlyBrier": 0.2414964308460324,
+              "priorOnlyLogloss": 0.6760551875421241,
+              "ba": 0.49409951426080434,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.005900485739195424,
+                "lower": -0.040320121951219506,
+                "repairs": 92,
+                "harms": 61,
+                "flips": 153,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 61
+                  },
+                  {
+                    "R": 92,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24184755784617087,
+              "logloss": 0.676811300813954,
+              "priorOnlyBrier": 0.2415079406165213,
+              "priorOnlyLogloss": 0.6760914157941419,
+              "ba": 0.49409951426080434,
+              "naiveBA": 0.49999999999999845,
+              "naiveAgainstBalanced": {
+                "delta": 0.005900485739195424,
+                "lower": -0.040320121951219506,
+                "repairs": 92,
+                "harms": 61,
+                "flips": 153,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 61
+                  },
+                  {
+                    "R": 92,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5945205479452055,
+              "priorOnlyAccuracy": 0.5945205479452055
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        0.5340328808070743,
+        0.4917953667953665,
+        0.46707248723377737
+      ],
+      "distinctJoint": 15
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "cal": 365,
+      "cls": [
+        186,
+        179
+      ],
+      "result": [
+        {
+          "name": "LINEAR-LAST",
+          "ba": 0.5563164534150308,
+          "balancedBrier": 0.24951528018290436,
+          "prior": 0.5395763656633222,
+          "calPrior": 0.5945205479452055,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.24952331454840973,
+              "logloss": 0.6921937849277477,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.5563164534150308,
+              "naiveBA": 0.5563164534150308,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5561643835616439,
+              "priorOnlyAccuracy": 0.5095890410958904
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.25188341502819883,
+              "logloss": 0.6969219845765389,
+              "priorOnlyBrier": 0.25232528751266126,
+              "priorOnlyLogloss": 0.6978107919409116,
+              "ba": 0.5563164534150308,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": -0.056316453415029756,
+                "lower": -0.08846640173410401,
+                "repairs": 78,
+                "harms": 102,
+                "flips": 180,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 102
+                  },
+                  {
+                    "R": 78,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "CAL",
+              "brier": 0.26035974596507294,
+              "logloss": 0.7142121422678356,
+              "priorOnlyBrier": 0.2607468568211674,
+              "priorOnlyLogloss": 0.7150121228869694,
+              "ba": 0.5563164534150308,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": -0.056316453415029756,
+                "lower": -0.08846640173410401,
+                "repairs": 78,
+                "harms": 102,
+                "flips": 180,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 102
+                  },
+                  {
+                    "R": 78,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2524979861407395,
+              "logloss": 0.6981886139307466,
+              "priorOnlyBrier": 0.2529564353070292,
+              "priorOnlyLogloss": 0.6991080060414429,
+              "ba": 0.5563164534150308,
+              "naiveBA": 0.5061722832942888,
+              "naiveAgainstBalanced": {
+                "delta": -0.050144170120742494,
+                "lower": -0.08503125375646112,
+                "repairs": 77,
+                "harms": 98,
+                "flips": 175,
+                "byClass": [
+                  {
+                    "R": 6,
+                    "D": 87
+                  },
+                  {
+                    "R": 71,
+                    "D": 11
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4986301369863014,
+              "priorOnlyAccuracy": 0.4904109589041096
+            }
+          ]
+        },
+        {
+          "name": "RAW4",
+          "ba": 0.46117919144590697,
+          "balancedBrier": 0.25129906564035315,
+          "prior": 0.5395763656633222,
+          "calPrior": 0.5945205479452055,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25129042805539065,
+              "logloss": 0.6957302417796314,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.46117919144590697,
+              "naiveBA": 0.46117919144590697,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4602739726027397,
+              "priorOnlyAccuracy": 0.5095890410958904
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.25356989239589894,
+              "logloss": 0.7003234790908928,
+              "priorOnlyBrier": 0.25232528751266126,
+              "priorOnlyLogloss": 0.6978107919409116,
+              "ba": 0.46117919144590697,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": 0.03882080855409378,
+                "lower": -0.000617953819256039,
+                "repairs": 88,
+                "harms": 77,
+                "flips": 165,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 77
+                  },
+                  {
+                    "R": 88,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "CAL",
+              "brier": 0.26188616886781896,
+              "logloss": 0.7174149313148757,
+              "priorOnlyBrier": 0.2607468568211674,
+              "priorOnlyLogloss": 0.7150121228869694,
+              "ba": 0.46117919144590697,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": 0.03882080855409378,
+                "lower": -0.000617953819256039,
+                "repairs": 88,
+                "harms": 77,
+                "flips": 165,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 77
+                  },
+                  {
+                    "R": 88,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.25419937288390193,
+              "logloss": 0.7016412669236856,
+              "priorOnlyBrier": 0.2529564353070292,
+              "priorOnlyLogloss": 0.6991080060414429,
+              "ba": 0.46117919144590697,
+              "naiveBA": 0.4822490538835837,
+              "naiveAgainstBalanced": {
+                "delta": 0.02106986243767644,
+                "lower": -0.01171663762542811,
+                "repairs": 60,
+                "harms": 54,
+                "flips": 114,
+                "byClass": [
+                  {
+                    "R": 5,
+                    "D": 46
+                  },
+                  {
+                    "R": 55,
+                    "D": 8
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4767123287671233,
+              "priorOnlyAccuracy": 0.4904109589041096
+            }
+          ]
+        },
+        {
+          "name": "CROSS4",
+          "ba": 0.47894515528323495,
+          "balancedBrier": 0.2510421940123542,
+          "prior": 0.5395763656633222,
+          "calPrior": 0.5945205479452055,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25103012827649307,
+              "logloss": 0.6952092021840118,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.47894515528323495,
+              "naiveBA": 0.47894515528323495,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4794520547945205,
+              "priorOnlyAccuracy": 0.5095890410958904
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.2532976831538197,
+              "logloss": 0.6997740308931504,
+              "priorOnlyBrier": 0.25232528751266126,
+              "priorOnlyLogloss": 0.6978107919409116,
+              "ba": 0.47894515528323495,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": 0.021054844716765758,
+                "lower": -0.018093093093093097,
+                "repairs": 98,
+                "harms": 94,
+                "flips": 192,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 94
+                  },
+                  {
+                    "R": 98,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2616053918807164,
+              "logloss": 0.7168271576091669,
+              "priorOnlyBrier": 0.2607468568211674,
+              "priorOnlyLogloss": 0.7150121228869694,
+              "ba": 0.47894515528323495,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": 0.021054844716765758,
+                "lower": -0.018093093093093097,
+                "repairs": 98,
+                "harms": 94,
+                "flips": 192,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 94
+                  },
+                  {
+                    "R": 98,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.25390807424023354,
+              "logloss": 0.7010421183090405,
+              "priorOnlyBrier": 0.2529564353070292,
+              "priorOnlyLogloss": 0.6991080060414429,
+              "ba": 0.47894515528323495,
+              "naiveBA": 0.49300174205562675,
+              "naiveAgainstBalanced": {
+                "delta": 0.014056586772391414,
+                "lower": -0.018871607014172474,
+                "repairs": 64,
+                "harms": 61,
+                "flips": 125,
+                "byClass": [
+                  {
+                    "R": 4,
+                    "D": 58
+                  },
+                  {
+                    "R": 60,
+                    "D": 3
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4876712328767123,
+              "priorOnlyAccuracy": 0.4904109589041096
+            }
+          ]
+        },
+        {
+          "name": "SCALAR",
+          "ba": 0.5500991169580115,
+          "balancedBrier": 0.2491932426532952,
+          "prior": 0.5395763656633222,
+          "calPrior": 0.5945205479452055,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.24920650097089486,
+              "logloss": 0.6915596395142304,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.5500991169580115,
+              "naiveBA": 0.5500991169580115,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5506849315068493,
+              "priorOnlyAccuracy": 0.5095890410958904
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.25158734862820525,
+              "logloss": 0.6963286943051661,
+              "priorOnlyBrier": 0.25232528751266126,
+              "priorOnlyLogloss": 0.6978107919409116,
+              "ba": 0.5500991169580115,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": -0.05009911695801049,
+                "lower": -0.07657589663084169,
+                "repairs": 86,
+                "harms": 108,
+                "flips": 194,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 108
+                  },
+                  {
+                    "R": 86,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "CAL",
+              "brier": 0.26009170422528133,
+              "logloss": 0.7136713977852718,
+              "priorOnlyBrier": 0.2607468568211674,
+              "priorOnlyLogloss": 0.7150121228869694,
+              "ba": 0.5500991169580115,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": -0.05009911695801049,
+                "lower": -0.07657589663084169,
+                "repairs": 86,
+                "harms": 108,
+                "flips": 194,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 108
+                  },
+                  {
+                    "R": 86,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2521139778635978,
+              "logloss": 0.6974113641268288,
+              "priorOnlyBrier": 0.2529564353070292,
+              "priorOnlyLogloss": 0.6991080060414429,
+              "ba": 0.5500991169580115,
+              "naiveBA": 0.5194028954165931,
+              "naiveAgainstBalanced": {
+                "delta": -0.030696221541418916,
+                "lower": -0.058992654142581986,
+                "repairs": 74,
+                "harms": 88,
+                "flips": 162,
+                "byClass": [
+                  {
+                    "R": 4,
+                    "D": 84
+                  },
+                  {
+                    "R": 70,
+                    "D": 4
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5123287671232877,
+              "priorOnlyAccuracy": 0.4904109589041096
+            }
+          ]
+        },
+        {
+          "name": "PERM-SCALAR",
+          "ba": 0.5563164534150308,
+          "balancedBrier": 0.2495366917660364,
+          "prior": 0.5395763656633222,
+          "calPrior": 0.5945205479452055,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2495450966469372,
+              "logloss": 0.6922373524505419,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.5563164534150308,
+              "naiveBA": 0.5563164534150308,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5561643835616439,
+              "priorOnlyAccuracy": 0.5095890410958904
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.2519065609491643,
+              "logloss": 0.6969686411070273,
+              "priorOnlyBrier": 0.25232528751266126,
+              "priorOnlyLogloss": 0.6978107919409116,
+              "ba": 0.5563164534150308,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": -0.056316453415029756,
+                "lower": -0.08846640173410401,
+                "repairs": 78,
+                "harms": 102,
+                "flips": 180,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 102
+                  },
+                  {
+                    "R": 78,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "CAL",
+              "brier": 0.260384206945712,
+              "logloss": 0.7142630736594152,
+              "priorOnlyBrier": 0.2607468568211674,
+              "priorOnlyLogloss": 0.7150121228869694,
+              "ba": 0.5563164534150308,
+              "naiveBA": 0.500000000000002,
+              "naiveAgainstBalanced": {
+                "delta": -0.056316453415029756,
+                "lower": -0.08846640173410401,
+                "repairs": 78,
+                "harms": 102,
+                "flips": 180,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 102
+                  },
+                  {
+                    "R": 78,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4904109589041096
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.25252096831029375,
+              "logloss": 0.6982354179195548,
+              "priorOnlyBrier": 0.2529564353070292,
+              "priorOnlyLogloss": 0.6991080060414429,
+              "ba": 0.5563164534150308,
+              "naiveBA": 0.5061722832942888,
+              "naiveAgainstBalanced": {
+                "delta": -0.050144170120742494,
+                "lower": -0.08503125375646112,
+                "repairs": 77,
+                "harms": 98,
+                "flips": 175,
+                "byClass": [
+                  {
+                    "R": 6,
+                    "D": 87
+                  },
+                  {
+                    "R": 71,
+                    "D": 11
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4986301369863014,
+              "priorOnlyAccuracy": 0.4904109589041096
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        0.5563164534150308,
+        0.5134708956568756,
+        0.48411125127650706
+      ],
+      "distinctJoint": 16
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "result": [
+        {
+          "name": "LINEAR-LAST",
+          "ba": 0.48994771006130433,
+          "balancedBrier": 0.2500504655328619,
+          "prior": 0.5488652153774896,
+          "calPrior": 0.4904109589041096,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2500547996252767,
+              "logloss": 0.6932567807839695,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.48994771006130433,
+              "naiveBA": 0.48994771006130433,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.25095527377331056,
+              "logloss": 0.6950721494857044,
+              "priorOnlyBrier": 0.2509151589474431,
+              "priorOnlyLogloss": 0.6949910200607186,
+              "ba": 0.48994771006130433,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.010052289938694366,
+                "lower": -0.03511021554619285,
+                "repairs": 93,
+                "harms": 84,
+                "flips": 177,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 84
+                  },
+                  {
+                    "R": 93,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2504384843629803,
+              "logloss": 0.6940243185564494,
+              "priorOnlyBrier": 0.25038093450928955,
+              "priorOnlyLogloss": 0.6939091542803033,
+              "ba": 0.48994771006130433,
+              "naiveBA": 0.49999999999999784,
+              "naiveAgainstBalanced": {
+                "delta": 0.010052289938694673,
+                "lower": -0.03511021554619277,
+                "repairs": 93,
+                "harms": 95,
+                "flips": 188,
+                "byClass": [
+                  {
+                    "R": 93,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 95
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4849315068493151,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.25157035417916646,
+              "logloss": 0.696296840993035,
+              "priorOnlyBrier": 0.2515204534606717,
+              "priorOnlyLogloss": 0.6961978932044833,
+              "ba": 0.48994771006130433,
+              "naiveBA": 0.4959730736867424,
+              "naiveAgainstBalanced": {
+                "delta": 0.006025363625435596,
+                "lower": -0.04609022556390983,
+                "repairs": 90,
+                "harms": 85,
+                "flips": 175,
+                "byClass": [
+                  {
+                    "R": 25,
+                    "D": 69
+                  },
+                  {
+                    "R": 65,
+                    "D": 16
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5041095890410959,
+              "priorOnlyAccuracy": 0.5068493150684932
+            }
+          ]
+        },
+        {
+          "name": "RAW4",
+          "ba": 0.48945185719437345,
+          "balancedBrier": 0.25113464375473543,
+          "prior": 0.5488652153774896,
+          "calPrior": 0.4904109589041096,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25113705064315844,
+              "logloss": 0.6954233949128401,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.48945185719437345,
+              "naiveBA": 0.48945185719437345,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4904109589041096,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.25202487191738016,
+              "logloss": 0.6972411823158787,
+              "priorOnlyBrier": 0.2509151589474431,
+              "priorOnlyLogloss": 0.6949910200607186,
+              "ba": 0.48945185719437345,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.010548142805625497,
+                "lower": -0.03964956647398843,
+                "repairs": 90,
+                "harms": 81,
+                "flips": 171,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 81
+                  },
+                  {
+                    "R": 90,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2515195461379657,
+              "logloss": 0.6961896191014822,
+              "priorOnlyBrier": 0.25038093450928955,
+              "priorOnlyLogloss": 0.6939091542803033,
+              "ba": 0.48945185719437345,
+              "naiveBA": 0.47062447409544284,
+              "naiveAgainstBalanced": {
+                "delta": -0.018827383098930055,
+                "lower": -0.05502803400253216,
+                "repairs": 47,
+                "harms": 57,
+                "flips": 104,
+                "byClass": [
+                  {
+                    "R": 47,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 57
+                  }
+                ]
+              },
+              "rawAccuracy": 0.46301369863013697,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.25266122324795093,
+              "logloss": 0.698484126094057,
+              "priorOnlyBrier": 0.2515204534606717,
+              "priorOnlyLogloss": 0.6961978932044833,
+              "ba": 0.48945185719437345,
+              "naiveBA": 0.4562597667988951,
+              "naiveAgainstBalanced": {
+                "delta": -0.03319209039548023,
+                "lower": -0.07877432140283445,
+                "repairs": 61,
+                "harms": 70,
+                "flips": 131,
+                "byClass": [
+                  {
+                    "R": 7,
+                    "D": 63
+                  },
+                  {
+                    "R": 54,
+                    "D": 7
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4657534246575342,
+              "priorOnlyAccuracy": 0.5068493150684932
+            }
+          ]
+        },
+        {
+          "name": "CROSS4",
+          "ba": 0.47683014785430866,
+          "balancedBrier": 0.2510827579784763,
+          "prior": 0.5488652153774896,
+          "calPrior": 0.4904109589041096,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25106890347905275,
+              "logloss": 0.6952866690191406,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.47683014785430866,
+              "naiveBA": 0.47683014785430866,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4794520547945205,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.25200966173737427,
+              "logloss": 0.6972103790519816,
+              "priorOnlyBrier": 0.2509151589474431,
+              "priorOnlyLogloss": 0.6949910200607186,
+              "ba": 0.47683014785430866,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.023169852145690416,
+                "lower": -0.018541390528979376,
+                "repairs": 82,
+                "harms": 69,
+                "flips": 151,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 69
+                  },
+                  {
+                    "R": 82,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.25144106005127265,
+              "logloss": 0.6960321023912824,
+              "priorOnlyBrier": 0.25038093450928955,
+              "priorOnlyLogloss": 0.6939091542803033,
+              "ba": 0.47683014785430866,
+              "naiveBA": 0.48357675201346145,
+              "naiveAgainstBalanced": {
+                "delta": 0.0067466041591537716,
+                "lower": -0.026491259686429992,
+                "repairs": 73,
+                "harms": 75,
+                "flips": 148,
+                "byClass": [
+                  {
+                    "R": 73,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 75
+                  }
+                ]
+              },
+              "rawAccuracy": 0.473972602739726,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2526029932883407,
+              "logloss": 0.6983668144232875,
+              "priorOnlyBrier": 0.2515204534606717,
+              "priorOnlyLogloss": 0.6961978932044833,
+              "ba": 0.47683014785430866,
+              "naiveBA": 0.475372640942422,
+              "naiveAgainstBalanced": {
+                "delta": -0.0014575069118884635,
+                "lower": -0.04101609416286335,
+                "repairs": 63,
+                "harms": 61,
+                "flips": 124,
+                "byClass": [
+                  {
+                    "R": 11,
+                    "D": 52
+                  },
+                  {
+                    "R": 52,
+                    "D": 9
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4849315068493151,
+              "priorOnlyAccuracy": 0.5068493150684932
+            }
+          ]
+        },
+        {
+          "name": "SCALAR",
+          "ba": 0.471165404495732,
+          "balancedBrier": 0.25115051535267274,
+          "prior": 0.5488652153774896,
+          "calPrior": 0.4904109589041096,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25106610371702376,
+              "logloss": 0.6952807412091593,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.471165404495732,
+              "naiveBA": 0.471165404495732,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4712328767123288,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.25222979460938066,
+              "logloss": 0.6976596456964743,
+              "priorOnlyBrier": 0.2509151589474431,
+              "priorOnlyLogloss": 0.6949910200607186,
+              "ba": 0.471165404495732,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.028834595504267167,
+                "lower": -0.010490786352855348,
+                "repairs": 99,
+                "harms": 83,
+                "flips": 182,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 83
+                  },
+                  {
+                    "R": 99,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.25139434303678887,
+              "logloss": 0.6959370030099647,
+              "priorOnlyBrier": 0.25038093450928955,
+              "priorOnlyLogloss": 0.6939091542803033,
+              "ba": 0.471165404495732,
+              "naiveBA": 0.46797992547181044,
+              "naiveAgainstBalanced": {
+                "delta": -0.003185479023921141,
+                "lower": -0.03220720720720718,
+                "repairs": 29,
+                "harms": 32,
+                "flips": 61,
+                "byClass": [
+                  {
+                    "R": 29,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 32
+                  }
+                ]
+              },
+              "rawAccuracy": 0.46301369863013697,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2526423963835672,
+              "logloss": 0.6984535939834001,
+              "priorOnlyBrier": 0.2515204534606717,
+              "priorOnlyLogloss": 0.6961978932044833,
+              "ba": 0.471165404495732,
+              "naiveBA": 0.45543334535400987,
+              "naiveAgainstBalanced": {
+                "delta": -0.01573205914172379,
+                "lower": -0.06463414634146342,
+                "repairs": 77,
+                "harms": 79,
+                "flips": 156,
+                "byClass": [
+                  {
+                    "R": 4,
+                    "D": 67
+                  },
+                  {
+                    "R": 73,
+                    "D": 12
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4657534246575342,
+              "priorOnlyAccuracy": 0.5068493150684932
+            }
+          ]
+        },
+        {
+          "name": "PERM-SCALAR",
+          "ba": 0.4774612333213113,
+          "balancedBrier": 0.2500720396593387,
+          "prior": 0.5488652153774896,
+          "calPrior": 0.4904109589041096,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.25007757453905893,
+              "logloss": 0.6933023293506332,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.6931471805599467,
+              "ba": 0.4774612333213113,
+              "naiveBA": 0.4774612333213113,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.473972602739726,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.2509736831502975,
+              "logloss": 0.6951096295880599,
+              "priorOnlyBrier": 0.2509151589474431,
+              "priorOnlyLogloss": 0.6949910200607186,
+              "ba": 0.4774612333213113,
+              "naiveBA": 0.5000000000000012,
+              "naiveAgainstBalanced": {
+                "delta": 0.02253876667868708,
+                "lower": -0.016685069316648257,
+                "repairs": 120,
+                "harms": 105,
+                "flips": 225,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 105
+                  },
+                  {
+                    "R": 120,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5150684931506849,
+              "priorOnlyAccuracy": 0.5150684931506849
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2504620502060297,
+              "logloss": 0.6940714356141766,
+              "priorOnlyBrier": 0.25038093450928955,
+              "priorOnlyLogloss": 0.6939091542803033,
+              "ba": 0.4774612333213113,
+              "naiveBA": 0.49999999999999784,
+              "naiveAgainstBalanced": {
+                "delta": 0.022538766678687344,
+                "lower": -0.016685069316648232,
+                "repairs": 72,
+                "harms": 68,
+                "flips": 140,
+                "byClass": [
+                  {
+                    "R": 72,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 68
+                  }
+                ]
+              },
+              "rawAccuracy": 0.4849315068493151,
+              "priorOnlyAccuracy": 0.4849315068493151
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2515892338820774,
+              "logloss": 0.6963351285718188,
+              "priorOnlyBrier": 0.2515204534606717,
+              "priorOnlyLogloss": 0.6961978932044833,
+              "ba": 0.4774612333213113,
+              "naiveBA": 0.49863264815482755,
+              "naiveAgainstBalanced": {
+                "delta": 0.02117141483351341,
+                "lower": -0.029687784729393145,
+                "repairs": 113,
+                "harms": 101,
+                "flips": 214,
+                "byClass": [
+                  {
+                    "R": 23,
+                    "D": 88
+                  },
+                  {
+                    "R": 90,
+                    "D": 13
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5068493150684932,
+              "priorOnlyAccuracy": 0.5068493150684932
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        0.48994771006130433,
+        0.5023891092679392,
+        0.4729835316744791
+      ],
+      "distinctJoint": 16
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "cal": 365,
+      "cls": [
+        333,
+        398
+      ],
+      "result": [
+        {
+          "name": "LINEAR-LAST",
+          "ba": 0.5736188449756288,
+          "balancedBrier": 0.249298278652439,
+          "prior": 0.5404120443740095,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.24930791625109797,
+              "logloss": 0.6917629636216984,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.693147180559947,
+              "ba": 0.5736188449756288,
+              "naiveBA": 0.5736188449756288,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5690834473324213,
+              "priorOnlyAccuracy": 0.45554035567715456
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24734864551986532,
+              "logloss": 0.6878301034217078,
+              "priorOnlyBrier": 0.24803972309203148,
+              "priorOnlyLogloss": 0.6892216309251433,
+              "ba": 0.5736188449756288,
+              "naiveBA": 0.4999999999999963,
+              "naiveAgainstBalanced": {
+                "delta": -0.07361884497562912,
+                "lower": -0.10466285593310044,
+                "repairs": 190,
+                "harms": 208,
+                "flips": 398,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 208
+                  },
+                  {
+                    "R": 190,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5444596443228454,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24819451706350923,
+              "logloss": 0.6895340655731829,
+              "priorOnlyBrier": 0.2488871797939112,
+              "priorOnlyLogloss": 0.690920934767981,
+              "ba": 0.5736188449756288,
+              "naiveBA": 0.4999999999999963,
+              "naiveAgainstBalanced": {
+                "delta": -0.07361884497562912,
+                "lower": -0.10466285593310044,
+                "repairs": 190,
+                "harms": 208,
+                "flips": 398,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 208
+                  },
+                  {
+                    "R": 190,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5444596443228454,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24918103466437858,
+              "logloss": 0.6915247320566561,
+              "priorOnlyBrier": 0.24987697503553374,
+              "priorOnlyLogloss": 0.6929245273194231,
+              "ba": 0.5736188449756288,
+              "naiveBA": 0.5095635836841824,
+              "naiveAgainstBalanced": {
+                "delta": -0.06405526129144248,
+                "lower": -0.09908447210571424,
+                "repairs": 170,
+                "harms": 188,
+                "flips": 358,
+                "byClass": [
+                  {
+                    "R": 6,
+                    "D": 175
+                  },
+                  {
+                    "R": 164,
+                    "D": 13
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5444596443228454,
+              "priorOnlyAccuracy": 0.5294117647058824
+            }
+          ]
+        },
+        {
+          "name": "RAW4",
+          "ba": 0.5440792551345315,
+          "balancedBrier": 0.24952618059510648,
+          "prior": 0.5404120443740095,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2495299477962603,
+              "logloss": 0.6922070138229547,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.693147180559947,
+              "ba": 0.5440792551345315,
+              "naiveBA": 0.5440792551345315,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5417236662106704,
+              "priorOnlyAccuracy": 0.45554035567715456
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24757252381376194,
+              "logloss": 0.6882813041411959,
+              "priorOnlyBrier": 0.24803972309203148,
+              "priorOnlyLogloss": 0.6892216309251433,
+              "ba": 0.5440792551345315,
+              "naiveBA": 0.4999999999999963,
+              "naiveAgainstBalanced": {
+                "delta": -0.04407925513453167,
+                "lower": -0.07270030787714961,
+                "repairs": 192,
+                "harms": 190,
+                "flips": 382,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 190
+                  },
+                  {
+                    "R": 192,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5444596443228454,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24841776554102546,
+              "logloss": 0.6899809036320851,
+              "priorOnlyBrier": 0.2488871797939112,
+              "priorOnlyLogloss": 0.690920934767981,
+              "ba": 0.5440792551345315,
+              "naiveBA": 0.5044743235697974,
+              "naiveAgainstBalanced": {
+                "delta": -0.039604931564730696,
+                "lower": -0.0688896462925094,
+                "repairs": 186,
+                "harms": 182,
+                "flips": 368,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 182
+                  },
+                  {
+                    "R": 186,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5471956224350205,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.2494063750978951,
+              "logloss": 0.6919786597642129,
+              "priorOnlyBrier": 0.24987697503553374,
+              "priorOnlyLogloss": 0.6929245273194231,
+              "ba": 0.5440792551345315,
+              "naiveBA": 0.48973848220078986,
+              "naiveAgainstBalanced": {
+                "delta": -0.054340772933738,
+                "lower": -0.08815148106486707,
+                "repairs": 163,
+                "harms": 176,
+                "flips": 339,
+                "byClass": [
+                  {
+                    "R": 7,
+                    "D": 162
+                  },
+                  {
+                    "R": 156,
+                    "D": 14
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5239398084815321,
+              "priorOnlyAccuracy": 0.5294117647058824
+            }
+          ]
+        },
+        {
+          "name": "CROSS4",
+          "ba": 0.5395445696953234,
+          "balancedBrier": 0.24940766611799936,
+          "prior": 0.5404120443740095,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.2494722183372013,
+              "logloss": 0.6920906669611857,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.693147180559947,
+              "ba": 0.5395445696953234,
+              "naiveBA": 0.5395445696953234,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5362517099863201,
+              "priorOnlyAccuracy": 0.45554035567715456
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24746559659637557,
+              "logloss": 0.6880592055774395,
+              "priorOnlyBrier": 0.24803972309203148,
+              "priorOnlyLogloss": 0.6892216309251433,
+              "ba": 0.5395445696953234,
+              "naiveBA": 0.4999999999999963,
+              "naiveAgainstBalanced": {
+                "delta": -0.03954456969532359,
+                "lower": -0.06895072044807812,
+                "repairs": 198,
+                "harms": 192,
+                "flips": 390,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 192
+                  },
+                  {
+                    "R": 198,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5444596443228454,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24834188920468944,
+              "logloss": 0.689825384550228,
+              "priorOnlyBrier": 0.2488871797939112,
+              "priorOnlyLogloss": 0.690920934767981,
+              "ba": 0.5395445696953234,
+              "naiveBA": 0.4995133324279024,
+              "naiveAgainstBalanced": {
+                "delta": -0.04003123726741826,
+                "lower": -0.07009843642147592,
+                "repairs": 151,
+                "harms": 153,
+                "flips": 304,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 153
+                  },
+                  {
+                    "R": 151,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.533515731874145,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24931813952095064,
+              "logloss": 0.6917920672667912,
+              "priorOnlyBrier": 0.24987697503553374,
+              "priorOnlyLogloss": 0.6929245273194231,
+              "ba": 0.5395445696953234,
+              "naiveBA": 0.5142831273484496,
+              "naiveAgainstBalanced": {
+                "delta": -0.025261442346869514,
+                "lower": -0.05375176580204987,
+                "repairs": 160,
+                "harms": 152,
+                "flips": 312,
+                "byClass": [
+                  {
+                    "R": 3,
+                    "D": 147
+                  },
+                  {
+                    "R": 157,
+                    "D": 5
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5471956224350205,
+              "priorOnlyAccuracy": 0.5294117647058824
+            }
+          ]
+        },
+        {
+          "name": "SCALAR",
+          "ba": 0.5291887364751694,
+          "balancedBrier": 0.24906831396402293,
+          "prior": 0.5404120443740095,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.24902090997422163,
+              "logloss": 0.6911878111584152,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.693147180559947,
+              "ba": 0.5291887364751694,
+              "naiveBA": 0.5291887364751694,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5225718194254446,
+              "priorOnlyAccuracy": 0.45554035567715456
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24711683973790438,
+              "logloss": 0.6873623015880348,
+              "priorOnlyBrier": 0.24803972309203148,
+              "priorOnlyLogloss": 0.6892216309251433,
+              "ba": 0.5291887364751694,
+              "naiveBA": 0.4999999999999963,
+              "naiveAgainstBalanced": {
+                "delta": -0.029188736475168658,
+                "lower": -0.06365128299513811,
+                "repairs": 217,
+                "harms": 201,
+                "flips": 418,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 201
+                  },
+                  {
+                    "R": 217,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5444596443228454,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "CAL",
+              "brier": 0.2479283700488309,
+              "logloss": 0.6889993421399275,
+              "priorOnlyBrier": 0.2488871797939112,
+              "priorOnlyLogloss": 0.690920934767981,
+              "ba": 0.5291887364751694,
+              "naiveBA": 0.5267855795493958,
+              "naiveAgainstBalanced": {
+                "delta": -0.002403156925770103,
+                "lower": -0.031882416477894956,
+                "repairs": 169,
+                "harms": 143,
+                "flips": 312,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 143
+                  },
+                  {
+                    "R": 169,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5581395348837209,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24883473064950726,
+              "logloss": 0.6908239155968415,
+              "priorOnlyBrier": 0.24987697503553374,
+              "priorOnlyLogloss": 0.6929245273194231,
+              "ba": 0.5291887364751694,
+              "naiveBA": 0.4960500701706692,
+              "naiveAgainstBalanced": {
+                "delta": -0.033138666304495495,
+                "lower": -0.06897914032869779,
+                "repairs": 185,
+                "harms": 178,
+                "flips": 363,
+                "byClass": [
+                  {
+                    "R": 3,
+                    "D": 174
+                  },
+                  {
+                    "R": 182,
+                    "D": 4
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5321477428180574,
+              "priorOnlyAccuracy": 0.5294117647058824
+            }
+          ]
+        },
+        {
+          "name": "PERM-SCALAR",
+          "ba": 0.5736188449756288,
+          "balancedBrier": 0.24942434653970938,
+          "prior": 0.5404120443740095,
+          "calPrior": 0.5150684931506849,
+          "variants": [
+            {
+              "name": "H-AS-RAW",
+              "brier": 0.24943693269145012,
+              "logloss": 0.6920210149737182,
+              "priorOnlyBrier": 0.25,
+              "priorOnlyLogloss": 0.693147180559947,
+              "ba": 0.5736188449756288,
+              "naiveBA": 0.5736188449756288,
+              "naiveAgainstBalanced": {
+                "delta": 0,
+                "lower": 0,
+                "repairs": 0,
+                "harms": 0,
+                "flips": 0,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 0
+                  },
+                  {
+                    "R": 0,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5690834473324213,
+              "priorOnlyAccuracy": 0.45554035567715456
+            },
+            {
+              "name": "TRAIN",
+              "brier": 0.24747328973119356,
+              "logloss": 0.6880810032467392,
+              "priorOnlyBrier": 0.24803972309203148,
+              "priorOnlyLogloss": 0.6892216309251433,
+              "ba": 0.5736188449756288,
+              "naiveBA": 0.4999999999999963,
+              "naiveAgainstBalanced": {
+                "delta": -0.07361884497562912,
+                "lower": -0.10466285593310044,
+                "repairs": 190,
+                "harms": 208,
+                "flips": 398,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 208
+                  },
+                  {
+                    "R": 190,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5444596443228454,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "CAL",
+              "brier": 0.24832210711549432,
+              "logloss": 0.6897894598694138,
+              "priorOnlyBrier": 0.2488871797939112,
+              "priorOnlyLogloss": 0.690920934767981,
+              "ba": 0.5736188449756288,
+              "naiveBA": 0.4999999999999963,
+              "naiveAgainstBalanced": {
+                "delta": -0.07361884497562912,
+                "lower": -0.10466285593310044,
+                "repairs": 190,
+                "harms": 208,
+                "flips": 398,
+                "byClass": [
+                  {
+                    "R": 0,
+                    "D": 208
+                  },
+                  {
+                    "R": 190,
+                    "D": 0
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5444596443228454,
+              "priorOnlyAccuracy": 0.5444596443228454
+            },
+            {
+              "name": "ROLL365",
+              "brier": 0.24931141130945025,
+              "logloss": 0.6917870244333362,
+              "priorOnlyBrier": 0.24987697503553374,
+              "priorOnlyLogloss": 0.6929245273194231,
+              "ba": 0.5736188449756288,
+              "naiveBA": 0.510329424902285,
+              "naiveAgainstBalanced": {
+                "delta": -0.06328942007333996,
+                "lower": -0.09639794824682267,
+                "repairs": 172,
+                "harms": 189,
+                "flips": 361,
+                "byClass": [
+                  {
+                    "R": 6,
+                    "D": 177
+                  },
+                  {
+                    "R": 166,
+                    "D": 12
+                  }
+                ]
+              },
+              "rawAccuracy": 0.5458276333789329,
+              "priorOnlyAccuracy": 0.5294117647058824
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        0.5736188449756288,
+        0.5299243967585683,
+        0.49906816364102874
+      ],
+      "distinctJoint": 16
+    }
+  ]
+}

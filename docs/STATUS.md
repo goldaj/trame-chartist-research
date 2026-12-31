@@ -6646,3 +6646,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 244
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_244.md) : pondération classe72/361 décisions opposées seuil brut, réinsertion prior ; FIFO810/4374 confirmations mal liées, 2490 trajectoires différentes malgré50% agrégé ; rétractions seuil11184/15625, budget connu et horizon causal, hystérésis ne certifie pas date, 3288 rotations alias4 champs. **845 lots,104 223 évaluations/rejeux (267 H1,578 autres),6 901 historiques relus,1 473 restant.** Réserve fermée, aucun nouveau backtest.
+
+### 31 décembre 2026 · J+1 : contrôle de réinsertion du prior
+
+- [Diagnostic](../results/experiments/20261231_d1_balanced_prior_clock/REPORT.md),48/48 agrégats parent exacts,120 comparaisons de probabilité sans nouveau fit. q>π exactement mêmes décisions ; TRAIN/CAL/ROLL365 15/30 Brier et logloss bruts ponctuellement meilleurs,10/30 vs prior seul. LINEAR-LAST récent Brier .249308→.247349 TRAIN, BA57,362 inchangée ; seuil .5 naïf BA50,000 et398 bascules ; ROLL365 BA50,956 naïve. Aucun gain directionnel attribué à correction de prior. **845 lots,104 223 évaluations/rejeux (267 H1,578 autres),6 901 historiques relus,1 473 restant.** Compteur inchangé, réserve fermée.
