@@ -6582,3 +6582,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · H+1 : contacts aux niveaux médians antérieurs
 
 - [20 évaluations/rejeux](../results/experiments/20261231_h1_prior_midpoint_level_contacts/REPORT.md),8/8 parents exacts,12 autres.8/12 alias LAST. MID-WICK54,788→57,150 vsLAST54,954→57,019,CLOSE54,510→57,568,17R21D puis22R21D par classe, b−.949/−.620 LAST,−.336/−1,236 niveau témoin. 0 b pos LAST/COUNT ou réel vs témoin ; cap max57,978.16SHA,945 géom,6561 fixtures,364 préfixes,2 reprises. **837 lots,103 849 évaluations/rejeux (265 H1,572 autres),6 761 historiques relus,1 613 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Multi-actifs : contacts relatifs de niveaux médians
+
+- [64 évaluations/rejeux](../results/experiments/20261231_world_relative_midpoint_level_contacts/REPORT.md),16/16 parents exacts,48 autres. BTC MID-BODY récent57,362 alias LAST vs CLOSE53,936,125R95D,b+.618 vs témoin ; MID-WICK54,984,48R56D,b−4,560 LAST. XRP MID-BODY alias LAST deux périodes mais bat niveau témoin en baisse.6/24 réel b pos témoin dont4 alias LAST,0/48 LAST,2 COUNT,0 conjoint,12 alias,0 BA≥60 ; cap BTC CLOSE-WICK2019 60,595 rétrospectif seul.16SHA,945 géom,6561 mots,188 préfixes,deux reprises. **838 lots,103 913 évaluations/rejeux (265 H1,573 autres),6 761 historiques relus,1 613 restant.** Réserve fermée.
