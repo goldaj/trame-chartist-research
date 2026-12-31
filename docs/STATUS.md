@@ -6694,3 +6694,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · GRAM : filtre de stabilité du contraste volume
 
 - [78 évaluations/rejeux](../results/experiments/20261231_gram_volume_erasure_gate/REPORT.md),54/54 parent,24 autres. Récent V52,900→56,433,b+1,804 brut,67R42D ; LAST57,362,b−2,698. T51,144→56,188,b+2,206; V vsT stable b−1,864.196/731 vs164/731 stables. 4/12 garde pos brut,0/12 volume pos temps,1/24 LAST,3 COUNT,0 conjoint,0 BA≥60. **853 lots,107 119 évaluations/rejeux (269 H1,584 autres),6 961 historiques relus,1 413 restant.** Réserve fermée.
+
+### 31 décembre 2026 · Inventaire historique 248
+
+- [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_248.md) : **amplitude contextuelle H1 Brier −4,9%/−2,1%, transfert ancien −5,38% ; actualisation horaire vs quotidienne −.24%/−.12% seulement, contexte explique l'essentiel.** Token conjoint 19,12/17,83 vs18,46/16,85, direction inchangée. Fusion places microgain non indépendant ; ordre, durée, annulations non robustes. **853 lots,107 119 évaluations/rejeux (269 H1,584 autres),6 981 historiques relus,1 393 restant.** Réserve fermée, aucun nouveau backtest.
