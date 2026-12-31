@@ -6404,3 +6404,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Support légal du conflit ordinal J1
 
 - [Diagnostic sans nouveau modèle](../research/glass_ceiling/20261231_prior_close_conflict_support/REPORT.md),45 triplets/8 conflits possibles,116 préfixes/deux reprises. **0 conflit réellement présent dans toutes partitions** ; 19 561/20 456 termes DEV P=O,0 écart≥2 ; rotation crée1949 conflits,1110/2557 origines net non nul. Récent711/738 jours uniques P=O,0 écart≥2. L'alias LAST est structurel sur ce corpus ; le placebo détruit l'appariement et ne préserve pas le support. Vérifier la faisabilité et support conjoint avant tout fit. **809 lots,101 535 évaluations/rejeux (257 H1,552 autres),6 461 historiques relus,1 913 restant** inchangés (diagnostic sans fit). Réserve fermée.
+
+
+### 31 décembre 2026 · Volume dans le bloc terminal H1, rotation conditionnelle
+
+- [20 évaluations/rejeux](../results/experiments/20261231_h1_terminal_run_volume/REPORT.md),8/8 témoins exacts,12 nouvelles,6 561 fixtures/2 568–1 084–2 002 distinctions/364 préfixes/deux reprises. **12/12 alias LAST**, 54,954 puis57,019 %, support double1335, cap récent exactement LAST ; rotation conserve le volume dans chaque classe de signe. 0 gain contre les témoins, aucune promotion. **810 lots,101 555 évaluations/rejeux (258 H1,552 autres),6 461 historiques relus,1 913 restant.** Réserve fermée.
