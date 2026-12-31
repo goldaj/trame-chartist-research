@@ -6614,3 +6614,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 31 décembre 2026 · Inventaire historique 241
 
 - [20 rapports lus et vérifiés](../research/glass_ceiling/historical_report_inventory_20261228/batch_241.md) : feedback mauvais contexte20736 labels, anticipation41472, double édition213408 proba et rétroédition89088, ordre réception≠origine ; duplication vote600/4374, identité0, Haar rotations3 alias ; GLD139/783 oppositions anciennes, FX CHF/USD34/35 ambiguïtés malgré jambes certifiées. **840 lots,104 009 évaluations/rejeux (265 H1,575 autres),6 841 historiques relus,1 533 restant.** Aucun nouveau backtest, réserve fermée.
+
+### 31 décembre 2026 · H+1 : transfert dispersion des âges annulés
+
+- [20 évaluations/rejeux](../results/experiments/20261231_h1_cancel_age_dispersion_transfer/REPORT.md),8/8 témoins exacts,12 autres. 10/12 alias LAST, variances/GAP/rotation zéro décision corrigée. MEAN-LIFO55,219→56,935 vsLAST54,954→57,019,7R3D puis3R4D, b−.090/−.395 LAST,−.566/−.461 COUNT8. Plafond double max57,072,0 BA≥60 ;16SHA,6561 fixtures,364 préfixes,2 reprises identiques. **841 lots,104 029 évaluations/rejeux (266 H1,575 autres),6 841 historiques relus,1 533 restant.** Réserve fermée.
